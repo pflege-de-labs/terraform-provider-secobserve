@@ -72,6 +72,10 @@ for local development via `dev_overrides`.
 - Whoever creates a product becomes an `Owner` member of it. Since Terraform
   creates products as the provider's identity, that membership exists outside
   Terraform.
+- The `secobserve_license_group` list resource also returns the ScanCode
+  LicenseDB groups that SecObserve maintains itself. If you import them,
+  removing them from the configuration or running `terraform destroy` deletes
+  them in SecObserve. Drop their generated blocks unless you mean to manage them.
 
 `docs/design/api-quirks.md` explains the upstream behaviours these follow from,
 with references to the SecObserve source.

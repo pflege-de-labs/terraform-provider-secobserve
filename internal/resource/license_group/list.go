@@ -24,7 +24,9 @@ func (r *licenseGroupResource) ListResourceConfigSchema(
 	resp.Schema = listschema.Schema{
 		MarkdownDescription: tfutil.ListDescription("Lists every SecObserve license group, including the ScanCode LicenseDB groups " +
 			"SecObserve maintains itself. With `include_resource = true` each group costs one extra request " +
-			"for its licenses."),
+			"for its licenses. **Warning:** importing a ScanCode group makes Terraform manage it, so removing it from " +
+			"the configuration or running `terraform destroy` deletes it in SecObserve. Drop the generated blocks for " +
+			"the ScanCode groups unless you mean to manage them."),
 	}
 }
 
