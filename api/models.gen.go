@@ -62,6 +62,30 @@ func (e AssessmentStatusEnum) Valid() bool {
 	}
 }
 
+// Defines values for AssetTypeEnum.
+const (
+	AssetTypeEnumAlgorithm             AssetTypeEnum = "algorithm"
+	AssetTypeEnumCertificate           AssetTypeEnum = "certificate"
+	AssetTypeEnumProtocol              AssetTypeEnum = "protocol"
+	AssetTypeEnumRelatedCryptoMaterial AssetTypeEnum = "related-crypto-material"
+)
+
+// Valid indicates whether the value is a known member of the AssetTypeEnum enum.
+func (e AssetTypeEnum) Valid() bool {
+	switch e {
+	case AssetTypeEnumAlgorithm:
+		return true
+	case AssetTypeEnumCertificate:
+		return true
+	case AssetTypeEnumProtocol:
+		return true
+	case AssetTypeEnumRelatedCryptoMaterial:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ComponentTypeEnum.
 const (
 	ComponentTypeEnumApplication          ComponentTypeEnum = "Application"
@@ -113,6 +137,51 @@ func (e ComponentTypeEnum) Valid() bool {
 	}
 }
 
+// Defines values for DateFormatEnum.
+const (
+	BROWSER DateFormatEnum = "BROWSER"
+	DOTTED  DateFormatEnum = "DOTTED"
+	ISO8601 DateFormatEnum = "ISO8601"
+	UK      DateFormatEnum = "UK"
+	US      DateFormatEnum = "US"
+)
+
+// Valid indicates whether the value is a known member of the DateFormatEnum enum.
+func (e DateFormatEnum) Valid() bool {
+	switch e {
+	case BROWSER:
+		return true
+	case DOTTED:
+		return true
+	case ISO8601:
+		return true
+	case UK:
+		return true
+	case US:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for EntityEnum.
+const (
+	EntityEnumLicenseComponents EntityEnum = "license_components"
+	EntityEnumObservations      EntityEnum = "observations"
+)
+
+// Valid indicates whether the value is a known member of the EntityEnum enum.
+func (e EntityEnum) Valid() bool {
+	switch e {
+	case EntityEnumLicenseComponents:
+		return true
+	case EntityEnumObservations:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for EvaluationResultEnum.
 const (
 	EvaluationResultEnumAllowed        EvaluationResultEnum = "Allowed"
@@ -140,6 +209,60 @@ func (e EvaluationResultEnum) Valid() bool {
 	}
 }
 
+// Defines values for EventTypesEnum.
+const (
+	AssessmentApprovalDecided   EventTypesEnum = "assessment.approval_decided"
+	AssessmentApprovalRequested EventTypesEnum = "assessment.approval_requested"
+	ImportCompleted             EventTypesEnum = "import.completed"
+	ObservationCreated          EventTypesEnum = "observation.created"
+	ObservationReviewRequested  EventTypesEnum = "observation.review_requested"
+	RuleApprovalDecided         EventTypesEnum = "rule.approval_decided"
+	RuleApprovalRequested       EventTypesEnum = "rule.approval_requested"
+	SecurityGateChanged         EventTypesEnum = "security_gate.changed"
+)
+
+// Valid indicates whether the value is a known member of the EventTypesEnum enum.
+func (e EventTypesEnum) Valid() bool {
+	switch e {
+	case AssessmentApprovalDecided:
+		return true
+	case AssessmentApprovalRequested:
+		return true
+	case ImportCompleted:
+		return true
+	case ObservationCreated:
+		return true
+	case ObservationReviewRequested:
+		return true
+	case RuleApprovalDecided:
+		return true
+	case RuleApprovalRequested:
+		return true
+	case SecurityGateChanged:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for FormatEnum.
+const (
+	FormatEnumCSV   FormatEnum = "CSV"
+	FormatEnumExcel FormatEnum = "Excel"
+)
+
+// Valid indicates whether the value is a known member of the FormatEnum enum.
+func (e FormatEnum) Valid() bool {
+	switch e {
+	case FormatEnumCSV:
+		return true
+	case FormatEnumExcel:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for IssueTrackerTypeEnum.
 const (
 	GitHub IssueTrackerTypeEnum = "GitHub"
@@ -155,6 +278,75 @@ func (e IssueTrackerTypeEnum) Valid() bool {
 	case GitLab:
 		return true
 	case Jira:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for MaterialTypeEnum.
+const (
+	MaterialTypeEnumAdditionalData       MaterialTypeEnum = "additional-data"
+	MaterialTypeEnumCiphertext           MaterialTypeEnum = "ciphertext"
+	MaterialTypeEnumCredential           MaterialTypeEnum = "credential"
+	MaterialTypeEnumDigest               MaterialTypeEnum = "digest"
+	MaterialTypeEnumInitializationVector MaterialTypeEnum = "initialization-vector"
+	MaterialTypeEnumKey                  MaterialTypeEnum = "key"
+	MaterialTypeEnumNonce                MaterialTypeEnum = "nonce"
+	MaterialTypeEnumOther                MaterialTypeEnum = "other"
+	MaterialTypeEnumPassword             MaterialTypeEnum = "password"
+	MaterialTypeEnumPrivateKey           MaterialTypeEnum = "private-key"
+	MaterialTypeEnumPublicKey            MaterialTypeEnum = "public-key"
+	MaterialTypeEnumSalt                 MaterialTypeEnum = "salt"
+	MaterialTypeEnumSecretKey            MaterialTypeEnum = "secret-key"
+	MaterialTypeEnumSeed                 MaterialTypeEnum = "seed"
+	MaterialTypeEnumSharedSecret         MaterialTypeEnum = "shared-secret"
+	MaterialTypeEnumSignature            MaterialTypeEnum = "signature"
+	MaterialTypeEnumTag                  MaterialTypeEnum = "tag"
+	MaterialTypeEnumToken                MaterialTypeEnum = "token"
+	MaterialTypeEnumUnknown              MaterialTypeEnum = "unknown"
+)
+
+// Valid indicates whether the value is a known member of the MaterialTypeEnum enum.
+func (e MaterialTypeEnum) Valid() bool {
+	switch e {
+	case MaterialTypeEnumAdditionalData:
+		return true
+	case MaterialTypeEnumCiphertext:
+		return true
+	case MaterialTypeEnumCredential:
+		return true
+	case MaterialTypeEnumDigest:
+		return true
+	case MaterialTypeEnumInitializationVector:
+		return true
+	case MaterialTypeEnumKey:
+		return true
+	case MaterialTypeEnumNonce:
+		return true
+	case MaterialTypeEnumOther:
+		return true
+	case MaterialTypeEnumPassword:
+		return true
+	case MaterialTypeEnumPrivateKey:
+		return true
+	case MaterialTypeEnumPublicKey:
+		return true
+	case MaterialTypeEnumSalt:
+		return true
+	case MaterialTypeEnumSecretKey:
+		return true
+	case MaterialTypeEnumSeed:
+		return true
+	case MaterialTypeEnumSharedSecret:
+		return true
+	case MaterialTypeEnumSignature:
+		return true
+	case MaterialTypeEnumTag:
+		return true
+	case MaterialTypeEnumToken:
+		return true
+	case MaterialTypeEnumUnknown:
 		return true
 	default:
 		return false
@@ -182,6 +374,102 @@ func (e NotificationTypeEnum) Valid() bool {
 	case NotificationTypeEnumSecurityGate:
 		return true
 	case NotificationTypeEnumTask:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ObjectTypeEnum.
+const (
+	ObjectTypeEnumAPIConfiguration                      ObjectTypeEnum = "API configuration"
+	ObjectTypeEnumAPIToken                              ObjectTypeEnum = "API token"
+	ObjectTypeEnumAssessment                            ObjectTypeEnum = "Assessment"
+	ObjectTypeEnumAuthorizationGroup                    ObjectTypeEnum = "Authorization group"
+	ObjectTypeEnumAuthorizationGroupMember              ObjectTypeEnum = "Authorization group member"
+	ObjectTypeEnumBranch                                ObjectTypeEnum = "Branch"
+	ObjectTypeEnumGeneralRule                           ObjectTypeEnum = "General rule"
+	ObjectTypeEnumGlobalWebhook                         ObjectTypeEnum = "Global webhook"
+	ObjectTypeEnumImportedVEXDocument                   ObjectTypeEnum = "Imported VEX document"
+	ObjectTypeEnumInstancePermission                    ObjectTypeEnum = "Instance permission"
+	ObjectTypeEnumJWTSecret                             ObjectTypeEnum = "JWT secret"
+	ObjectTypeEnumLicenseGroup                          ObjectTypeEnum = "License group"
+	ObjectTypeEnumLicenseGroupAuthorizationGroupMember  ObjectTypeEnum = "License group authorization group member"
+	ObjectTypeEnumLicenseGroupMember                    ObjectTypeEnum = "License group member"
+	ObjectTypeEnumLicensePolicy                         ObjectTypeEnum = "License policy"
+	ObjectTypeEnumLicensePolicyAuthorizationGroupMember ObjectTypeEnum = "License policy authorization group member"
+	ObjectTypeEnumLicensePolicyItem                     ObjectTypeEnum = "License policy item"
+	ObjectTypeEnumLicensePolicyMember                   ObjectTypeEnum = "License policy member"
+	ObjectTypeEnumProduct                               ObjectTypeEnum = "Product"
+	ObjectTypeEnumProductAuthorizationGroupMember       ObjectTypeEnum = "Product authorization group member"
+	ObjectTypeEnumProductMember                         ObjectTypeEnum = "Product member"
+	ObjectTypeEnumProductRule                           ObjectTypeEnum = "Product rule"
+	ObjectTypeEnumScanCodeIoProject                     ObjectTypeEnum = "ScanCode.io project"
+	ObjectTypeEnumService                               ObjectTypeEnum = "Service"
+	ObjectTypeEnumSettings                              ObjectTypeEnum = "Settings"
+	ObjectTypeEnumUser                                  ObjectTypeEnum = "User"
+	ObjectTypeEnumVEXCounter                            ObjectTypeEnum = "VEX counter"
+	ObjectTypeEnumWebhook                               ObjectTypeEnum = "Webhook"
+)
+
+// Valid indicates whether the value is a known member of the ObjectTypeEnum enum.
+func (e ObjectTypeEnum) Valid() bool {
+	switch e {
+	case ObjectTypeEnumAPIConfiguration:
+		return true
+	case ObjectTypeEnumAPIToken:
+		return true
+	case ObjectTypeEnumAssessment:
+		return true
+	case ObjectTypeEnumAuthorizationGroup:
+		return true
+	case ObjectTypeEnumAuthorizationGroupMember:
+		return true
+	case ObjectTypeEnumBranch:
+		return true
+	case ObjectTypeEnumGeneralRule:
+		return true
+	case ObjectTypeEnumGlobalWebhook:
+		return true
+	case ObjectTypeEnumImportedVEXDocument:
+		return true
+	case ObjectTypeEnumInstancePermission:
+		return true
+	case ObjectTypeEnumJWTSecret:
+		return true
+	case ObjectTypeEnumLicenseGroup:
+		return true
+	case ObjectTypeEnumLicenseGroupAuthorizationGroupMember:
+		return true
+	case ObjectTypeEnumLicenseGroupMember:
+		return true
+	case ObjectTypeEnumLicensePolicy:
+		return true
+	case ObjectTypeEnumLicensePolicyAuthorizationGroupMember:
+		return true
+	case ObjectTypeEnumLicensePolicyItem:
+		return true
+	case ObjectTypeEnumLicensePolicyMember:
+		return true
+	case ObjectTypeEnumProduct:
+		return true
+	case ObjectTypeEnumProductAuthorizationGroupMember:
+		return true
+	case ObjectTypeEnumProductMember:
+		return true
+	case ObjectTypeEnumProductRule:
+		return true
+	case ObjectTypeEnumScanCodeIoProject:
+		return true
+	case ObjectTypeEnumService:
+		return true
+	case ObjectTypeEnumSettings:
+		return true
+	case ObjectTypeEnumUser:
+		return true
+	case ObjectTypeEnumVEXCounter:
+		return true
+	case ObjectTypeEnumWebhook:
 		return true
 	default:
 		return false
@@ -243,6 +531,7 @@ func (e OriginComponentTypeEnum) Valid() bool {
 const (
 	AlmaLinux  OsvLinuxDistributionEnum = "AlmaLinux"
 	Alpine     OsvLinuxDistributionEnum = "Alpine"
+	AzureLinux OsvLinuxDistributionEnum = "Azure Linux"
 	Chainguard OsvLinuxDistributionEnum = "Chainguard"
 	Debian     OsvLinuxDistributionEnum = "Debian"
 	Mageia     OsvLinuxDistributionEnum = "Mageia"
@@ -251,6 +540,7 @@ const (
 	RedHat     OsvLinuxDistributionEnum = "Red Hat"
 	RockyLinux OsvLinuxDistributionEnum = "Rocky Linux"
 	SUSE       OsvLinuxDistributionEnum = "SUSE"
+	TuxCare    OsvLinuxDistributionEnum = "TuxCare"
 	Ubuntu     OsvLinuxDistributionEnum = "Ubuntu"
 	Wolfi      OsvLinuxDistributionEnum = "Wolfi"
 )
@@ -261,6 +551,8 @@ func (e OsvLinuxDistributionEnum) Valid() bool {
 	case AlmaLinux:
 		return true
 	case Alpine:
+		return true
+	case AzureLinux:
 		return true
 	case Chainguard:
 		return true
@@ -277,6 +569,8 @@ func (e OsvLinuxDistributionEnum) Valid() bool {
 	case RockyLinux:
 		return true
 	case SUSE:
+		return true
+	case TuxCare:
 		return true
 	case Ubuntu:
 		return true
@@ -356,6 +650,7 @@ const (
 	N1104 PermissionsEnum = 1104
 	N1105 PermissionsEnum = 1105
 	N1106 PermissionsEnum = 1106
+	N1107 PermissionsEnum = 1107
 	N1201 PermissionsEnum = 1201
 	N1202 PermissionsEnum = 1202
 	N1203 PermissionsEnum = 1203
@@ -388,6 +683,10 @@ const (
 	N3002 PermissionsEnum = 3002
 	N3003 PermissionsEnum = 3003
 	N3004 PermissionsEnum = 3004
+	N3101 PermissionsEnum = 3101
+	N3102 PermissionsEnum = 3102
+	N3103 PermissionsEnum = 3103
+	N3104 PermissionsEnum = 3104
 	N4003 PermissionsEnum = 4003
 	N4004 PermissionsEnum = 4004
 	N5001 PermissionsEnum = 5001
@@ -396,10 +695,23 @@ const (
 	N5004 PermissionsEnum = 5004
 	N6002 PermissionsEnum = 6002
 	N6003 PermissionsEnum = 6003
+	N6103 PermissionsEnum = 6103
 	N7001 PermissionsEnum = 7001
 	N7002 PermissionsEnum = 7002
 	N7003 PermissionsEnum = 7003
 	N7004 PermissionsEnum = 7004
+	N8002 PermissionsEnum = 8002
+	N8003 PermissionsEnum = 8003
+	N8004 PermissionsEnum = 8004
+	N8005 PermissionsEnum = 8005
+	N8101 PermissionsEnum = 8101
+	N8102 PermissionsEnum = 8102
+	N8103 PermissionsEnum = 8103
+	N8202 PermissionsEnum = 8202
+	N8203 PermissionsEnum = 8203
+	N8204 PermissionsEnum = 8204
+	N8301 PermissionsEnum = 8301
+	N8302 PermissionsEnum = 8302
 )
 
 // Valid indicates whether the value is a known member of the PermissionsEnum enum.
@@ -424,6 +736,8 @@ func (e PermissionsEnum) Valid() bool {
 	case N1105:
 		return true
 	case N1106:
+		return true
+	case N1107:
 		return true
 	case N1201:
 		return true
@@ -489,6 +803,14 @@ func (e PermissionsEnum) Valid() bool {
 		return true
 	case N3004:
 		return true
+	case N3101:
+		return true
+	case N3102:
+		return true
+	case N3103:
+		return true
+	case N3104:
+		return true
 	case N4003:
 		return true
 	case N4004:
@@ -505,6 +827,8 @@ func (e PermissionsEnum) Valid() bool {
 		return true
 	case N6003:
 		return true
+	case N6103:
+		return true
 	case N7001:
 		return true
 	case N7002:
@@ -512,6 +836,30 @@ func (e PermissionsEnum) Valid() bool {
 	case N7003:
 		return true
 	case N7004:
+		return true
+	case N8002:
+		return true
+	case N8003:
+		return true
+	case N8004:
+		return true
+	case N8005:
+		return true
+	case N8101:
+		return true
+	case N8102:
+		return true
+	case N8103:
+		return true
+	case N8202:
+		return true
+	case N8203:
+		return true
+	case N8204:
+		return true
+	case N8301:
+		return true
+	case N8302:
 		return true
 	default:
 		return false
@@ -530,6 +878,90 @@ func (e PotentialDuplicateTypeEnum) Valid() bool {
 	case PotentialDuplicateTypeEnumComponent:
 		return true
 	case PotentialDuplicateTypeEnumSource:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for PrimitiveEnum.
+const (
+	PrimitiveEnumAe           PrimitiveEnum = "ae"
+	PrimitiveEnumBlockCipher  PrimitiveEnum = "block-cipher"
+	PrimitiveEnumCombiner     PrimitiveEnum = "combiner"
+	PrimitiveEnumDrbg         PrimitiveEnum = "drbg"
+	PrimitiveEnumHash         PrimitiveEnum = "hash"
+	PrimitiveEnumKdf          PrimitiveEnum = "kdf"
+	PrimitiveEnumKem          PrimitiveEnum = "kem"
+	PrimitiveEnumKeyAgree     PrimitiveEnum = "key-agree"
+	PrimitiveEnumKeyWrap      PrimitiveEnum = "key-wrap"
+	PrimitiveEnumMac          PrimitiveEnum = "mac"
+	PrimitiveEnumOther        PrimitiveEnum = "other"
+	PrimitiveEnumPke          PrimitiveEnum = "pke"
+	PrimitiveEnumSignature    PrimitiveEnum = "signature"
+	PrimitiveEnumStreamCipher PrimitiveEnum = "stream-cipher"
+	PrimitiveEnumUnknown      PrimitiveEnum = "unknown"
+	PrimitiveEnumXof          PrimitiveEnum = "xof"
+)
+
+// Valid indicates whether the value is a known member of the PrimitiveEnum enum.
+func (e PrimitiveEnum) Valid() bool {
+	switch e {
+	case PrimitiveEnumAe:
+		return true
+	case PrimitiveEnumBlockCipher:
+		return true
+	case PrimitiveEnumCombiner:
+		return true
+	case PrimitiveEnumDrbg:
+		return true
+	case PrimitiveEnumHash:
+		return true
+	case PrimitiveEnumKdf:
+		return true
+	case PrimitiveEnumKem:
+		return true
+	case PrimitiveEnumKeyAgree:
+		return true
+	case PrimitiveEnumKeyWrap:
+		return true
+	case PrimitiveEnumMac:
+		return true
+	case PrimitiveEnumOther:
+		return true
+	case PrimitiveEnumPke:
+		return true
+	case PrimitiveEnumSignature:
+		return true
+	case PrimitiveEnumStreamCipher:
+		return true
+	case PrimitiveEnumUnknown:
+		return true
+	case PrimitiveEnumXof:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ProductInvitationStatusEnum.
+const (
+	ProductInvitationStatusEnumAccepted ProductInvitationStatusEnum = "Accepted"
+	ProductInvitationStatusEnumExpired  ProductInvitationStatusEnum = "Expired"
+	ProductInvitationStatusEnumPending  ProductInvitationStatusEnum = "Pending"
+	ProductInvitationStatusEnumRevoked  ProductInvitationStatusEnum = "Revoked"
+)
+
+// Valid indicates whether the value is a known member of the ProductInvitationStatusEnum enum.
+func (e ProductInvitationStatusEnum) Valid() bool {
+	switch e {
+	case ProductInvitationStatusEnumAccepted:
+		return true
+	case ProductInvitationStatusEnumExpired:
+		return true
+	case ProductInvitationStatusEnumPending:
+		return true
+	case ProductInvitationStatusEnumRevoked:
 		return true
 	default:
 		return false
@@ -950,6 +1382,27 @@ func (e VexJustificationStyleEnum) Valid() bool {
 	}
 }
 
+// Defines values for WebhookDeliveryStatusEnum.
+const (
+	WebhookDeliveryStatusEnumFailed    WebhookDeliveryStatusEnum = "Failed"
+	WebhookDeliveryStatusEnumPending   WebhookDeliveryStatusEnum = "Pending"
+	WebhookDeliveryStatusEnumSucceeded WebhookDeliveryStatusEnum = "Succeeded"
+)
+
+// Valid indicates whether the value is a known member of the WebhookDeliveryStatusEnum enum.
+func (e WebhookDeliveryStatusEnum) Valid() bool {
+	switch e {
+	case WebhookDeliveryStatusEnumFailed:
+		return true
+	case WebhookDeliveryStatusEnumPending:
+		return true
+	case WebhookDeliveryStatusEnumSucceeded:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for WebhookTypeEnum.
 const (
 	Msteams WebhookTypeEnum = "msteams"
@@ -1034,6 +1487,27 @@ func (e ApiTokensListParamsOrdering) Valid() bool {
 	}
 }
 
+// Defines values for AuditEventsListParamsScope.
+const (
+	AuditEventsListParamsScopeAll      AuditEventsListParamsScope = "all"
+	AuditEventsListParamsScopeInstance AuditEventsListParamsScope = "instance"
+	AuditEventsListParamsScopeProduct  AuditEventsListParamsScope = "product"
+)
+
+// Valid indicates whether the value is a known member of the AuditEventsListParamsScope enum.
+func (e AuditEventsListParamsScope) Valid() bool {
+	switch e {
+	case AuditEventsListParamsScopeAll:
+		return true
+	case AuditEventsListParamsScopeInstance:
+		return true
+	case AuditEventsListParamsScopeProduct:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for AuthorizationGroupMembersListParamsOrdering.
 const (
 	AuthorizationGroupMembersListParamsOrderingAuthorizationGroup      AuthorizationGroupMembersListParamsOrdering = "authorization_group"
@@ -1064,6 +1538,30 @@ func (e AuthorizationGroupMembersListParamsOrdering) Valid() bool {
 	case AuthorizationGroupMembersListParamsOrderingUser:
 		return true
 	case AuthorizationGroupMembersListParamsOrderingUserDataFullName:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for AuthorizationGroupNamesListParamsOrdering.
+const (
+	AuthorizationGroupNamesListParamsOrderingMinusName      AuthorizationGroupNamesListParamsOrdering = "-name"
+	AuthorizationGroupNamesListParamsOrderingMinusOidcGroup AuthorizationGroupNamesListParamsOrdering = "-oidc_group"
+	AuthorizationGroupNamesListParamsOrderingName           AuthorizationGroupNamesListParamsOrdering = "name"
+	AuthorizationGroupNamesListParamsOrderingOidcGroup      AuthorizationGroupNamesListParamsOrdering = "oidc_group"
+)
+
+// Valid indicates whether the value is a known member of the AuthorizationGroupNamesListParamsOrdering enum.
+func (e AuthorizationGroupNamesListParamsOrdering) Valid() bool {
+	switch e {
+	case AuthorizationGroupNamesListParamsOrderingMinusName:
+		return true
+	case AuthorizationGroupNamesListParamsOrderingMinusOidcGroup:
+		return true
+	case AuthorizationGroupNamesListParamsOrderingName:
+		return true
+	case AuthorizationGroupNamesListParamsOrderingOidcGroup:
 		return true
 	default:
 		return false
@@ -1292,6 +1790,255 @@ func (e ConcludedLicensesListParamsOrdering) Valid() bool {
 	}
 }
 
+// Defines values for CryptoAssetsListParamsAssetType.
+const (
+	CryptoAssetsListParamsAssetTypeAlgorithm             CryptoAssetsListParamsAssetType = "algorithm"
+	CryptoAssetsListParamsAssetTypeCertificate           CryptoAssetsListParamsAssetType = "certificate"
+	CryptoAssetsListParamsAssetTypeProtocol              CryptoAssetsListParamsAssetType = "protocol"
+	CryptoAssetsListParamsAssetTypeRelatedCryptoMaterial CryptoAssetsListParamsAssetType = "related-crypto-material"
+)
+
+// Valid indicates whether the value is a known member of the CryptoAssetsListParamsAssetType enum.
+func (e CryptoAssetsListParamsAssetType) Valid() bool {
+	switch e {
+	case CryptoAssetsListParamsAssetTypeAlgorithm:
+		return true
+	case CryptoAssetsListParamsAssetTypeCertificate:
+		return true
+	case CryptoAssetsListParamsAssetTypeProtocol:
+		return true
+	case CryptoAssetsListParamsAssetTypeRelatedCryptoMaterial:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CryptoAssetsListParamsMaterialType.
+const (
+	CryptoAssetsListParamsMaterialTypeAdditionalData       CryptoAssetsListParamsMaterialType = "additional-data"
+	CryptoAssetsListParamsMaterialTypeCiphertext           CryptoAssetsListParamsMaterialType = "ciphertext"
+	CryptoAssetsListParamsMaterialTypeCredential           CryptoAssetsListParamsMaterialType = "credential"
+	CryptoAssetsListParamsMaterialTypeDigest               CryptoAssetsListParamsMaterialType = "digest"
+	CryptoAssetsListParamsMaterialTypeInitializationVector CryptoAssetsListParamsMaterialType = "initialization-vector"
+	CryptoAssetsListParamsMaterialTypeKey                  CryptoAssetsListParamsMaterialType = "key"
+	CryptoAssetsListParamsMaterialTypeNonce                CryptoAssetsListParamsMaterialType = "nonce"
+	CryptoAssetsListParamsMaterialTypeOther                CryptoAssetsListParamsMaterialType = "other"
+	CryptoAssetsListParamsMaterialTypePassword             CryptoAssetsListParamsMaterialType = "password"
+	CryptoAssetsListParamsMaterialTypePrivateKey           CryptoAssetsListParamsMaterialType = "private-key"
+	CryptoAssetsListParamsMaterialTypePublicKey            CryptoAssetsListParamsMaterialType = "public-key"
+	CryptoAssetsListParamsMaterialTypeSalt                 CryptoAssetsListParamsMaterialType = "salt"
+	CryptoAssetsListParamsMaterialTypeSecretKey            CryptoAssetsListParamsMaterialType = "secret-key"
+	CryptoAssetsListParamsMaterialTypeSeed                 CryptoAssetsListParamsMaterialType = "seed"
+	CryptoAssetsListParamsMaterialTypeSharedSecret         CryptoAssetsListParamsMaterialType = "shared-secret"
+	CryptoAssetsListParamsMaterialTypeSignature            CryptoAssetsListParamsMaterialType = "signature"
+	CryptoAssetsListParamsMaterialTypeTag                  CryptoAssetsListParamsMaterialType = "tag"
+	CryptoAssetsListParamsMaterialTypeToken                CryptoAssetsListParamsMaterialType = "token"
+	CryptoAssetsListParamsMaterialTypeUnknown              CryptoAssetsListParamsMaterialType = "unknown"
+)
+
+// Valid indicates whether the value is a known member of the CryptoAssetsListParamsMaterialType enum.
+func (e CryptoAssetsListParamsMaterialType) Valid() bool {
+	switch e {
+	case CryptoAssetsListParamsMaterialTypeAdditionalData:
+		return true
+	case CryptoAssetsListParamsMaterialTypeCiphertext:
+		return true
+	case CryptoAssetsListParamsMaterialTypeCredential:
+		return true
+	case CryptoAssetsListParamsMaterialTypeDigest:
+		return true
+	case CryptoAssetsListParamsMaterialTypeInitializationVector:
+		return true
+	case CryptoAssetsListParamsMaterialTypeKey:
+		return true
+	case CryptoAssetsListParamsMaterialTypeNonce:
+		return true
+	case CryptoAssetsListParamsMaterialTypeOther:
+		return true
+	case CryptoAssetsListParamsMaterialTypePassword:
+		return true
+	case CryptoAssetsListParamsMaterialTypePrivateKey:
+		return true
+	case CryptoAssetsListParamsMaterialTypePublicKey:
+		return true
+	case CryptoAssetsListParamsMaterialTypeSalt:
+		return true
+	case CryptoAssetsListParamsMaterialTypeSecretKey:
+		return true
+	case CryptoAssetsListParamsMaterialTypeSeed:
+		return true
+	case CryptoAssetsListParamsMaterialTypeSharedSecret:
+		return true
+	case CryptoAssetsListParamsMaterialTypeSignature:
+		return true
+	case CryptoAssetsListParamsMaterialTypeTag:
+		return true
+	case CryptoAssetsListParamsMaterialTypeToken:
+		return true
+	case CryptoAssetsListParamsMaterialTypeUnknown:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CryptoAssetsListParamsOrdering.
+const (
+	CryptoAssetsListParamsOrderingAlgorithm                     CryptoAssetsListParamsOrdering = "algorithm"
+	CryptoAssetsListParamsOrderingAlgorithmFamily               CryptoAssetsListParamsOrdering = "algorithm_family"
+	CryptoAssetsListParamsOrderingAssetType                     CryptoAssetsListParamsOrdering = "asset_type"
+	CryptoAssetsListParamsOrderingBranchName                    CryptoAssetsListParamsOrdering = "branch_name"
+	CryptoAssetsListParamsOrderingKeySize                       CryptoAssetsListParamsOrdering = "key_size"
+	CryptoAssetsListParamsOrderingLastChange                    CryptoAssetsListParamsOrdering = "last_change"
+	CryptoAssetsListParamsOrderingMaterialType                  CryptoAssetsListParamsOrdering = "material_type"
+	CryptoAssetsListParamsOrderingMinusAlgorithm                CryptoAssetsListParamsOrdering = "-algorithm"
+	CryptoAssetsListParamsOrderingMinusAlgorithmFamily          CryptoAssetsListParamsOrdering = "-algorithm_family"
+	CryptoAssetsListParamsOrderingMinusAssetType                CryptoAssetsListParamsOrdering = "-asset_type"
+	CryptoAssetsListParamsOrderingMinusBranchName               CryptoAssetsListParamsOrdering = "-branch_name"
+	CryptoAssetsListParamsOrderingMinusKeySize                  CryptoAssetsListParamsOrdering = "-key_size"
+	CryptoAssetsListParamsOrderingMinusLastChange               CryptoAssetsListParamsOrdering = "-last_change"
+	CryptoAssetsListParamsOrderingMinusMaterialType             CryptoAssetsListParamsOrdering = "-material_type"
+	CryptoAssetsListParamsOrderingMinusName                     CryptoAssetsListParamsOrdering = "-name"
+	CryptoAssetsListParamsOrderingMinusNistQuantumSecurityLevel CryptoAssetsListParamsOrdering = "-nist_quantum_security_level"
+	CryptoAssetsListParamsOrderingMinusNotValidAfter            CryptoAssetsListParamsOrdering = "-not_valid_after"
+	CryptoAssetsListParamsOrderingMinusOriginServiceName        CryptoAssetsListParamsOrdering = "-origin_service_name"
+	CryptoAssetsListParamsOrderingMinusPrimitive                CryptoAssetsListParamsOrdering = "-primitive"
+	CryptoAssetsListParamsOrderingMinusProductGroupName         CryptoAssetsListParamsOrdering = "-product_group_name"
+	CryptoAssetsListParamsOrderingMinusProductName              CryptoAssetsListParamsOrdering = "-product_name"
+	CryptoAssetsListParamsOrderingName                          CryptoAssetsListParamsOrdering = "name"
+	CryptoAssetsListParamsOrderingNistQuantumSecurityLevel      CryptoAssetsListParamsOrdering = "nist_quantum_security_level"
+	CryptoAssetsListParamsOrderingNotValidAfter                 CryptoAssetsListParamsOrdering = "not_valid_after"
+	CryptoAssetsListParamsOrderingOriginServiceName             CryptoAssetsListParamsOrdering = "origin_service_name"
+	CryptoAssetsListParamsOrderingPrimitive                     CryptoAssetsListParamsOrdering = "primitive"
+	CryptoAssetsListParamsOrderingProductGroupName              CryptoAssetsListParamsOrdering = "product_group_name"
+	CryptoAssetsListParamsOrderingProductName                   CryptoAssetsListParamsOrdering = "product_name"
+)
+
+// Valid indicates whether the value is a known member of the CryptoAssetsListParamsOrdering enum.
+func (e CryptoAssetsListParamsOrdering) Valid() bool {
+	switch e {
+	case CryptoAssetsListParamsOrderingAlgorithm:
+		return true
+	case CryptoAssetsListParamsOrderingAlgorithmFamily:
+		return true
+	case CryptoAssetsListParamsOrderingAssetType:
+		return true
+	case CryptoAssetsListParamsOrderingBranchName:
+		return true
+	case CryptoAssetsListParamsOrderingKeySize:
+		return true
+	case CryptoAssetsListParamsOrderingLastChange:
+		return true
+	case CryptoAssetsListParamsOrderingMaterialType:
+		return true
+	case CryptoAssetsListParamsOrderingMinusAlgorithm:
+		return true
+	case CryptoAssetsListParamsOrderingMinusAlgorithmFamily:
+		return true
+	case CryptoAssetsListParamsOrderingMinusAssetType:
+		return true
+	case CryptoAssetsListParamsOrderingMinusBranchName:
+		return true
+	case CryptoAssetsListParamsOrderingMinusKeySize:
+		return true
+	case CryptoAssetsListParamsOrderingMinusLastChange:
+		return true
+	case CryptoAssetsListParamsOrderingMinusMaterialType:
+		return true
+	case CryptoAssetsListParamsOrderingMinusName:
+		return true
+	case CryptoAssetsListParamsOrderingMinusNistQuantumSecurityLevel:
+		return true
+	case CryptoAssetsListParamsOrderingMinusNotValidAfter:
+		return true
+	case CryptoAssetsListParamsOrderingMinusOriginServiceName:
+		return true
+	case CryptoAssetsListParamsOrderingMinusPrimitive:
+		return true
+	case CryptoAssetsListParamsOrderingMinusProductGroupName:
+		return true
+	case CryptoAssetsListParamsOrderingMinusProductName:
+		return true
+	case CryptoAssetsListParamsOrderingName:
+		return true
+	case CryptoAssetsListParamsOrderingNistQuantumSecurityLevel:
+		return true
+	case CryptoAssetsListParamsOrderingNotValidAfter:
+		return true
+	case CryptoAssetsListParamsOrderingOriginServiceName:
+		return true
+	case CryptoAssetsListParamsOrderingPrimitive:
+		return true
+	case CryptoAssetsListParamsOrderingProductGroupName:
+		return true
+	case CryptoAssetsListParamsOrderingProductName:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for CryptoAssetsListParamsPrimitive.
+const (
+	CryptoAssetsListParamsPrimitiveAe           CryptoAssetsListParamsPrimitive = "ae"
+	CryptoAssetsListParamsPrimitiveBlockCipher  CryptoAssetsListParamsPrimitive = "block-cipher"
+	CryptoAssetsListParamsPrimitiveCombiner     CryptoAssetsListParamsPrimitive = "combiner"
+	CryptoAssetsListParamsPrimitiveDrbg         CryptoAssetsListParamsPrimitive = "drbg"
+	CryptoAssetsListParamsPrimitiveHash         CryptoAssetsListParamsPrimitive = "hash"
+	CryptoAssetsListParamsPrimitiveKdf          CryptoAssetsListParamsPrimitive = "kdf"
+	CryptoAssetsListParamsPrimitiveKem          CryptoAssetsListParamsPrimitive = "kem"
+	CryptoAssetsListParamsPrimitiveKeyAgree     CryptoAssetsListParamsPrimitive = "key-agree"
+	CryptoAssetsListParamsPrimitiveKeyWrap      CryptoAssetsListParamsPrimitive = "key-wrap"
+	CryptoAssetsListParamsPrimitiveMac          CryptoAssetsListParamsPrimitive = "mac"
+	CryptoAssetsListParamsPrimitiveOther        CryptoAssetsListParamsPrimitive = "other"
+	CryptoAssetsListParamsPrimitivePke          CryptoAssetsListParamsPrimitive = "pke"
+	CryptoAssetsListParamsPrimitiveSignature    CryptoAssetsListParamsPrimitive = "signature"
+	CryptoAssetsListParamsPrimitiveStreamCipher CryptoAssetsListParamsPrimitive = "stream-cipher"
+	CryptoAssetsListParamsPrimitiveUnknown      CryptoAssetsListParamsPrimitive = "unknown"
+	CryptoAssetsListParamsPrimitiveXof          CryptoAssetsListParamsPrimitive = "xof"
+)
+
+// Valid indicates whether the value is a known member of the CryptoAssetsListParamsPrimitive enum.
+func (e CryptoAssetsListParamsPrimitive) Valid() bool {
+	switch e {
+	case CryptoAssetsListParamsPrimitiveAe:
+		return true
+	case CryptoAssetsListParamsPrimitiveBlockCipher:
+		return true
+	case CryptoAssetsListParamsPrimitiveCombiner:
+		return true
+	case CryptoAssetsListParamsPrimitiveDrbg:
+		return true
+	case CryptoAssetsListParamsPrimitiveHash:
+		return true
+	case CryptoAssetsListParamsPrimitiveKdf:
+		return true
+	case CryptoAssetsListParamsPrimitiveKem:
+		return true
+	case CryptoAssetsListParamsPrimitiveKeyAgree:
+		return true
+	case CryptoAssetsListParamsPrimitiveKeyWrap:
+		return true
+	case CryptoAssetsListParamsPrimitiveMac:
+		return true
+	case CryptoAssetsListParamsPrimitiveOther:
+		return true
+	case CryptoAssetsListParamsPrimitivePke:
+		return true
+	case CryptoAssetsListParamsPrimitiveSignature:
+		return true
+	case CryptoAssetsListParamsPrimitiveStreamCipher:
+		return true
+	case CryptoAssetsListParamsPrimitiveUnknown:
+		return true
+	case CryptoAssetsListParamsPrimitiveXof:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for EvidencesListParamsOrdering.
 const (
 	EvidencesListParamsOrderingMinusName        EvidencesListParamsOrdering = "-name"
@@ -1394,6 +2141,30 @@ func (e GeneralRulesListParamsOrdering) Valid() bool {
 	case GeneralRulesListParamsOrderingScannerPrefix:
 		return true
 	case GeneralRulesListParamsOrderingTitle:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for InstancePermissionsListParamsOrdering.
+const (
+	InstancePermissionsListParamsOrderingArea      InstancePermissionsListParamsOrdering = "area"
+	InstancePermissionsListParamsOrderingMinusArea InstancePermissionsListParamsOrdering = "-area"
+	InstancePermissionsListParamsOrderingMinusRole InstancePermissionsListParamsOrdering = "-role"
+	InstancePermissionsListParamsOrderingRole      InstancePermissionsListParamsOrdering = "role"
+)
+
+// Valid indicates whether the value is a known member of the InstancePermissionsListParamsOrdering enum.
+func (e InstancePermissionsListParamsOrdering) Valid() bool {
+	switch e {
+	case InstancePermissionsListParamsOrderingArea:
+		return true
+	case InstancePermissionsListParamsOrderingMinusArea:
+		return true
+	case InstancePermissionsListParamsOrderingMinusRole:
+		return true
+	case InstancePermissionsListParamsOrderingRole:
 		return true
 	default:
 		return false
@@ -1505,6 +2276,7 @@ func (e LicenseComponentIdsListParamsEvaluationResult) Valid() bool {
 // Defines values for LicenseComponentIdsListParamsOrdering.
 const (
 	LicenseComponentIdsListParamsOrderingBranchName                      LicenseComponentIdsListParamsOrdering = "branch_name"
+	LicenseComponentIdsListParamsOrderingComponentNameVersion            LicenseComponentIdsListParamsOrdering = "component_name_version"
 	LicenseComponentIdsListParamsOrderingComponentNameVersionType        LicenseComponentIdsListParamsOrdering = "component_name_version_type"
 	LicenseComponentIdsListParamsOrderingComponentPurlType               LicenseComponentIdsListParamsOrdering = "component_purl_type"
 	LicenseComponentIdsListParamsOrderingComponentType                   LicenseComponentIdsListParamsOrdering = "component_type"
@@ -1516,6 +2288,7 @@ const (
 	LicenseComponentIdsListParamsOrderingLicenseDataSpdxId               LicenseComponentIdsListParamsOrdering = "license_data.spdx_id"
 	LicenseComponentIdsListParamsOrderingManualConcludedComment          LicenseComponentIdsListParamsOrdering = "manual_concluded_comment"
 	LicenseComponentIdsListParamsOrderingMinusBranchName                 LicenseComponentIdsListParamsOrdering = "-branch_name"
+	LicenseComponentIdsListParamsOrderingMinusComponentNameVersion       LicenseComponentIdsListParamsOrdering = "-component_name_version"
 	LicenseComponentIdsListParamsOrderingMinusComponentNameVersionType   LicenseComponentIdsListParamsOrdering = "-component_name_version_type"
 	LicenseComponentIdsListParamsOrderingMinusComponentPurlType          LicenseComponentIdsListParamsOrdering = "-component_purl_type"
 	LicenseComponentIdsListParamsOrderingMinusComponentType              LicenseComponentIdsListParamsOrdering = "-component_type"
@@ -1539,6 +2312,8 @@ func (e LicenseComponentIdsListParamsOrdering) Valid() bool {
 	switch e {
 	case LicenseComponentIdsListParamsOrderingBranchName:
 		return true
+	case LicenseComponentIdsListParamsOrderingComponentNameVersion:
+		return true
 	case LicenseComponentIdsListParamsOrderingComponentNameVersionType:
 		return true
 	case LicenseComponentIdsListParamsOrderingComponentPurlType:
@@ -1560,6 +2335,8 @@ func (e LicenseComponentIdsListParamsOrdering) Valid() bool {
 	case LicenseComponentIdsListParamsOrderingManualConcludedComment:
 		return true
 	case LicenseComponentIdsListParamsOrderingMinusBranchName:
+		return true
+	case LicenseComponentIdsListParamsOrderingMinusComponentNameVersion:
 		return true
 	case LicenseComponentIdsListParamsOrderingMinusComponentNameVersionType:
 		return true
@@ -1679,6 +2456,7 @@ func (e LicenseComponentsListParamsEvaluationResult) Valid() bool {
 // Defines values for LicenseComponentsListParamsOrdering.
 const (
 	LicenseComponentsListParamsOrderingBranchName                      LicenseComponentsListParamsOrdering = "branch_name"
+	LicenseComponentsListParamsOrderingComponentNameVersion            LicenseComponentsListParamsOrdering = "component_name_version"
 	LicenseComponentsListParamsOrderingComponentNameVersionType        LicenseComponentsListParamsOrdering = "component_name_version_type"
 	LicenseComponentsListParamsOrderingComponentPurlType               LicenseComponentsListParamsOrdering = "component_purl_type"
 	LicenseComponentsListParamsOrderingComponentType                   LicenseComponentsListParamsOrdering = "component_type"
@@ -1690,6 +2468,7 @@ const (
 	LicenseComponentsListParamsOrderingLicenseDataSpdxId               LicenseComponentsListParamsOrdering = "license_data.spdx_id"
 	LicenseComponentsListParamsOrderingManualConcludedComment          LicenseComponentsListParamsOrdering = "manual_concluded_comment"
 	LicenseComponentsListParamsOrderingMinusBranchName                 LicenseComponentsListParamsOrdering = "-branch_name"
+	LicenseComponentsListParamsOrderingMinusComponentNameVersion       LicenseComponentsListParamsOrdering = "-component_name_version"
 	LicenseComponentsListParamsOrderingMinusComponentNameVersionType   LicenseComponentsListParamsOrdering = "-component_name_version_type"
 	LicenseComponentsListParamsOrderingMinusComponentPurlType          LicenseComponentsListParamsOrdering = "-component_purl_type"
 	LicenseComponentsListParamsOrderingMinusComponentType              LicenseComponentsListParamsOrdering = "-component_type"
@@ -1713,6 +2492,8 @@ func (e LicenseComponentsListParamsOrdering) Valid() bool {
 	switch e {
 	case LicenseComponentsListParamsOrderingBranchName:
 		return true
+	case LicenseComponentsListParamsOrderingComponentNameVersion:
+		return true
 	case LicenseComponentsListParamsOrderingComponentNameVersionType:
 		return true
 	case LicenseComponentsListParamsOrderingComponentPurlType:
@@ -1734,6 +2515,8 @@ func (e LicenseComponentsListParamsOrdering) Valid() bool {
 	case LicenseComponentsListParamsOrderingManualConcludedComment:
 		return true
 	case LicenseComponentsListParamsOrderingMinusBranchName:
+		return true
+	case LicenseComponentsListParamsOrderingMinusComponentNameVersion:
 		return true
 	case LicenseComponentsListParamsOrderingMinusComponentNameVersionType:
 		return true
@@ -1862,6 +2645,48 @@ func (e LicenseGroupsListParamsOrdering) Valid() bool {
 	case LicenseGroupsListParamsOrderingMinusName:
 		return true
 	case LicenseGroupsListParamsOrderingName:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for LicenseNamesListParamsOrdering.
+const (
+	LicenseNamesListParamsOrderingIsDeprecated          LicenseNamesListParamsOrdering = "is_deprecated"
+	LicenseNamesListParamsOrderingIsOsiApproved         LicenseNamesListParamsOrdering = "is_osi_approved"
+	LicenseNamesListParamsOrderingMinusIsDeprecated     LicenseNamesListParamsOrdering = "-is_deprecated"
+	LicenseNamesListParamsOrderingMinusIsOsiApproved    LicenseNamesListParamsOrdering = "-is_osi_approved"
+	LicenseNamesListParamsOrderingMinusName             LicenseNamesListParamsOrdering = "-name"
+	LicenseNamesListParamsOrderingMinusScancodeCategory LicenseNamesListParamsOrdering = "-scancode_category"
+	LicenseNamesListParamsOrderingMinusSpdxId           LicenseNamesListParamsOrdering = "-spdx_id"
+	LicenseNamesListParamsOrderingName                  LicenseNamesListParamsOrdering = "name"
+	LicenseNamesListParamsOrderingScancodeCategory      LicenseNamesListParamsOrdering = "scancode_category"
+	LicenseNamesListParamsOrderingSpdxId                LicenseNamesListParamsOrdering = "spdx_id"
+)
+
+// Valid indicates whether the value is a known member of the LicenseNamesListParamsOrdering enum.
+func (e LicenseNamesListParamsOrdering) Valid() bool {
+	switch e {
+	case LicenseNamesListParamsOrderingIsDeprecated:
+		return true
+	case LicenseNamesListParamsOrderingIsOsiApproved:
+		return true
+	case LicenseNamesListParamsOrderingMinusIsDeprecated:
+		return true
+	case LicenseNamesListParamsOrderingMinusIsOsiApproved:
+		return true
+	case LicenseNamesListParamsOrderingMinusName:
+		return true
+	case LicenseNamesListParamsOrderingMinusScancodeCategory:
+		return true
+	case LicenseNamesListParamsOrderingMinusSpdxId:
+		return true
+	case LicenseNamesListParamsOrderingName:
+		return true
+	case LicenseNamesListParamsOrderingScancodeCategory:
+		return true
+	case LicenseNamesListParamsOrderingSpdxId:
 		return true
 	default:
 		return false
@@ -2047,14 +2872,16 @@ func (e LicensePolicyMembersListParamsOrdering) Valid() bool {
 
 // Defines values for LicensesListParamsOrdering.
 const (
-	LicensesListParamsOrderingIsDeprecated       LicensesListParamsOrdering = "is_deprecated"
-	LicensesListParamsOrderingIsOsiApproved      LicensesListParamsOrdering = "is_osi_approved"
-	LicensesListParamsOrderingMinusIsDeprecated  LicensesListParamsOrdering = "-is_deprecated"
-	LicensesListParamsOrderingMinusIsOsiApproved LicensesListParamsOrdering = "-is_osi_approved"
-	LicensesListParamsOrderingMinusName          LicensesListParamsOrdering = "-name"
-	LicensesListParamsOrderingMinusSpdxId        LicensesListParamsOrdering = "-spdx_id"
-	LicensesListParamsOrderingName               LicensesListParamsOrdering = "name"
-	LicensesListParamsOrderingSpdxId             LicensesListParamsOrdering = "spdx_id"
+	LicensesListParamsOrderingIsDeprecated          LicensesListParamsOrdering = "is_deprecated"
+	LicensesListParamsOrderingIsOsiApproved         LicensesListParamsOrdering = "is_osi_approved"
+	LicensesListParamsOrderingMinusIsDeprecated     LicensesListParamsOrdering = "-is_deprecated"
+	LicensesListParamsOrderingMinusIsOsiApproved    LicensesListParamsOrdering = "-is_osi_approved"
+	LicensesListParamsOrderingMinusName             LicensesListParamsOrdering = "-name"
+	LicensesListParamsOrderingMinusScancodeCategory LicensesListParamsOrdering = "-scancode_category"
+	LicensesListParamsOrderingMinusSpdxId           LicensesListParamsOrdering = "-spdx_id"
+	LicensesListParamsOrderingName                  LicensesListParamsOrdering = "name"
+	LicensesListParamsOrderingScancodeCategory      LicensesListParamsOrdering = "scancode_category"
+	LicensesListParamsOrderingSpdxId                LicensesListParamsOrdering = "spdx_id"
 )
 
 // Valid indicates whether the value is a known member of the LicensesListParamsOrdering enum.
@@ -2070,9 +2897,13 @@ func (e LicensesListParamsOrdering) Valid() bool {
 		return true
 	case LicensesListParamsOrderingMinusName:
 		return true
+	case LicensesListParamsOrderingMinusScancodeCategory:
+		return true
 	case LicensesListParamsOrderingMinusSpdxId:
 		return true
 	case LicensesListParamsOrderingName:
+		return true
+	case LicensesListParamsOrderingScancodeCategory:
 		return true
 	case LicensesListParamsOrderingSpdxId:
 		return true
@@ -2810,6 +3641,33 @@ func (e ObservationTitlesListParamsCurrentStatus) Valid() bool {
 	}
 }
 
+// Defines values for ObservationTitlesListParamsLastAssessmentStatus.
+const (
+	ObservationTitlesListParamsLastAssessmentStatusApproved          ObservationTitlesListParamsLastAssessmentStatus = "Approved"
+	ObservationTitlesListParamsLastAssessmentStatusApprovedWithEdits ObservationTitlesListParamsLastAssessmentStatus = "Approved with edits"
+	ObservationTitlesListParamsLastAssessmentStatusNeedsApproval     ObservationTitlesListParamsLastAssessmentStatus = "Needs approval"
+	ObservationTitlesListParamsLastAssessmentStatusRejected          ObservationTitlesListParamsLastAssessmentStatus = "Rejected"
+	ObservationTitlesListParamsLastAssessmentStatusRemoved           ObservationTitlesListParamsLastAssessmentStatus = "Removed"
+)
+
+// Valid indicates whether the value is a known member of the ObservationTitlesListParamsLastAssessmentStatus enum.
+func (e ObservationTitlesListParamsLastAssessmentStatus) Valid() bool {
+	switch e {
+	case ObservationTitlesListParamsLastAssessmentStatusApproved:
+		return true
+	case ObservationTitlesListParamsLastAssessmentStatusApprovedWithEdits:
+		return true
+	case ObservationTitlesListParamsLastAssessmentStatusNeedsApproval:
+		return true
+	case ObservationTitlesListParamsLastAssessmentStatusRejected:
+		return true
+	case ObservationTitlesListParamsLastAssessmentStatusRemoved:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ObservationTitlesListParamsOrdering.
 const (
 	ObservationTitlesListParamsOrderingBranchName                             ObservationTitlesListParamsOrdering = "branch_name"
@@ -2820,6 +3678,7 @@ const (
 	ObservationTitlesListParamsOrderingFixAvailable                           ObservationTitlesListParamsOrdering = "fix_available"
 	ObservationTitlesListParamsOrderingHasPotentialDuplicates                 ObservationTitlesListParamsOrdering = "has_potential_duplicates"
 	ObservationTitlesListParamsOrderingId                                     ObservationTitlesListParamsOrdering = "id"
+	ObservationTitlesListParamsOrderingLastAssessment                         ObservationTitlesListParamsOrdering = "last_assessment"
 	ObservationTitlesListParamsOrderingLastObservationLog                     ObservationTitlesListParamsOrdering = "last_observation_log"
 	ObservationTitlesListParamsOrderingMinusBranchName                        ObservationTitlesListParamsOrdering = "-branch_name"
 	ObservationTitlesListParamsOrderingMinusCurrentPriority                   ObservationTitlesListParamsOrdering = "-current_priority"
@@ -2829,6 +3688,7 @@ const (
 	ObservationTitlesListParamsOrderingMinusFixAvailable                      ObservationTitlesListParamsOrdering = "-fix_available"
 	ObservationTitlesListParamsOrderingMinusHasPotentialDuplicates            ObservationTitlesListParamsOrdering = "-has_potential_duplicates"
 	ObservationTitlesListParamsOrderingMinusId                                ObservationTitlesListParamsOrdering = "-id"
+	ObservationTitlesListParamsOrderingMinusLastAssessment                    ObservationTitlesListParamsOrdering = "-last_assessment"
 	ObservationTitlesListParamsOrderingMinusLastObservationLog                ObservationTitlesListParamsOrdering = "-last_observation_log"
 	ObservationTitlesListParamsOrderingMinusOriginCloudQualifiedResource      ObservationTitlesListParamsOrdering = "-origin_cloud_qualified_resource"
 	ObservationTitlesListParamsOrderingMinusOriginComponentNameVersion        ObservationTitlesListParamsOrdering = "-origin_component_name_version"
@@ -2881,6 +3741,8 @@ func (e ObservationTitlesListParamsOrdering) Valid() bool {
 		return true
 	case ObservationTitlesListParamsOrderingId:
 		return true
+	case ObservationTitlesListParamsOrderingLastAssessment:
+		return true
 	case ObservationTitlesListParamsOrderingLastObservationLog:
 		return true
 	case ObservationTitlesListParamsOrderingMinusBranchName:
@@ -2898,6 +3760,8 @@ func (e ObservationTitlesListParamsOrdering) Valid() bool {
 	case ObservationTitlesListParamsOrderingMinusHasPotentialDuplicates:
 		return true
 	case ObservationTitlesListParamsOrderingMinusId:
+		return true
+	case ObservationTitlesListParamsOrderingMinusLastAssessment:
 		return true
 	case ObservationTitlesListParamsOrderingMinusLastObservationLog:
 		return true
@@ -3035,6 +3899,33 @@ func (e ObservationsListParamsCurrentStatus) Valid() bool {
 	}
 }
 
+// Defines values for ObservationsListParamsLastAssessmentStatus.
+const (
+	ObservationsListParamsLastAssessmentStatusApproved          ObservationsListParamsLastAssessmentStatus = "Approved"
+	ObservationsListParamsLastAssessmentStatusApprovedWithEdits ObservationsListParamsLastAssessmentStatus = "Approved with edits"
+	ObservationsListParamsLastAssessmentStatusNeedsApproval     ObservationsListParamsLastAssessmentStatus = "Needs approval"
+	ObservationsListParamsLastAssessmentStatusRejected          ObservationsListParamsLastAssessmentStatus = "Rejected"
+	ObservationsListParamsLastAssessmentStatusRemoved           ObservationsListParamsLastAssessmentStatus = "Removed"
+)
+
+// Valid indicates whether the value is a known member of the ObservationsListParamsLastAssessmentStatus enum.
+func (e ObservationsListParamsLastAssessmentStatus) Valid() bool {
+	switch e {
+	case ObservationsListParamsLastAssessmentStatusApproved:
+		return true
+	case ObservationsListParamsLastAssessmentStatusApprovedWithEdits:
+		return true
+	case ObservationsListParamsLastAssessmentStatusNeedsApproval:
+		return true
+	case ObservationsListParamsLastAssessmentStatusRejected:
+		return true
+	case ObservationsListParamsLastAssessmentStatusRemoved:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ObservationsListParamsOrdering.
 const (
 	ObservationsListParamsOrderingBranchName                             ObservationsListParamsOrdering = "branch_name"
@@ -3045,6 +3936,7 @@ const (
 	ObservationsListParamsOrderingFixAvailable                           ObservationsListParamsOrdering = "fix_available"
 	ObservationsListParamsOrderingHasPotentialDuplicates                 ObservationsListParamsOrdering = "has_potential_duplicates"
 	ObservationsListParamsOrderingId                                     ObservationsListParamsOrdering = "id"
+	ObservationsListParamsOrderingLastAssessment                         ObservationsListParamsOrdering = "last_assessment"
 	ObservationsListParamsOrderingLastObservationLog                     ObservationsListParamsOrdering = "last_observation_log"
 	ObservationsListParamsOrderingMinusBranchName                        ObservationsListParamsOrdering = "-branch_name"
 	ObservationsListParamsOrderingMinusCurrentPriority                   ObservationsListParamsOrdering = "-current_priority"
@@ -3054,6 +3946,7 @@ const (
 	ObservationsListParamsOrderingMinusFixAvailable                      ObservationsListParamsOrdering = "-fix_available"
 	ObservationsListParamsOrderingMinusHasPotentialDuplicates            ObservationsListParamsOrdering = "-has_potential_duplicates"
 	ObservationsListParamsOrderingMinusId                                ObservationsListParamsOrdering = "-id"
+	ObservationsListParamsOrderingMinusLastAssessment                    ObservationsListParamsOrdering = "-last_assessment"
 	ObservationsListParamsOrderingMinusLastObservationLog                ObservationsListParamsOrdering = "-last_observation_log"
 	ObservationsListParamsOrderingMinusOriginCloudQualifiedResource      ObservationsListParamsOrdering = "-origin_cloud_qualified_resource"
 	ObservationsListParamsOrderingMinusOriginComponentNameVersion        ObservationsListParamsOrdering = "-origin_component_name_version"
@@ -3106,6 +3999,8 @@ func (e ObservationsListParamsOrdering) Valid() bool {
 		return true
 	case ObservationsListParamsOrderingId:
 		return true
+	case ObservationsListParamsOrderingLastAssessment:
+		return true
 	case ObservationsListParamsOrderingLastObservationLog:
 		return true
 	case ObservationsListParamsOrderingMinusBranchName:
@@ -3123,6 +4018,8 @@ func (e ObservationsListParamsOrdering) Valid() bool {
 	case ObservationsListParamsOrderingMinusHasPotentialDuplicates:
 		return true
 	case ObservationsListParamsOrderingMinusId:
+		return true
+	case ObservationsListParamsOrderingMinusLastAssessment:
 		return true
 	case ObservationsListParamsOrderingMinusLastObservationLog:
 		return true
@@ -3464,6 +4361,150 @@ func (e PotentialDuplicatesListParamsStatus) Valid() bool {
 	}
 }
 
+// Defines values for ProductAuditEventsListParamsObjectType.
+const (
+	ProductAuditEventsListParamsObjectTypeAPIConfiguration                      ProductAuditEventsListParamsObjectType = "API configuration"
+	ProductAuditEventsListParamsObjectTypeAPIToken                              ProductAuditEventsListParamsObjectType = "API token"
+	ProductAuditEventsListParamsObjectTypeAssessment                            ProductAuditEventsListParamsObjectType = "Assessment"
+	ProductAuditEventsListParamsObjectTypeAuthorizationGroup                    ProductAuditEventsListParamsObjectType = "Authorization group"
+	ProductAuditEventsListParamsObjectTypeAuthorizationGroupMember              ProductAuditEventsListParamsObjectType = "Authorization group member"
+	ProductAuditEventsListParamsObjectTypeBranch                                ProductAuditEventsListParamsObjectType = "Branch"
+	ProductAuditEventsListParamsObjectTypeGeneralRule                           ProductAuditEventsListParamsObjectType = "General rule"
+	ProductAuditEventsListParamsObjectTypeGlobalWebhook                         ProductAuditEventsListParamsObjectType = "Global webhook"
+	ProductAuditEventsListParamsObjectTypeImportedVEXDocument                   ProductAuditEventsListParamsObjectType = "Imported VEX document"
+	ProductAuditEventsListParamsObjectTypeInstancePermission                    ProductAuditEventsListParamsObjectType = "Instance permission"
+	ProductAuditEventsListParamsObjectTypeJWTSecret                             ProductAuditEventsListParamsObjectType = "JWT secret"
+	ProductAuditEventsListParamsObjectTypeLicenseGroup                          ProductAuditEventsListParamsObjectType = "License group"
+	ProductAuditEventsListParamsObjectTypeLicenseGroupAuthorizationGroupMember  ProductAuditEventsListParamsObjectType = "License group authorization group member"
+	ProductAuditEventsListParamsObjectTypeLicenseGroupMember                    ProductAuditEventsListParamsObjectType = "License group member"
+	ProductAuditEventsListParamsObjectTypeLicensePolicy                         ProductAuditEventsListParamsObjectType = "License policy"
+	ProductAuditEventsListParamsObjectTypeLicensePolicyAuthorizationGroupMember ProductAuditEventsListParamsObjectType = "License policy authorization group member"
+	ProductAuditEventsListParamsObjectTypeLicensePolicyItem                     ProductAuditEventsListParamsObjectType = "License policy item"
+	ProductAuditEventsListParamsObjectTypeLicensePolicyMember                   ProductAuditEventsListParamsObjectType = "License policy member"
+	ProductAuditEventsListParamsObjectTypeProduct                               ProductAuditEventsListParamsObjectType = "Product"
+	ProductAuditEventsListParamsObjectTypeProductAuthorizationGroupMember       ProductAuditEventsListParamsObjectType = "Product authorization group member"
+	ProductAuditEventsListParamsObjectTypeProductMember                         ProductAuditEventsListParamsObjectType = "Product member"
+	ProductAuditEventsListParamsObjectTypeProductRule                           ProductAuditEventsListParamsObjectType = "Product rule"
+	ProductAuditEventsListParamsObjectTypeScanCodeIoProject                     ProductAuditEventsListParamsObjectType = "ScanCode.io project"
+	ProductAuditEventsListParamsObjectTypeService                               ProductAuditEventsListParamsObjectType = "Service"
+	ProductAuditEventsListParamsObjectTypeSettings                              ProductAuditEventsListParamsObjectType = "Settings"
+	ProductAuditEventsListParamsObjectTypeUser                                  ProductAuditEventsListParamsObjectType = "User"
+	ProductAuditEventsListParamsObjectTypeVEXCounter                            ProductAuditEventsListParamsObjectType = "VEX counter"
+	ProductAuditEventsListParamsObjectTypeWebhook                               ProductAuditEventsListParamsObjectType = "Webhook"
+)
+
+// Valid indicates whether the value is a known member of the ProductAuditEventsListParamsObjectType enum.
+func (e ProductAuditEventsListParamsObjectType) Valid() bool {
+	switch e {
+	case ProductAuditEventsListParamsObjectTypeAPIConfiguration:
+		return true
+	case ProductAuditEventsListParamsObjectTypeAPIToken:
+		return true
+	case ProductAuditEventsListParamsObjectTypeAssessment:
+		return true
+	case ProductAuditEventsListParamsObjectTypeAuthorizationGroup:
+		return true
+	case ProductAuditEventsListParamsObjectTypeAuthorizationGroupMember:
+		return true
+	case ProductAuditEventsListParamsObjectTypeBranch:
+		return true
+	case ProductAuditEventsListParamsObjectTypeGeneralRule:
+		return true
+	case ProductAuditEventsListParamsObjectTypeGlobalWebhook:
+		return true
+	case ProductAuditEventsListParamsObjectTypeImportedVEXDocument:
+		return true
+	case ProductAuditEventsListParamsObjectTypeInstancePermission:
+		return true
+	case ProductAuditEventsListParamsObjectTypeJWTSecret:
+		return true
+	case ProductAuditEventsListParamsObjectTypeLicenseGroup:
+		return true
+	case ProductAuditEventsListParamsObjectTypeLicenseGroupAuthorizationGroupMember:
+		return true
+	case ProductAuditEventsListParamsObjectTypeLicenseGroupMember:
+		return true
+	case ProductAuditEventsListParamsObjectTypeLicensePolicy:
+		return true
+	case ProductAuditEventsListParamsObjectTypeLicensePolicyAuthorizationGroupMember:
+		return true
+	case ProductAuditEventsListParamsObjectTypeLicensePolicyItem:
+		return true
+	case ProductAuditEventsListParamsObjectTypeLicensePolicyMember:
+		return true
+	case ProductAuditEventsListParamsObjectTypeProduct:
+		return true
+	case ProductAuditEventsListParamsObjectTypeProductAuthorizationGroupMember:
+		return true
+	case ProductAuditEventsListParamsObjectTypeProductMember:
+		return true
+	case ProductAuditEventsListParamsObjectTypeProductRule:
+		return true
+	case ProductAuditEventsListParamsObjectTypeScanCodeIoProject:
+		return true
+	case ProductAuditEventsListParamsObjectTypeService:
+		return true
+	case ProductAuditEventsListParamsObjectTypeSettings:
+		return true
+	case ProductAuditEventsListParamsObjectTypeUser:
+		return true
+	case ProductAuditEventsListParamsObjectTypeVEXCounter:
+		return true
+	case ProductAuditEventsListParamsObjectTypeWebhook:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ProductAuditEventsListParamsOrdering.
+const (
+	ProductAuditEventsListParamsOrderingAction            ProductAuditEventsListParamsOrdering = "action"
+	ProductAuditEventsListParamsOrderingCreated           ProductAuditEventsListParamsOrdering = "created"
+	ProductAuditEventsListParamsOrderingMinusAction       ProductAuditEventsListParamsOrdering = "-action"
+	ProductAuditEventsListParamsOrderingMinusCreated      ProductAuditEventsListParamsOrdering = "-created"
+	ProductAuditEventsListParamsOrderingMinusObjectName   ProductAuditEventsListParamsOrdering = "-object_name"
+	ProductAuditEventsListParamsOrderingMinusObjectType   ProductAuditEventsListParamsOrdering = "-object_type"
+	ProductAuditEventsListParamsOrderingMinusProductName  ProductAuditEventsListParamsOrdering = "-product_name"
+	ProductAuditEventsListParamsOrderingMinusUserFullName ProductAuditEventsListParamsOrdering = "-user_full_name"
+	ProductAuditEventsListParamsOrderingObjectName        ProductAuditEventsListParamsOrdering = "object_name"
+	ProductAuditEventsListParamsOrderingObjectType        ProductAuditEventsListParamsOrdering = "object_type"
+	ProductAuditEventsListParamsOrderingProductName       ProductAuditEventsListParamsOrdering = "product_name"
+	ProductAuditEventsListParamsOrderingUserFullName      ProductAuditEventsListParamsOrdering = "user_full_name"
+)
+
+// Valid indicates whether the value is a known member of the ProductAuditEventsListParamsOrdering enum.
+func (e ProductAuditEventsListParamsOrdering) Valid() bool {
+	switch e {
+	case ProductAuditEventsListParamsOrderingAction:
+		return true
+	case ProductAuditEventsListParamsOrderingCreated:
+		return true
+	case ProductAuditEventsListParamsOrderingMinusAction:
+		return true
+	case ProductAuditEventsListParamsOrderingMinusCreated:
+		return true
+	case ProductAuditEventsListParamsOrderingMinusObjectName:
+		return true
+	case ProductAuditEventsListParamsOrderingMinusObjectType:
+		return true
+	case ProductAuditEventsListParamsOrderingMinusProductName:
+		return true
+	case ProductAuditEventsListParamsOrderingMinusUserFullName:
+		return true
+	case ProductAuditEventsListParamsOrderingObjectName:
+		return true
+	case ProductAuditEventsListParamsOrderingObjectType:
+		return true
+	case ProductAuditEventsListParamsOrderingProductName:
+		return true
+	case ProductAuditEventsListParamsOrderingUserFullName:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ProductAuthorizationGroupMembersListParamsOrdering.
 const (
 	ProductAuthorizationGroupMembersListParamsOrderingAuthorizationGroupDataName      ProductAuthorizationGroupMembersListParamsOrdering = "authorization_group_data.name"
@@ -3524,6 +4565,72 @@ func (e ProductGroupsListParamsOrdering) Valid() bool {
 	case ProductGroupsListParamsOrderingMinusName:
 		return true
 	case ProductGroupsListParamsOrderingName:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ProductInvitationsListParamsOrdering.
+const (
+	ProductInvitationsListParamsOrderingCreated              ProductInvitationsListParamsOrdering = "created"
+	ProductInvitationsListParamsOrderingEmail                ProductInvitationsListParamsOrdering = "email"
+	ProductInvitationsListParamsOrderingExpiresAt            ProductInvitationsListParamsOrdering = "expires_at"
+	ProductInvitationsListParamsOrderingMinusCreated         ProductInvitationsListParamsOrdering = "-created"
+	ProductInvitationsListParamsOrderingMinusEmail           ProductInvitationsListParamsOrdering = "-email"
+	ProductInvitationsListParamsOrderingMinusExpiresAt       ProductInvitationsListParamsOrdering = "-expires_at"
+	ProductInvitationsListParamsOrderingMinusProductDataName ProductInvitationsListParamsOrdering = "-product_data.name"
+	ProductInvitationsListParamsOrderingMinusRole            ProductInvitationsListParamsOrdering = "-role"
+	ProductInvitationsListParamsOrderingProductDataName      ProductInvitationsListParamsOrdering = "product_data.name"
+	ProductInvitationsListParamsOrderingRole                 ProductInvitationsListParamsOrdering = "role"
+)
+
+// Valid indicates whether the value is a known member of the ProductInvitationsListParamsOrdering enum.
+func (e ProductInvitationsListParamsOrdering) Valid() bool {
+	switch e {
+	case ProductInvitationsListParamsOrderingCreated:
+		return true
+	case ProductInvitationsListParamsOrderingEmail:
+		return true
+	case ProductInvitationsListParamsOrderingExpiresAt:
+		return true
+	case ProductInvitationsListParamsOrderingMinusCreated:
+		return true
+	case ProductInvitationsListParamsOrderingMinusEmail:
+		return true
+	case ProductInvitationsListParamsOrderingMinusExpiresAt:
+		return true
+	case ProductInvitationsListParamsOrderingMinusProductDataName:
+		return true
+	case ProductInvitationsListParamsOrderingMinusRole:
+		return true
+	case ProductInvitationsListParamsOrderingProductDataName:
+		return true
+	case ProductInvitationsListParamsOrderingRole:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ProductInvitationsListParamsStatus.
+const (
+	ProductInvitationsListParamsStatusAccepted ProductInvitationsListParamsStatus = "Accepted"
+	ProductInvitationsListParamsStatusExpired  ProductInvitationsListParamsStatus = "Expired"
+	ProductInvitationsListParamsStatusPending  ProductInvitationsListParamsStatus = "Pending"
+	ProductInvitationsListParamsStatusRevoked  ProductInvitationsListParamsStatus = "Revoked"
+)
+
+// Valid indicates whether the value is a known member of the ProductInvitationsListParamsStatus enum.
+func (e ProductInvitationsListParamsStatus) Valid() bool {
+	switch e {
+	case ProductInvitationsListParamsStatusAccepted:
+		return true
+	case ProductInvitationsListParamsStatusExpired:
+		return true
+	case ProductInvitationsListParamsStatusPending:
+		return true
+	case ProductInvitationsListParamsStatusRevoked:
 		return true
 	default:
 		return false
@@ -3746,6 +4853,288 @@ func (e ProductsListParamsOrdering) Valid() bool {
 	}
 }
 
+// Defines values for ProductsSecurityGateCountsListParamsOrdering.
+const (
+	ProductsSecurityGateCountsListParamsOrderingLastObservationChange      ProductsSecurityGateCountsListParamsOrdering = "last_observation_change"
+	ProductsSecurityGateCountsListParamsOrderingMinusLastObservationChange ProductsSecurityGateCountsListParamsOrdering = "-last_observation_change"
+	ProductsSecurityGateCountsListParamsOrderingMinusName                  ProductsSecurityGateCountsListParamsOrdering = "-name"
+	ProductsSecurityGateCountsListParamsOrderingMinusProductGroupName      ProductsSecurityGateCountsListParamsOrdering = "-product_group_name"
+	ProductsSecurityGateCountsListParamsOrderingMinusSecurityGatePassed    ProductsSecurityGateCountsListParamsOrdering = "-security_gate_passed"
+	ProductsSecurityGateCountsListParamsOrderingName                       ProductsSecurityGateCountsListParamsOrdering = "name"
+	ProductsSecurityGateCountsListParamsOrderingProductGroupName           ProductsSecurityGateCountsListParamsOrdering = "product_group_name"
+	ProductsSecurityGateCountsListParamsOrderingSecurityGatePassed         ProductsSecurityGateCountsListParamsOrdering = "security_gate_passed"
+)
+
+// Valid indicates whether the value is a known member of the ProductsSecurityGateCountsListParamsOrdering enum.
+func (e ProductsSecurityGateCountsListParamsOrdering) Valid() bool {
+	switch e {
+	case ProductsSecurityGateCountsListParamsOrderingLastObservationChange:
+		return true
+	case ProductsSecurityGateCountsListParamsOrderingMinusLastObservationChange:
+		return true
+	case ProductsSecurityGateCountsListParamsOrderingMinusName:
+		return true
+	case ProductsSecurityGateCountsListParamsOrderingMinusProductGroupName:
+		return true
+	case ProductsSecurityGateCountsListParamsOrderingMinusSecurityGatePassed:
+		return true
+	case ProductsSecurityGateCountsListParamsOrderingName:
+		return true
+	case ProductsSecurityGateCountsListParamsOrderingProductGroupName:
+		return true
+	case ProductsSecurityGateCountsListParamsOrderingSecurityGatePassed:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ReportsListParamsEntity.
+const (
+	ReportsListParamsEntityLicenseComponents ReportsListParamsEntity = "license_components"
+	ReportsListParamsEntityObservations      ReportsListParamsEntity = "observations"
+)
+
+// Valid indicates whether the value is a known member of the ReportsListParamsEntity enum.
+func (e ReportsListParamsEntity) Valid() bool {
+	switch e {
+	case ReportsListParamsEntityLicenseComponents:
+		return true
+	case ReportsListParamsEntityObservations:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ReportsListParamsOrdering.
+const (
+	ReportsListParamsOrderingEntity      ReportsListParamsOrdering = "entity"
+	ReportsListParamsOrderingFormat      ReportsListParamsOrdering = "format"
+	ReportsListParamsOrderingMinusEntity ReportsListParamsOrdering = "-entity"
+	ReportsListParamsOrderingMinusFormat ReportsListParamsOrdering = "-format"
+	ReportsListParamsOrderingMinusName   ReportsListParamsOrdering = "-name"
+	ReportsListParamsOrderingName        ReportsListParamsOrdering = "name"
+)
+
+// Valid indicates whether the value is a known member of the ReportsListParamsOrdering enum.
+func (e ReportsListParamsOrdering) Valid() bool {
+	switch e {
+	case ReportsListParamsOrderingEntity:
+		return true
+	case ReportsListParamsOrderingFormat:
+		return true
+	case ReportsListParamsOrderingMinusEntity:
+		return true
+	case ReportsListParamsOrderingMinusFormat:
+		return true
+	case ReportsListParamsOrderingMinusName:
+		return true
+	case ReportsListParamsOrderingName:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ReportsListParamsReportFormat.
+const (
+	ReportsListParamsReportFormatCSV   ReportsListParamsReportFormat = "CSV"
+	ReportsListParamsReportFormatExcel ReportsListParamsReportFormat = "Excel"
+)
+
+// Valid indicates whether the value is a known member of the ReportsListParamsReportFormat enum.
+func (e ReportsListParamsReportFormat) Valid() bool {
+	switch e {
+	case ReportsListParamsReportFormatCSV:
+		return true
+	case ReportsListParamsReportFormatExcel:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ReportsColumnsListParamsOrdering.
+const (
+	ReportsColumnsListParamsOrderingEntity      ReportsColumnsListParamsOrdering = "entity"
+	ReportsColumnsListParamsOrderingFormat      ReportsColumnsListParamsOrdering = "format"
+	ReportsColumnsListParamsOrderingMinusEntity ReportsColumnsListParamsOrdering = "-entity"
+	ReportsColumnsListParamsOrderingMinusFormat ReportsColumnsListParamsOrdering = "-format"
+	ReportsColumnsListParamsOrderingMinusName   ReportsColumnsListParamsOrdering = "-name"
+	ReportsColumnsListParamsOrderingName        ReportsColumnsListParamsOrdering = "name"
+)
+
+// Valid indicates whether the value is a known member of the ReportsColumnsListParamsOrdering enum.
+func (e ReportsColumnsListParamsOrdering) Valid() bool {
+	switch e {
+	case ReportsColumnsListParamsOrderingEntity:
+		return true
+	case ReportsColumnsListParamsOrderingFormat:
+		return true
+	case ReportsColumnsListParamsOrderingMinusEntity:
+		return true
+	case ReportsColumnsListParamsOrderingMinusFormat:
+		return true
+	case ReportsColumnsListParamsOrderingMinusName:
+		return true
+	case ReportsColumnsListParamsOrderingName:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ReportsColumnsListParamsReportFormat.
+const (
+	ReportsColumnsListParamsReportFormatCSV   ReportsColumnsListParamsReportFormat = "CSV"
+	ReportsColumnsListParamsReportFormatExcel ReportsColumnsListParamsReportFormat = "Excel"
+)
+
+// Valid indicates whether the value is a known member of the ReportsColumnsListParamsReportFormat enum.
+func (e ReportsColumnsListParamsReportFormat) Valid() bool {
+	switch e {
+	case ReportsColumnsListParamsReportFormatCSV:
+		return true
+	case ReportsColumnsListParamsReportFormatExcel:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ReportsShareAuthorizationGroupsListParamsEntity.
+const (
+	ReportsShareAuthorizationGroupsListParamsEntityLicenseComponents ReportsShareAuthorizationGroupsListParamsEntity = "license_components"
+	ReportsShareAuthorizationGroupsListParamsEntityObservations      ReportsShareAuthorizationGroupsListParamsEntity = "observations"
+)
+
+// Valid indicates whether the value is a known member of the ReportsShareAuthorizationGroupsListParamsEntity enum.
+func (e ReportsShareAuthorizationGroupsListParamsEntity) Valid() bool {
+	switch e {
+	case ReportsShareAuthorizationGroupsListParamsEntityLicenseComponents:
+		return true
+	case ReportsShareAuthorizationGroupsListParamsEntityObservations:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ReportsShareAuthorizationGroupsListParamsOrdering.
+const (
+	ReportsShareAuthorizationGroupsListParamsOrderingEntity      ReportsShareAuthorizationGroupsListParamsOrdering = "entity"
+	ReportsShareAuthorizationGroupsListParamsOrderingFormat      ReportsShareAuthorizationGroupsListParamsOrdering = "format"
+	ReportsShareAuthorizationGroupsListParamsOrderingMinusEntity ReportsShareAuthorizationGroupsListParamsOrdering = "-entity"
+	ReportsShareAuthorizationGroupsListParamsOrderingMinusFormat ReportsShareAuthorizationGroupsListParamsOrdering = "-format"
+	ReportsShareAuthorizationGroupsListParamsOrderingMinusName   ReportsShareAuthorizationGroupsListParamsOrdering = "-name"
+	ReportsShareAuthorizationGroupsListParamsOrderingName        ReportsShareAuthorizationGroupsListParamsOrdering = "name"
+)
+
+// Valid indicates whether the value is a known member of the ReportsShareAuthorizationGroupsListParamsOrdering enum.
+func (e ReportsShareAuthorizationGroupsListParamsOrdering) Valid() bool {
+	switch e {
+	case ReportsShareAuthorizationGroupsListParamsOrderingEntity:
+		return true
+	case ReportsShareAuthorizationGroupsListParamsOrderingFormat:
+		return true
+	case ReportsShareAuthorizationGroupsListParamsOrderingMinusEntity:
+		return true
+	case ReportsShareAuthorizationGroupsListParamsOrderingMinusFormat:
+		return true
+	case ReportsShareAuthorizationGroupsListParamsOrderingMinusName:
+		return true
+	case ReportsShareAuthorizationGroupsListParamsOrderingName:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ReportsShareAuthorizationGroupsListParamsReportFormat.
+const (
+	ReportsShareAuthorizationGroupsListParamsReportFormatCSV   ReportsShareAuthorizationGroupsListParamsReportFormat = "CSV"
+	ReportsShareAuthorizationGroupsListParamsReportFormatExcel ReportsShareAuthorizationGroupsListParamsReportFormat = "Excel"
+)
+
+// Valid indicates whether the value is a known member of the ReportsShareAuthorizationGroupsListParamsReportFormat enum.
+func (e ReportsShareAuthorizationGroupsListParamsReportFormat) Valid() bool {
+	switch e {
+	case ReportsShareAuthorizationGroupsListParamsReportFormatCSV:
+		return true
+	case ReportsShareAuthorizationGroupsListParamsReportFormatExcel:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ReportsShareUsersListParamsEntity.
+const (
+	ReportsShareUsersListParamsEntityLicenseComponents ReportsShareUsersListParamsEntity = "license_components"
+	ReportsShareUsersListParamsEntityObservations      ReportsShareUsersListParamsEntity = "observations"
+)
+
+// Valid indicates whether the value is a known member of the ReportsShareUsersListParamsEntity enum.
+func (e ReportsShareUsersListParamsEntity) Valid() bool {
+	switch e {
+	case ReportsShareUsersListParamsEntityLicenseComponents:
+		return true
+	case ReportsShareUsersListParamsEntityObservations:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ReportsShareUsersListParamsOrdering.
+const (
+	ReportsShareUsersListParamsOrderingEntity      ReportsShareUsersListParamsOrdering = "entity"
+	ReportsShareUsersListParamsOrderingFormat      ReportsShareUsersListParamsOrdering = "format"
+	ReportsShareUsersListParamsOrderingMinusEntity ReportsShareUsersListParamsOrdering = "-entity"
+	ReportsShareUsersListParamsOrderingMinusFormat ReportsShareUsersListParamsOrdering = "-format"
+	ReportsShareUsersListParamsOrderingMinusName   ReportsShareUsersListParamsOrdering = "-name"
+	ReportsShareUsersListParamsOrderingName        ReportsShareUsersListParamsOrdering = "name"
+)
+
+// Valid indicates whether the value is a known member of the ReportsShareUsersListParamsOrdering enum.
+func (e ReportsShareUsersListParamsOrdering) Valid() bool {
+	switch e {
+	case ReportsShareUsersListParamsOrderingEntity:
+		return true
+	case ReportsShareUsersListParamsOrderingFormat:
+		return true
+	case ReportsShareUsersListParamsOrderingMinusEntity:
+		return true
+	case ReportsShareUsersListParamsOrderingMinusFormat:
+		return true
+	case ReportsShareUsersListParamsOrderingMinusName:
+		return true
+	case ReportsShareUsersListParamsOrderingName:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for ReportsShareUsersListParamsReportFormat.
+const (
+	ReportsShareUsersListParamsReportFormatCSV   ReportsShareUsersListParamsReportFormat = "CSV"
+	ReportsShareUsersListParamsReportFormatExcel ReportsShareUsersListParamsReportFormat = "Excel"
+)
+
+// Valid indicates whether the value is a known member of the ReportsShareUsersListParamsReportFormat enum.
+func (e ReportsShareUsersListParamsReportFormat) Valid() bool {
+	switch e {
+	case ReportsShareUsersListParamsReportFormatCSV:
+		return true
+	case ReportsShareUsersListParamsReportFormatExcel:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for ServiceNamesListParamsOrdering.
 const (
 	ServiceNamesListParamsOrderingMinusName ServiceNamesListParamsOrdering = "-name"
@@ -3782,20 +5171,84 @@ func (e ServicesListParamsOrdering) Valid() bool {
 	}
 }
 
+// Defines values for UserNamesListParamsOrdering.
+const (
+	UserNamesListParamsOrderingFullName                    UserNamesListParamsOrdering = "full_name"
+	UserNamesListParamsOrderingHasInstancePermissions      UserNamesListParamsOrdering = "has_instance_permissions"
+	UserNamesListParamsOrderingIsActive                    UserNamesListParamsOrdering = "is_active"
+	UserNamesListParamsOrderingIsExternal                  UserNamesListParamsOrdering = "is_external"
+	UserNamesListParamsOrderingIsOidcUser                  UserNamesListParamsOrdering = "is_oidc_user"
+	UserNamesListParamsOrderingIsServiceAccount            UserNamesListParamsOrdering = "is_service_account"
+	UserNamesListParamsOrderingIsSuperuser                 UserNamesListParamsOrdering = "is_superuser"
+	UserNamesListParamsOrderingMinusFullName               UserNamesListParamsOrdering = "-full_name"
+	UserNamesListParamsOrderingMinusHasInstancePermissions UserNamesListParamsOrdering = "-has_instance_permissions"
+	UserNamesListParamsOrderingMinusIsActive               UserNamesListParamsOrdering = "-is_active"
+	UserNamesListParamsOrderingMinusIsExternal             UserNamesListParamsOrdering = "-is_external"
+	UserNamesListParamsOrderingMinusIsOidcUser             UserNamesListParamsOrdering = "-is_oidc_user"
+	UserNamesListParamsOrderingMinusIsServiceAccount       UserNamesListParamsOrdering = "-is_service_account"
+	UserNamesListParamsOrderingMinusIsSuperuser            UserNamesListParamsOrdering = "-is_superuser"
+	UserNamesListParamsOrderingMinusUsername               UserNamesListParamsOrdering = "-username"
+	UserNamesListParamsOrderingUsername                    UserNamesListParamsOrdering = "username"
+)
+
+// Valid indicates whether the value is a known member of the UserNamesListParamsOrdering enum.
+func (e UserNamesListParamsOrdering) Valid() bool {
+	switch e {
+	case UserNamesListParamsOrderingFullName:
+		return true
+	case UserNamesListParamsOrderingHasInstancePermissions:
+		return true
+	case UserNamesListParamsOrderingIsActive:
+		return true
+	case UserNamesListParamsOrderingIsExternal:
+		return true
+	case UserNamesListParamsOrderingIsOidcUser:
+		return true
+	case UserNamesListParamsOrderingIsServiceAccount:
+		return true
+	case UserNamesListParamsOrderingIsSuperuser:
+		return true
+	case UserNamesListParamsOrderingMinusFullName:
+		return true
+	case UserNamesListParamsOrderingMinusHasInstancePermissions:
+		return true
+	case UserNamesListParamsOrderingMinusIsActive:
+		return true
+	case UserNamesListParamsOrderingMinusIsExternal:
+		return true
+	case UserNamesListParamsOrderingMinusIsOidcUser:
+		return true
+	case UserNamesListParamsOrderingMinusIsServiceAccount:
+		return true
+	case UserNamesListParamsOrderingMinusIsSuperuser:
+		return true
+	case UserNamesListParamsOrderingMinusUsername:
+		return true
+	case UserNamesListParamsOrderingUsername:
+		return true
+	default:
+		return false
+	}
+}
+
 // Defines values for UsersListParamsOrdering.
 const (
-	UsersListParamsOrderingFullName         UsersListParamsOrdering = "full_name"
-	UsersListParamsOrderingIsActive         UsersListParamsOrdering = "is_active"
-	UsersListParamsOrderingIsExternal       UsersListParamsOrdering = "is_external"
-	UsersListParamsOrderingIsOidcUser       UsersListParamsOrdering = "is_oidc_user"
-	UsersListParamsOrderingIsSuperuser      UsersListParamsOrdering = "is_superuser"
-	UsersListParamsOrderingMinusFullName    UsersListParamsOrdering = "-full_name"
-	UsersListParamsOrderingMinusIsActive    UsersListParamsOrdering = "-is_active"
-	UsersListParamsOrderingMinusIsExternal  UsersListParamsOrdering = "-is_external"
-	UsersListParamsOrderingMinusIsOidcUser  UsersListParamsOrdering = "-is_oidc_user"
-	UsersListParamsOrderingMinusIsSuperuser UsersListParamsOrdering = "-is_superuser"
-	UsersListParamsOrderingMinusUsername    UsersListParamsOrdering = "-username"
-	UsersListParamsOrderingUsername         UsersListParamsOrdering = "username"
+	UsersListParamsOrderingFullName                    UsersListParamsOrdering = "full_name"
+	UsersListParamsOrderingHasInstancePermissions      UsersListParamsOrdering = "has_instance_permissions"
+	UsersListParamsOrderingIsActive                    UsersListParamsOrdering = "is_active"
+	UsersListParamsOrderingIsExternal                  UsersListParamsOrdering = "is_external"
+	UsersListParamsOrderingIsOidcUser                  UsersListParamsOrdering = "is_oidc_user"
+	UsersListParamsOrderingIsServiceAccount            UsersListParamsOrdering = "is_service_account"
+	UsersListParamsOrderingIsSuperuser                 UsersListParamsOrdering = "is_superuser"
+	UsersListParamsOrderingMinusFullName               UsersListParamsOrdering = "-full_name"
+	UsersListParamsOrderingMinusHasInstancePermissions UsersListParamsOrdering = "-has_instance_permissions"
+	UsersListParamsOrderingMinusIsActive               UsersListParamsOrdering = "-is_active"
+	UsersListParamsOrderingMinusIsExternal             UsersListParamsOrdering = "-is_external"
+	UsersListParamsOrderingMinusIsOidcUser             UsersListParamsOrdering = "-is_oidc_user"
+	UsersListParamsOrderingMinusIsServiceAccount       UsersListParamsOrdering = "-is_service_account"
+	UsersListParamsOrderingMinusIsSuperuser            UsersListParamsOrdering = "-is_superuser"
+	UsersListParamsOrderingMinusUsername               UsersListParamsOrdering = "-username"
+	UsersListParamsOrderingUsername                    UsersListParamsOrdering = "username"
 )
 
 // Valid indicates whether the value is a known member of the UsersListParamsOrdering enum.
@@ -3803,21 +5256,29 @@ func (e UsersListParamsOrdering) Valid() bool {
 	switch e {
 	case UsersListParamsOrderingFullName:
 		return true
+	case UsersListParamsOrderingHasInstancePermissions:
+		return true
 	case UsersListParamsOrderingIsActive:
 		return true
 	case UsersListParamsOrderingIsExternal:
 		return true
 	case UsersListParamsOrderingIsOidcUser:
 		return true
+	case UsersListParamsOrderingIsServiceAccount:
+		return true
 	case UsersListParamsOrderingIsSuperuser:
 		return true
 	case UsersListParamsOrderingMinusFullName:
+		return true
+	case UsersListParamsOrderingMinusHasInstancePermissions:
 		return true
 	case UsersListParamsOrderingMinusIsActive:
 		return true
 	case UsersListParamsOrderingMinusIsExternal:
 		return true
 	case UsersListParamsOrderingMinusIsOidcUser:
+		return true
+	case UsersListParamsOrderingMinusIsServiceAccount:
 		return true
 	case UsersListParamsOrderingMinusIsSuperuser:
 		return true
@@ -4310,6 +5771,12 @@ const (
 	VulnerabilityChecksListParamsOrderingBranchName                          VulnerabilityChecksListParamsOrdering = "branch_name"
 	VulnerabilityChecksListParamsOrderingFilename                            VulnerabilityChecksListParamsOrdering = "filename"
 	VulnerabilityChecksListParamsOrderingLastImport                          VulnerabilityChecksListParamsOrdering = "last_import"
+	VulnerabilityChecksListParamsOrderingLastImportCryptoAssetsDeleted       VulnerabilityChecksListParamsOrdering = "last_import_crypto_assets_deleted"
+	VulnerabilityChecksListParamsOrderingLastImportCryptoAssetsNew           VulnerabilityChecksListParamsOrdering = "last_import_crypto_assets_new"
+	VulnerabilityChecksListParamsOrderingLastImportCryptoAssetsUpdated       VulnerabilityChecksListParamsOrdering = "last_import_crypto_assets_updated"
+	VulnerabilityChecksListParamsOrderingLastImportLicensesDeleted           VulnerabilityChecksListParamsOrdering = "last_import_licenses_deleted"
+	VulnerabilityChecksListParamsOrderingLastImportLicensesNew               VulnerabilityChecksListParamsOrdering = "last_import_licenses_new"
+	VulnerabilityChecksListParamsOrderingLastImportLicensesUpdated           VulnerabilityChecksListParamsOrdering = "last_import_licenses_updated"
 	VulnerabilityChecksListParamsOrderingLastImportObservationsNew           VulnerabilityChecksListParamsOrdering = "last_import_observations_new"
 	VulnerabilityChecksListParamsOrderingLastImportObservationsResolved      VulnerabilityChecksListParamsOrdering = "last_import_observations_resolved"
 	VulnerabilityChecksListParamsOrderingLastImportObservationsUpdated       VulnerabilityChecksListParamsOrdering = "last_import_observations_updated"
@@ -4317,6 +5784,12 @@ const (
 	VulnerabilityChecksListParamsOrderingMinusBranchName                     VulnerabilityChecksListParamsOrdering = "-branch_name"
 	VulnerabilityChecksListParamsOrderingMinusFilename                       VulnerabilityChecksListParamsOrdering = "-filename"
 	VulnerabilityChecksListParamsOrderingMinusLastImport                     VulnerabilityChecksListParamsOrdering = "-last_import"
+	VulnerabilityChecksListParamsOrderingMinusLastImportCryptoAssetsDeleted  VulnerabilityChecksListParamsOrdering = "-last_import_crypto_assets_deleted"
+	VulnerabilityChecksListParamsOrderingMinusLastImportCryptoAssetsNew      VulnerabilityChecksListParamsOrdering = "-last_import_crypto_assets_new"
+	VulnerabilityChecksListParamsOrderingMinusLastImportCryptoAssetsUpdated  VulnerabilityChecksListParamsOrdering = "-last_import_crypto_assets_updated"
+	VulnerabilityChecksListParamsOrderingMinusLastImportLicensesDeleted      VulnerabilityChecksListParamsOrdering = "-last_import_licenses_deleted"
+	VulnerabilityChecksListParamsOrderingMinusLastImportLicensesNew          VulnerabilityChecksListParamsOrdering = "-last_import_licenses_new"
+	VulnerabilityChecksListParamsOrderingMinusLastImportLicensesUpdated      VulnerabilityChecksListParamsOrdering = "-last_import_licenses_updated"
 	VulnerabilityChecksListParamsOrderingMinusLastImportObservationsNew      VulnerabilityChecksListParamsOrdering = "-last_import_observations_new"
 	VulnerabilityChecksListParamsOrderingMinusLastImportObservationsResolved VulnerabilityChecksListParamsOrdering = "-last_import_observations_resolved"
 	VulnerabilityChecksListParamsOrderingMinusLastImportObservationsUpdated  VulnerabilityChecksListParamsOrdering = "-last_import_observations_updated"
@@ -4339,6 +5812,18 @@ func (e VulnerabilityChecksListParamsOrdering) Valid() bool {
 		return true
 	case VulnerabilityChecksListParamsOrderingLastImport:
 		return true
+	case VulnerabilityChecksListParamsOrderingLastImportCryptoAssetsDeleted:
+		return true
+	case VulnerabilityChecksListParamsOrderingLastImportCryptoAssetsNew:
+		return true
+	case VulnerabilityChecksListParamsOrderingLastImportCryptoAssetsUpdated:
+		return true
+	case VulnerabilityChecksListParamsOrderingLastImportLicensesDeleted:
+		return true
+	case VulnerabilityChecksListParamsOrderingLastImportLicensesNew:
+		return true
+	case VulnerabilityChecksListParamsOrderingLastImportLicensesUpdated:
+		return true
 	case VulnerabilityChecksListParamsOrderingLastImportObservationsNew:
 		return true
 	case VulnerabilityChecksListParamsOrderingLastImportObservationsResolved:
@@ -4352,6 +5837,18 @@ func (e VulnerabilityChecksListParamsOrdering) Valid() bool {
 	case VulnerabilityChecksListParamsOrderingMinusFilename:
 		return true
 	case VulnerabilityChecksListParamsOrderingMinusLastImport:
+		return true
+	case VulnerabilityChecksListParamsOrderingMinusLastImportCryptoAssetsDeleted:
+		return true
+	case VulnerabilityChecksListParamsOrderingMinusLastImportCryptoAssetsNew:
+		return true
+	case VulnerabilityChecksListParamsOrderingMinusLastImportCryptoAssetsUpdated:
+		return true
+	case VulnerabilityChecksListParamsOrderingMinusLastImportLicensesDeleted:
+		return true
+	case VulnerabilityChecksListParamsOrderingMinusLastImportLicensesNew:
+		return true
+	case VulnerabilityChecksListParamsOrderingMinusLastImportLicensesUpdated:
 		return true
 	case VulnerabilityChecksListParamsOrderingMinusLastImportObservationsNew:
 		return true
@@ -4370,6 +5867,129 @@ func (e VulnerabilityChecksListParamsOrdering) Valid() bool {
 	case VulnerabilityChecksListParamsOrderingScannerName:
 		return true
 	case VulnerabilityChecksListParamsOrderingServiceName:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for WebhookDeliveriesListParamsOrdering.
+const (
+	WebhookDeliveriesListParamsOrderingAttempts                WebhookDeliveriesListParamsOrdering = "attempts"
+	WebhookDeliveriesListParamsOrderingCreated                 WebhookDeliveriesListParamsOrdering = "created"
+	WebhookDeliveriesListParamsOrderingError                   WebhookDeliveriesListParamsOrdering = "error"
+	WebhookDeliveriesListParamsOrderingEventType               WebhookDeliveriesListParamsOrdering = "event_type"
+	WebhookDeliveriesListParamsOrderingId                      WebhookDeliveriesListParamsOrdering = "id"
+	WebhookDeliveriesListParamsOrderingMinusAttempts           WebhookDeliveriesListParamsOrdering = "-attempts"
+	WebhookDeliveriesListParamsOrderingMinusCreated            WebhookDeliveriesListParamsOrdering = "-created"
+	WebhookDeliveriesListParamsOrderingMinusError              WebhookDeliveriesListParamsOrdering = "-error"
+	WebhookDeliveriesListParamsOrderingMinusEventType          WebhookDeliveriesListParamsOrdering = "-event_type"
+	WebhookDeliveriesListParamsOrderingMinusId                 WebhookDeliveriesListParamsOrdering = "-id"
+	WebhookDeliveriesListParamsOrderingMinusResponseStatusCode WebhookDeliveriesListParamsOrdering = "-response_status_code"
+	WebhookDeliveriesListParamsOrderingMinusStatus             WebhookDeliveriesListParamsOrdering = "-status"
+	WebhookDeliveriesListParamsOrderingResponseStatusCode      WebhookDeliveriesListParamsOrdering = "response_status_code"
+	WebhookDeliveriesListParamsOrderingStatus                  WebhookDeliveriesListParamsOrdering = "status"
+)
+
+// Valid indicates whether the value is a known member of the WebhookDeliveriesListParamsOrdering enum.
+func (e WebhookDeliveriesListParamsOrdering) Valid() bool {
+	switch e {
+	case WebhookDeliveriesListParamsOrderingAttempts:
+		return true
+	case WebhookDeliveriesListParamsOrderingCreated:
+		return true
+	case WebhookDeliveriesListParamsOrderingError:
+		return true
+	case WebhookDeliveriesListParamsOrderingEventType:
+		return true
+	case WebhookDeliveriesListParamsOrderingId:
+		return true
+	case WebhookDeliveriesListParamsOrderingMinusAttempts:
+		return true
+	case WebhookDeliveriesListParamsOrderingMinusCreated:
+		return true
+	case WebhookDeliveriesListParamsOrderingMinusError:
+		return true
+	case WebhookDeliveriesListParamsOrderingMinusEventType:
+		return true
+	case WebhookDeliveriesListParamsOrderingMinusId:
+		return true
+	case WebhookDeliveriesListParamsOrderingMinusResponseStatusCode:
+		return true
+	case WebhookDeliveriesListParamsOrderingMinusStatus:
+		return true
+	case WebhookDeliveriesListParamsOrderingResponseStatusCode:
+		return true
+	case WebhookDeliveriesListParamsOrderingStatus:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for WebhookDeliveriesListParamsStatus.
+const (
+	WebhookDeliveriesListParamsStatusFailed    WebhookDeliveriesListParamsStatus = "Failed"
+	WebhookDeliveriesListParamsStatusPending   WebhookDeliveriesListParamsStatus = "Pending"
+	WebhookDeliveriesListParamsStatusSucceeded WebhookDeliveriesListParamsStatus = "Succeeded"
+)
+
+// Valid indicates whether the value is a known member of the WebhookDeliveriesListParamsStatus enum.
+func (e WebhookDeliveriesListParamsStatus) Valid() bool {
+	switch e {
+	case WebhookDeliveriesListParamsStatusFailed:
+		return true
+	case WebhookDeliveriesListParamsStatusPending:
+		return true
+	case WebhookDeliveriesListParamsStatusSucceeded:
+		return true
+	default:
+		return false
+	}
+}
+
+// Defines values for WebhooksListParamsOrdering.
+const (
+	WebhooksListParamsOrderingActive                   WebhooksListParamsOrdering = "active"
+	WebhooksListParamsOrderingConsecutiveFailures      WebhooksListParamsOrdering = "consecutive_failures"
+	WebhooksListParamsOrderingMinusActive              WebhooksListParamsOrdering = "-active"
+	WebhooksListParamsOrderingMinusConsecutiveFailures WebhooksListParamsOrdering = "-consecutive_failures"
+	WebhooksListParamsOrderingMinusName                WebhooksListParamsOrdering = "-name"
+	WebhooksListParamsOrderingMinusProductDataName     WebhooksListParamsOrdering = "-product_data.name"
+	WebhooksListParamsOrderingMinusUrl                 WebhooksListParamsOrdering = "-url"
+	WebhooksListParamsOrderingMinusUserFullName        WebhooksListParamsOrdering = "-user_full_name"
+	WebhooksListParamsOrderingName                     WebhooksListParamsOrdering = "name"
+	WebhooksListParamsOrderingProductDataName          WebhooksListParamsOrdering = "product_data.name"
+	WebhooksListParamsOrderingUrl                      WebhooksListParamsOrdering = "url"
+	WebhooksListParamsOrderingUserFullName             WebhooksListParamsOrdering = "user_full_name"
+)
+
+// Valid indicates whether the value is a known member of the WebhooksListParamsOrdering enum.
+func (e WebhooksListParamsOrdering) Valid() bool {
+	switch e {
+	case WebhooksListParamsOrderingActive:
+		return true
+	case WebhooksListParamsOrderingConsecutiveFailures:
+		return true
+	case WebhooksListParamsOrderingMinusActive:
+		return true
+	case WebhooksListParamsOrderingMinusConsecutiveFailures:
+		return true
+	case WebhooksListParamsOrderingMinusName:
+		return true
+	case WebhooksListParamsOrderingMinusProductDataName:
+		return true
+	case WebhooksListParamsOrderingMinusUrl:
+		return true
+	case WebhooksListParamsOrderingMinusUserFullName:
+		return true
+	case WebhooksListParamsOrderingName:
+		return true
+	case WebhooksListParamsOrderingProductDataName:
+		return true
+	case WebhooksListParamsOrderingUrl:
+		return true
+	case WebhooksListParamsOrderingUserFullName:
 		return true
 	default:
 		return false
@@ -4471,7 +6091,10 @@ type ApiTokenCreateRequestRequest struct {
 	ExpirationDate *openapi_types.Date `json:"expiration_date,omitempty"`
 	Name           string              `json:"name"`
 	Password       *string             `json:"password,omitempty"`
-	Username       *string             `json:"username,omitempty"`
+
+	// User Id of a service account whose API token is managed, only for superusers
+	User     *int    `json:"user,omitempty"`
+	Username *string `json:"username,omitempty"`
 }
 
 // ApiTokenCreateResponse defines model for ApiTokenCreateResponse.
@@ -4483,6 +6106,9 @@ type ApiTokenCreateResponse struct {
 type ApiTokenRevokeRequestRequest struct {
 	Name     string  `json:"name"`
 	Password *string `json:"password,omitempty"`
+
+	// User Id of a service account whose API token is managed, only for superusers
+	User     *int    `json:"user,omitempty"`
 	Username *string `json:"username,omitempty"`
 }
 
@@ -4491,6 +6117,26 @@ type ApprovalStatusEnum string
 
 // AssessmentStatusEnum defines model for AssessmentStatusEnum.
 type AssessmentStatusEnum string
+
+// AssetTypeEnum defines model for AssetTypeEnum.
+type AssetTypeEnum string
+
+// AuditEvent defines model for AuditEvent.
+type AuditEvent struct {
+	Action         string      `json:"action"`
+	Changes        interface{} `json:"changes"`
+	Created        time.Time   `json:"created"`
+	Id             *string     `json:"id,omitempty"`
+	IsProductGroup bool        `json:"is_product_group"`
+	ObjectId       int         `json:"object_id"`
+	ObjectName     string      `json:"object_name"`
+	ObjectType     string      `json:"object_type"`
+	Product        *int        `json:"product"`
+	ProductName    string      `json:"product_name"`
+	Scope          string      `json:"scope"`
+	User           *int        `json:"user"`
+	UserFullName   string      `json:"user_full_name"`
+}
 
 // AuthenticationRequestRequest defines model for AuthenticationRequestRequest.
 type AuthenticationRequestRequest struct {
@@ -4506,6 +6152,7 @@ type AuthenticationResponse struct {
 
 // AuthorizationGroup defines model for AuthorizationGroup.
 type AuthorizationGroup struct {
+	HasInstancePermissions *bool   `json:"has_instance_permissions,omitempty"`
 	HasProductGroupMembers *bool   `json:"has_product_group_members,omitempty"`
 	HasProductMembers      *bool   `json:"has_product_members,omitempty"`
 	HasUsers               *bool   `json:"has_users,omitempty"`
@@ -4543,6 +6190,17 @@ type AuthorizationGroupMemberRequest struct {
 	AuthorizationGroup int   `json:"authorization_group"`
 	IsManager          *bool `json:"is_manager,omitempty"`
 	User               int   `json:"user"`
+}
+
+// AuthorizationGroupName defines model for AuthorizationGroupName.
+type AuthorizationGroupName struct {
+	Id   *int   `json:"id,omitempty"`
+	Name string `json:"name"`
+}
+
+// AuthorizationGroupNameRequest defines model for AuthorizationGroupNameRequest.
+type AuthorizationGroupNameRequest struct {
+	Name string `json:"name"`
 }
 
 // AuthorizationGroupRequest defines model for AuthorizationGroupRequest.
@@ -4588,6 +6246,7 @@ type BackgroundTaskInflight struct {
 // BackgroundTaskStatistics defines model for BackgroundTaskStatistics.
 type BackgroundTaskStatistics struct {
 	Counts     BackgroundTaskCounts      `json:"counts"`
+	Pending    int                       `json:"pending"`
 	Registered []BackgroundTaskBreakdown `json:"registered"`
 	Running    []BackgroundTaskInflight  `json:"running"`
 	Throughput BackgroundTaskThroughput  `json:"throughput"`
@@ -4758,8 +6417,8 @@ type ComponentTypeEnum string
 type ConcludedLicense struct {
 	ComponentName                    string         `json:"component_name"`
 	ComponentNameVersion             *string        `json:"component_name_version,omitempty"`
-	ComponentPurlType                string         `json:"component_purl_type"`
-	ComponentVersion                 string         `json:"component_version"`
+	ComponentPurlType                *string        `json:"component_purl_type,omitempty"`
+	ComponentVersion                 *string        `json:"component_version,omitempty"`
 	Id                               *int           `json:"id,omitempty"`
 	LastUpdated                      *time.Time     `json:"last_updated,omitempty"`
 	ManualConcludedLicenseExpression *string        `json:"manual_concluded_license_expression,omitempty"`
@@ -4776,8 +6435,8 @@ type ConcludedLicense struct {
 type ConcludedLicenseList struct {
 	ComponentName                    string                        `json:"component_name"`
 	ComponentNameVersion             *string                       `json:"component_name_version,omitempty"`
-	ComponentPurlType                string                        `json:"component_purl_type"`
-	ComponentVersion                 string                        `json:"component_version"`
+	ComponentPurlType                *string                       `json:"component_purl_type,omitempty"`
+	ComponentVersion                 *string                       `json:"component_version,omitempty"`
 	Id                               *int                          `json:"id,omitempty"`
 	LastUpdated                      *time.Time                    `json:"last_updated,omitempty"`
 	ManualConcludedLicenseExpression *string                       `json:"manual_concluded_license_expression,omitempty"`
@@ -4793,6 +6452,108 @@ type ConcludedLicenseList struct {
 // Count defines model for Count.
 type Count struct {
 	Count int `json:"count"`
+}
+
+// CreateScanCodeIOProjectRequest defines model for CreateScanCodeIOProjectRequest.
+type CreateScanCodeIOProjectRequest struct {
+	Branch     *int                `json:"branch,omitempty"`
+	ExecuteNow *bool               `json:"execute_now,omitempty"`
+	InputUrls  *[]string           `json:"input_urls,omitempty"`
+	Name       *string             `json:"name,omitempty"`
+	Pipeline   string              `json:"pipeline"`
+	Service    *int                `json:"service,omitempty"`
+	UploadFile *openapi_types.File `json:"upload_file,omitempty"`
+}
+
+// CryptoAsset defines model for CryptoAsset.
+type CryptoAsset struct {
+	Algorithm                *string                   `json:"algorithm,omitempty"`
+	AlgorithmFamily          *string                   `json:"algorithm_family,omitempty"`
+	AssetType                *CryptoAsset_AssetType    `json:"asset_type,omitempty"`
+	Branch                   *int                      `json:"branch,omitempty"`
+	BranchName               *string                   `json:"branch_name,omitempty"`
+	Created                  *time.Time                `json:"created,omitempty"`
+	CryptoProperties         *string                   `json:"crypto_properties,omitempty"`
+	Id                       *int                      `json:"id,omitempty"`
+	IdentityHash             string                    `json:"identity_hash"`
+	ImportLastSeen           *time.Time                `json:"import_last_seen,omitempty"`
+	KeySize                  *int                      `json:"key_size,omitempty"`
+	LastChange               *time.Time                `json:"last_change,omitempty"`
+	Locations                *string                   `json:"locations,omitempty"`
+	MaterialType             *CryptoAsset_MaterialType `json:"material_type,omitempty"`
+	Name                     string                    `json:"name"`
+	NistQuantumSecurityLevel *int                      `json:"nist_quantum_security_level,omitempty"`
+	NotValidAfter            *time.Time                `json:"not_valid_after,omitempty"`
+	OriginService            *int                      `json:"origin_service,omitempty"`
+	OriginServiceName        *string                   `json:"origin_service_name,omitempty"`
+	Primitive                *CryptoAsset_Primitive    `json:"primitive,omitempty"`
+	Product                  int                       `json:"product"`
+	ProductGroupName         *string                   `json:"product_group_name,omitempty"`
+	ProductName              *string                   `json:"product_name,omitempty"`
+	UploadFilename           *string                   `json:"upload_filename,omitempty"`
+	UsedByNames              *string                   `json:"used_by_names,omitempty"`
+}
+
+// CryptoAsset_AssetType defines model for CryptoAsset.AssetType.
+type CryptoAsset_AssetType struct {
+	union json.RawMessage
+}
+
+// CryptoAsset_MaterialType defines model for CryptoAsset.MaterialType.
+type CryptoAsset_MaterialType struct {
+	union json.RawMessage
+}
+
+// CryptoAsset_Primitive defines model for CryptoAsset.Primitive.
+type CryptoAsset_Primitive struct {
+	union json.RawMessage
+}
+
+// CryptoAssetBulkDeleteRequest defines model for CryptoAssetBulkDeleteRequest.
+type CryptoAssetBulkDeleteRequest struct {
+	CryptoAssets []int `json:"crypto_assets"`
+}
+
+// CryptoAssetList defines model for CryptoAssetList.
+type CryptoAssetList struct {
+	Algorithm                *string                       `json:"algorithm,omitempty"`
+	AlgorithmFamily          *string                       `json:"algorithm_family,omitempty"`
+	AssetType                *CryptoAssetList_AssetType    `json:"asset_type,omitempty"`
+	Branch                   *int                          `json:"branch,omitempty"`
+	BranchName               *string                       `json:"branch_name,omitempty"`
+	Created                  *time.Time                    `json:"created,omitempty"`
+	Id                       *int                          `json:"id,omitempty"`
+	IdentityHash             string                        `json:"identity_hash"`
+	ImportLastSeen           *time.Time                    `json:"import_last_seen,omitempty"`
+	KeySize                  *int                          `json:"key_size,omitempty"`
+	LastChange               *time.Time                    `json:"last_change,omitempty"`
+	MaterialType             *CryptoAssetList_MaterialType `json:"material_type,omitempty"`
+	Name                     string                        `json:"name"`
+	NistQuantumSecurityLevel *int                          `json:"nist_quantum_security_level,omitempty"`
+	NotValidAfter            *time.Time                    `json:"not_valid_after,omitempty"`
+	OriginService            *int                          `json:"origin_service,omitempty"`
+	OriginServiceName        *string                       `json:"origin_service_name,omitempty"`
+	Primitive                *CryptoAssetList_Primitive    `json:"primitive,omitempty"`
+	Product                  int                           `json:"product"`
+	ProductGroupName         *string                       `json:"product_group_name,omitempty"`
+	ProductName              *string                       `json:"product_name,omitempty"`
+	UploadFilename           *string                       `json:"upload_filename,omitempty"`
+	UsedByNames              *string                       `json:"used_by_names,omitempty"`
+}
+
+// CryptoAssetList_AssetType defines model for CryptoAssetList.AssetType.
+type CryptoAssetList_AssetType struct {
+	union json.RawMessage
+}
+
+// CryptoAssetList_MaterialType defines model for CryptoAssetList.MaterialType.
+type CryptoAssetList_MaterialType struct {
+	union json.RawMessage
+}
+
+// CryptoAssetList_Primitive defines model for CryptoAssetList.Primitive.
+type CryptoAssetList_Primitive struct {
+	union json.RawMessage
 }
 
 // CycloneDX defines model for CycloneDX.
@@ -4845,8 +6606,17 @@ type CycloneDXVulnerability struct {
 	Name      string `json:"name"`
 }
 
+// DateFormatEnum defines model for DateFormatEnum.
+type DateFormatEnum string
+
+// EntityEnum defines model for EntityEnum.
+type EntityEnum string
+
 // EvaluationResultEnum defines model for EvaluationResultEnum.
 type EvaluationResultEnum string
+
+// EventTypesEnum defines model for EventTypesEnum.
+type EventTypesEnum string
 
 // Evidence defines model for Evidence.
 type Evidence struct {
@@ -4869,6 +6639,9 @@ type FileImportObservationsResponse struct {
 
 // FileImportSBOMResponse defines model for FileImportSBOMResponse.
 type FileImportSBOMResponse struct {
+	CryptoAssetsDeleted      int `json:"crypto_assets_deleted"`
+	CryptoAssetsNew          int `json:"crypto_assets_new"`
+	CryptoAssetsUpdated      int `json:"crypto_assets_updated"`
 	LicenseComponentsDeleted int `json:"license_components_deleted"`
 	LicenseComponentsNew     int `json:"license_components_new"`
 	LicenseComponentsUpdated int `json:"license_components_updated"`
@@ -4921,6 +6694,9 @@ type FileUploadSBOMByNameRequestRequest struct {
 	ProductName string             `json:"product_name"`
 	Service     *string            `json:"service,omitempty"`
 }
+
+// FormatEnum defines model for FormatEnum.
+type FormatEnum string
 
 // GeneralRule defines model for GeneralRule.
 type GeneralRule struct {
@@ -5010,20 +6786,48 @@ type GeneralRuleRequest_NewVexJustification struct {
 	union json.RawMessage
 }
 
+// InstancePermission defines model for InstancePermission.
+type InstancePermission struct {
+	Area               int  `json:"area"`
+	AuthorizationGroup *int `json:"authorization_group,omitempty"`
+	Id                 *int `json:"id,omitempty"`
+	Role               int  `json:"role"`
+	User               *int `json:"user,omitempty"`
+}
+
+// InstancePermissionRequest defines model for InstancePermissionRequest.
+type InstancePermissionRequest struct {
+	Area               int  `json:"area"`
+	AuthorizationGroup *int `json:"authorization_group,omitempty"`
+	Role               int  `json:"role"`
+	User               *int `json:"user,omitempty"`
+}
+
 // IssueTrackerTypeEnum defines model for IssueTrackerTypeEnum.
 type IssueTrackerTypeEnum string
 
 // License defines model for License.
 type License struct {
-	Id                *int    `json:"id,omitempty"`
-	IsDeprecated      *bool   `json:"is_deprecated,omitempty"`
-	IsInLicenseGroup  *bool   `json:"is_in_license_group,omitempty"`
-	IsInLicensePolicy *bool   `json:"is_in_license_policy,omitempty"`
-	IsOsiApproved     *bool   `json:"is_osi_approved,omitempty"`
-	Name              string  `json:"name"`
-	Reference         *string `json:"reference,omitempty"`
-	SpdxId            string  `json:"spdx_id"`
-	SpdxIdName        *string `json:"spdx_id_name,omitempty"`
+	ChoosealicenseConditions  interface{} `json:"choosealicense_conditions,omitempty"`
+	ChoosealicenseDescription *string     `json:"choosealicense_description,omitempty"`
+	ChoosealicenseKey         *string     `json:"choosealicense_key,omitempty"`
+	ChoosealicenseLimitations interface{} `json:"choosealicense_limitations,omitempty"`
+	ChoosealicensePermissions interface{} `json:"choosealicense_permissions,omitempty"`
+	Id                        *int        `json:"id,omitempty"`
+	IsDeprecated              *bool       `json:"is_deprecated,omitempty"`
+	IsInLicenseGroup          *bool       `json:"is_in_license_group,omitempty"`
+	IsInLicensePolicy         *bool       `json:"is_in_license_policy,omitempty"`
+	IsOsiApproved             *bool       `json:"is_osi_approved,omitempty"`
+	Name                      string      `json:"name"`
+	Reference                 *string     `json:"reference,omitempty"`
+	ScancodeCategory          *string     `json:"scancode_category,omitempty"`
+	ScancodeFaqUrl            *string     `json:"scancode_faq_url,omitempty"`
+	ScancodeHomepageUrl       *string     `json:"scancode_homepage_url,omitempty"`
+	ScancodeKey               *string     `json:"scancode_key,omitempty"`
+	ScancodeOwner             *string     `json:"scancode_owner,omitempty"`
+	ScancodeTextUrls          interface{} `json:"scancode_text_urls,omitempty"`
+	SpdxId                    string      `json:"spdx_id"`
+	SpdxIdName                *string     `json:"spdx_id_name,omitempty"`
 }
 
 // LicenseComponent defines model for LicenseComponent.
@@ -5031,6 +6835,7 @@ type LicenseComponent struct {
 	Branch                             *int                               `json:"branch,omitempty"`
 	BranchName                         *string                            `json:"branch_name,omitempty"`
 	Component                          *int                               `json:"component,omitempty"`
+	ComponentCopyright                 *string                            `json:"component_copyright,omitempty"`
 	ComponentCpe                       *string                            `json:"component_cpe,omitempty"`
 	ComponentCyclonedxBomLink          *string                            `json:"component_cyclonedx_bom_link,omitempty"`
 	ComponentDependencies              *string                            `json:"component_dependencies,omitempty"`
@@ -5040,6 +6845,7 @@ type LicenseComponent struct {
 	ComponentPurl                      *string                            `json:"component_purl,omitempty"`
 	ComponentPurlType                  *string                            `json:"component_purl_type,omitempty"`
 	ComponentType                      *LicenseComponent_ComponentType    `json:"component_type,omitempty"`
+	ComponentUrl                       *string                            `json:"component_url,omitempty"`
 	ComponentVersion                   *string                            `json:"component_version,omitempty"`
 	Created                            *time.Time                         `json:"created,omitempty"`
 	EffectiveLicenseExpression         *string                            `json:"effective_license_expression,omitempty"`
@@ -5116,6 +6922,7 @@ type LicenseComponentList struct {
 	Branch                             *int                                   `json:"branch,omitempty"`
 	BranchName                         *string                                `json:"branch_name,omitempty"`
 	Component                          *int                                   `json:"component,omitempty"`
+	ComponentCopyright                 *string                                `json:"component_copyright,omitempty"`
 	ComponentCpe                       *string                                `json:"component_cpe,omitempty"`
 	ComponentCyclonedxBomLink          *string                                `json:"component_cyclonedx_bom_link,omitempty"`
 	ComponentName                      string                                 `json:"component_name"`
@@ -5124,6 +6931,7 @@ type LicenseComponentList struct {
 	ComponentPurl                      *string                                `json:"component_purl,omitempty"`
 	ComponentPurlType                  *string                                `json:"component_purl_type,omitempty"`
 	ComponentType                      *LicenseComponentList_ComponentType    `json:"component_type,omitempty"`
+	ComponentUrl                       *string                                `json:"component_url,omitempty"`
 	ComponentVersion                   *string                                `json:"component_version,omitempty"`
 	Created                            *time.Time                             `json:"created,omitempty"`
 	EffectiveLicenseExpression         *string                                `json:"effective_license_expression,omitempty"`
@@ -5266,13 +7074,23 @@ type LicenseGroupRequest struct {
 
 // LicenseList defines model for LicenseList.
 type LicenseList struct {
-	Id            *int    `json:"id,omitempty"`
-	IsDeprecated  *bool   `json:"is_deprecated,omitempty"`
-	IsOsiApproved *bool   `json:"is_osi_approved,omitempty"`
-	Name          string  `json:"name"`
-	Reference     *string `json:"reference,omitempty"`
-	SpdxId        string  `json:"spdx_id"`
-	SpdxIdName    *string `json:"spdx_id_name,omitempty"`
+	ChoosealicenseKey *string `json:"choosealicense_key,omitempty"`
+	Id                *int    `json:"id,omitempty"`
+	IsDeprecated      *bool   `json:"is_deprecated,omitempty"`
+	IsOsiApproved     *bool   `json:"is_osi_approved,omitempty"`
+	Name              string  `json:"name"`
+	Reference         *string `json:"reference,omitempty"`
+	ScancodeCategory  *string `json:"scancode_category,omitempty"`
+	ScancodeKey       *string `json:"scancode_key,omitempty"`
+	SpdxId            string  `json:"spdx_id"`
+	SpdxIdName        *string `json:"spdx_id_name,omitempty"`
+}
+
+// LicenseName defines model for LicenseName.
+type LicenseName struct {
+	Id         *int    `json:"id,omitempty"`
+	SpdxId     string  `json:"spdx_id"`
+	SpdxIdName *string `json:"spdx_id_name,omitempty"`
 }
 
 // LicensePolicy defines model for LicensePolicy.
@@ -5389,6 +7207,14 @@ type LicensePolicyRequest struct {
 	Parent                  *int      `json:"parent,omitempty"`
 }
 
+// LicenseScancodeCategories defines model for LicenseScancodeCategories.
+type LicenseScancodeCategories struct {
+	ScancodeCategories []string `json:"scancode_categories"`
+}
+
+// MaterialTypeEnum defines model for MaterialTypeEnum.
+type MaterialTypeEnum string
+
 // NestedAuthorizationGroup defines model for NestedAuthorizationGroup.
 type NestedAuthorizationGroup struct {
 	Id        *int    `json:"id,omitempty"`
@@ -5448,6 +7274,7 @@ type NestedObservation struct {
 	ImportLastSeen                        time.Time                                     `json:"import_last_seen"`
 	IssueTrackerIssueClosed               *bool                                         `json:"issue_tracker_issue_closed,omitempty"`
 	IssueTrackerIssueId                   *string                                       `json:"issue_tracker_issue_id,omitempty"`
+	LastAssessment                        *time.Time                                    `json:"last_assessment,omitempty"`
 	LastObservationLog                    *time.Time                                    `json:"last_observation_log,omitempty"`
 	Modified                              *time.Time                                    `json:"modified,omitempty"`
 	OriginCloudAccountSubscriptionProject *string                                       `json:"origin_cloud_account_subscription_project,omitempty"`
@@ -5464,6 +7291,7 @@ type NestedObservation struct {
 	OriginComponentPurl                   *string                                       `json:"origin_component_purl,omitempty"`
 	OriginComponentPurlType               *string                                       `json:"origin_component_purl_type,omitempty"`
 	OriginComponentType                   *NestedObservation_OriginComponentType        `json:"origin_component_type,omitempty"`
+	OriginComponentUrl                    *string                                       `json:"origin_component_url,omitempty"`
 	OriginComponentVersion                *string                                       `json:"origin_component_version,omitempty"`
 	OriginDockerImageDigest               *string                                       `json:"origin_docker_image_digest,omitempty"`
 	OriginDockerImageName                 *string                                       `json:"origin_docker_image_name,omitempty"`
@@ -5619,7 +7447,6 @@ type NestedProduct struct {
 	Id                                           *int                                              `json:"id,omitempty"`
 	IsProductGroup                               *bool                                             `json:"is_product_group,omitempty"`
 	IssueTrackerActive                           *bool                                             `json:"issue_tracker_active,omitempty"`
-	IssueTrackerApiKey                           *string                                           `json:"issue_tracker_api_key,omitempty"`
 	IssueTrackerBaseUrl                          *string                                           `json:"issue_tracker_base_url,omitempty"`
 	IssueTrackerIssueType                        *string                                           `json:"issue_tracker_issue_type,omitempty"`
 	IssueTrackerLabels                           *string                                           `json:"issue_tracker_labels,omitempty"`
@@ -5660,16 +7487,17 @@ type NestedProduct struct {
 	RiskAcceptanceExpiryDateCalculated           *openapi_types.Date                               `json:"risk_acceptance_expiry_date_calculated,omitempty"`
 
 	// RiskAcceptanceExpiryDays Days before risk acceptance expires, 0 means no expiry
-	RiskAcceptanceExpiryDays      *int  `json:"risk_acceptance_expiry_days,omitempty"`
-	SecurityGateActive            *bool `json:"security_gate_active,omitempty"`
-	SecurityGatePassed            *bool `json:"security_gate_passed,omitempty"`
-	SecurityGateThresholdCritical *int  `json:"security_gate_threshold_critical,omitempty"`
-	SecurityGateThresholdHigh     *int  `json:"security_gate_threshold_high,omitempty"`
-	SecurityGateThresholdLow      *int  `json:"security_gate_threshold_low,omitempty"`
-	SecurityGateThresholdMedium   *int  `json:"security_gate_threshold_medium,omitempty"`
-	SecurityGateThresholdNone     *int  `json:"security_gate_threshold_none,omitempty"`
-	SecurityGateThresholdUnknown  *int  `json:"security_gate_threshold_unknown,omitempty"`
-	VulnerablecodeEnabled         *bool `json:"vulnerablecode_enabled,omitempty"`
+	RiskAcceptanceExpiryDays       *int        `json:"risk_acceptance_expiry_days,omitempty"`
+	SecurityGateActive             *bool       `json:"security_gate_active,omitempty"`
+	SecurityGatePassed             *bool       `json:"security_gate_passed,omitempty"`
+	SecurityGatePriorityThresholds interface{} `json:"security_gate_priority_thresholds,omitempty"`
+	SecurityGateThresholdCritical  *int        `json:"security_gate_threshold_critical,omitempty"`
+	SecurityGateThresholdHigh      *int        `json:"security_gate_threshold_high,omitempty"`
+	SecurityGateThresholdLow       *int        `json:"security_gate_threshold_low,omitempty"`
+	SecurityGateThresholdMedium    *int        `json:"security_gate_threshold_medium,omitempty"`
+	SecurityGateThresholdNone      *int        `json:"security_gate_threshold_none,omitempty"`
+	SecurityGateThresholdUnknown   *int        `json:"security_gate_threshold_unknown,omitempty"`
+	VulnerablecodeEnabled          *bool       `json:"vulnerablecode_enabled,omitempty"`
 }
 
 // NestedProduct_IssueTrackerMinimumSeverity defines model for NestedProduct.IssueTrackerMinimumSeverity.
@@ -5709,7 +7537,6 @@ type NestedProductList struct {
 	HasSource                                    *bool                                                 `json:"has_source,omitempty"`
 	Id                                           *int                                                  `json:"id,omitempty"`
 	IssueTrackerActive                           *bool                                                 `json:"issue_tracker_active,omitempty"`
-	IssueTrackerApiKey                           *string                                               `json:"issue_tracker_api_key,omitempty"`
 	IssueTrackerBaseUrl                          *string                                               `json:"issue_tracker_base_url,omitempty"`
 	IssueTrackerIssueType                        *string                                               `json:"issue_tracker_issue_type,omitempty"`
 	IssueTrackerLabels                           *string                                               `json:"issue_tracker_labels,omitempty"`
@@ -5746,16 +7573,17 @@ type NestedProductList struct {
 	RiskAcceptanceExpiryActive                   *bool                                                 `json:"risk_acceptance_expiry_active,omitempty"`
 
 	// RiskAcceptanceExpiryDays Days before risk acceptance expires, 0 means no expiry
-	RiskAcceptanceExpiryDays      *int  `json:"risk_acceptance_expiry_days,omitempty"`
-	SecurityGateActive            *bool `json:"security_gate_active,omitempty"`
-	SecurityGatePassed            *bool `json:"security_gate_passed,omitempty"`
-	SecurityGateThresholdCritical *int  `json:"security_gate_threshold_critical,omitempty"`
-	SecurityGateThresholdHigh     *int  `json:"security_gate_threshold_high,omitempty"`
-	SecurityGateThresholdLow      *int  `json:"security_gate_threshold_low,omitempty"`
-	SecurityGateThresholdMedium   *int  `json:"security_gate_threshold_medium,omitempty"`
-	SecurityGateThresholdNone     *int  `json:"security_gate_threshold_none,omitempty"`
-	SecurityGateThresholdUnknown  *int  `json:"security_gate_threshold_unknown,omitempty"`
-	VulnerablecodeEnabled         *bool `json:"vulnerablecode_enabled,omitempty"`
+	RiskAcceptanceExpiryDays       *int        `json:"risk_acceptance_expiry_days,omitempty"`
+	SecurityGateActive             *bool       `json:"security_gate_active,omitempty"`
+	SecurityGatePassed             *bool       `json:"security_gate_passed,omitempty"`
+	SecurityGatePriorityThresholds interface{} `json:"security_gate_priority_thresholds,omitempty"`
+	SecurityGateThresholdCritical  *int        `json:"security_gate_threshold_critical,omitempty"`
+	SecurityGateThresholdHigh      *int        `json:"security_gate_threshold_high,omitempty"`
+	SecurityGateThresholdLow       *int        `json:"security_gate_threshold_low,omitempty"`
+	SecurityGateThresholdMedium    *int        `json:"security_gate_threshold_medium,omitempty"`
+	SecurityGateThresholdNone      *int        `json:"security_gate_threshold_none,omitempty"`
+	SecurityGateThresholdUnknown   *int        `json:"security_gate_threshold_unknown,omitempty"`
+	VulnerablecodeEnabled          *bool       `json:"vulnerablecode_enabled,omitempty"`
 }
 
 // NestedProductList_IssueTrackerMinimumSeverity defines model for NestedProductList.IssueTrackerMinimumSeverity.
@@ -5795,7 +7623,6 @@ type NestedProductRequest struct {
 	HasSource                                    *bool                                                    `json:"has_source,omitempty"`
 	IsProductGroup                               *bool                                                    `json:"is_product_group,omitempty"`
 	IssueTrackerActive                           *bool                                                    `json:"issue_tracker_active,omitempty"`
-	IssueTrackerApiKey                           *string                                                  `json:"issue_tracker_api_key,omitempty"`
 	IssueTrackerBaseUrl                          *string                                                  `json:"issue_tracker_base_url,omitempty"`
 	IssueTrackerIssueType                        *string                                                  `json:"issue_tracker_issue_type,omitempty"`
 	IssueTrackerLabels                           *string                                                  `json:"issue_tracker_labels,omitempty"`
@@ -5832,16 +7659,17 @@ type NestedProductRequest struct {
 	RiskAcceptanceExpiryActive                   *bool                                                    `json:"risk_acceptance_expiry_active,omitempty"`
 
 	// RiskAcceptanceExpiryDays Days before risk acceptance expires, 0 means no expiry
-	RiskAcceptanceExpiryDays      *int  `json:"risk_acceptance_expiry_days,omitempty"`
-	SecurityGateActive            *bool `json:"security_gate_active,omitempty"`
-	SecurityGatePassed            *bool `json:"security_gate_passed,omitempty"`
-	SecurityGateThresholdCritical *int  `json:"security_gate_threshold_critical,omitempty"`
-	SecurityGateThresholdHigh     *int  `json:"security_gate_threshold_high,omitempty"`
-	SecurityGateThresholdLow      *int  `json:"security_gate_threshold_low,omitempty"`
-	SecurityGateThresholdMedium   *int  `json:"security_gate_threshold_medium,omitempty"`
-	SecurityGateThresholdNone     *int  `json:"security_gate_threshold_none,omitempty"`
-	SecurityGateThresholdUnknown  *int  `json:"security_gate_threshold_unknown,omitempty"`
-	VulnerablecodeEnabled         *bool `json:"vulnerablecode_enabled,omitempty"`
+	RiskAcceptanceExpiryDays       *int        `json:"risk_acceptance_expiry_days,omitempty"`
+	SecurityGateActive             *bool       `json:"security_gate_active,omitempty"`
+	SecurityGatePassed             *bool       `json:"security_gate_passed,omitempty"`
+	SecurityGatePriorityThresholds interface{} `json:"security_gate_priority_thresholds,omitempty"`
+	SecurityGateThresholdCritical  *int        `json:"security_gate_threshold_critical,omitempty"`
+	SecurityGateThresholdHigh      *int        `json:"security_gate_threshold_high,omitempty"`
+	SecurityGateThresholdLow       *int        `json:"security_gate_threshold_low,omitempty"`
+	SecurityGateThresholdMedium    *int        `json:"security_gate_threshold_medium,omitempty"`
+	SecurityGateThresholdNone      *int        `json:"security_gate_threshold_none,omitempty"`
+	SecurityGateThresholdUnknown   *int        `json:"security_gate_threshold_unknown,omitempty"`
+	VulnerablecodeEnabled          *bool       `json:"vulnerablecode_enabled,omitempty"`
 }
 
 // NestedProductRequest_IssueTrackerMinimumSeverity defines model for NestedProductRequest.IssueTrackerMinimumSeverity.
@@ -5909,6 +7737,9 @@ type NotificationBulkRequest struct {
 // NotificationTypeEnum defines model for NotificationTypeEnum.
 type NotificationTypeEnum string
 
+// ObjectTypeEnum defines model for ObjectTypeEnum.
+type ObjectTypeEnum string
+
 // Observation defines model for Observation.
 type Observation struct {
 	ApiConfigurationName                  *string                                 `json:"api_configuration_name,omitempty"`
@@ -5947,6 +7778,7 @@ type Observation struct {
 	IssueTrackerIssueClosed               *bool                                   `json:"issue_tracker_issue_closed,omitempty"`
 	IssueTrackerIssueId                   *string                                 `json:"issue_tracker_issue_id,omitempty"`
 	IssueTrackerIssueUrl                  *string                                 `json:"issue_tracker_issue_url,omitempty"`
+	LastAssessment                        *time.Time                              `json:"last_assessment,omitempty"`
 	LastObservationLog                    *time.Time                              `json:"last_observation_log,omitempty"`
 	Modified                              *time.Time                              `json:"modified,omitempty"`
 	OriginCloudAccountSubscriptionProject *string                                 `json:"origin_cloud_account_subscription_project,omitempty"`
@@ -5964,6 +7796,7 @@ type Observation struct {
 	OriginComponentPurl                   *string                                 `json:"origin_component_purl,omitempty"`
 	OriginComponentPurlType               *string                                 `json:"origin_component_purl_type,omitempty"`
 	OriginComponentType                   *Observation_OriginComponentType        `json:"origin_component_type,omitempty"`
+	OriginComponentUrl                    *string                                 `json:"origin_component_url,omitempty"`
 	OriginComponentVersion                *string                                 `json:"origin_component_version,omitempty"`
 	OriginDockerImageDigest               *string                                 `json:"origin_docker_image_digest,omitempty"`
 	OriginDockerImageName                 *string                                 `json:"origin_docker_image_name,omitempty"`
@@ -6273,6 +8106,7 @@ type ObservationList struct {
 	ImportLastSeen                        time.Time                                   `json:"import_last_seen"`
 	IssueTrackerIssueClosed               *bool                                       `json:"issue_tracker_issue_closed,omitempty"`
 	IssueTrackerIssueId                   *string                                     `json:"issue_tracker_issue_id,omitempty"`
+	LastAssessment                        *time.Time                                  `json:"last_assessment,omitempty"`
 	LastObservationLog                    *time.Time                                  `json:"last_observation_log,omitempty"`
 	Modified                              *time.Time                                  `json:"modified,omitempty"`
 	OriginCloudAccountSubscriptionProject *string                                     `json:"origin_cloud_account_subscription_project,omitempty"`
@@ -6289,6 +8123,7 @@ type ObservationList struct {
 	OriginComponentPurl                   *string                                     `json:"origin_component_purl,omitempty"`
 	OriginComponentPurlType               *string                                     `json:"origin_component_purl_type,omitempty"`
 	OriginComponentType                   *ObservationList_OriginComponentType        `json:"origin_component_type,omitempty"`
+	OriginComponentUrl                    *string                                     `json:"origin_component_url,omitempty"`
 	OriginComponentVersion                *string                                     `json:"origin_component_version,omitempty"`
 	OriginDockerImageDigest               *string                                     `json:"origin_docker_image_digest,omitempty"`
 	OriginDockerImageName                 *string                                     `json:"origin_docker_image_name,omitempty"`
@@ -6476,10 +8311,17 @@ type ObservationLog_VexJustification struct {
 
 // ObservationLogBulkApprovalRequest defines model for ObservationLogBulkApprovalRequest.
 type ObservationLogBulkApprovalRequest struct {
-	AssessmentStatus      *ApprovalStatusEnum `json:"assessment_status,omitempty"`
-	ObservationLogComment *string             `json:"observation_log_comment,omitempty"`
-	ObservationLogs       []int               `json:"observation_logs"`
-	RejectionRemark       *string             `json:"rejection_remark,omitempty"`
+	AssessmentStatus               *ApprovalStatusEnum                                               `json:"assessment_status,omitempty"`
+	ObservationLogComment          *string                                                           `json:"observation_log_comment,omitempty"`
+	ObservationLogVexJustification *ObservationLogBulkApprovalRequest_ObservationLogVexJustification `json:"observation_log_vex_justification,omitempty"`
+	ObservationLogVexRemediations  interface{}                                                       `json:"observation_log_vex_remediations,omitempty"`
+	ObservationLogs                []int                                                             `json:"observation_logs"`
+	RejectionRemark                *string                                                           `json:"rejection_remark,omitempty"`
+}
+
+// ObservationLogBulkApprovalRequest_ObservationLogVexJustification defines model for ObservationLogBulkApprovalRequest.ObservationLogVexJustification.
+type ObservationLogBulkApprovalRequest_ObservationLogVexJustification struct {
+	union json.RawMessage
 }
 
 // ObservationLogList defines model for ObservationLogList.
@@ -6733,6 +8575,19 @@ type PaginatedApiTokenList struct {
 	Results  []ApiToken `json:"results"`
 }
 
+// PaginatedAuditEventList defines model for PaginatedAuditEventList.
+type PaginatedAuditEventList struct {
+	// Count Example: 123
+	Count int `json:"count"`
+
+	// Next Example: http://api.example.org/accounts/?page=4
+	Next *string `json:"next,omitempty"`
+
+	// Previous Example: http://api.example.org/accounts/?page=2
+	Previous *string      `json:"previous,omitempty"`
+	Results  []AuditEvent `json:"results"`
+}
+
 // PaginatedAuthorizationGroupList defines model for PaginatedAuthorizationGroupList.
 type PaginatedAuthorizationGroupList struct {
 	// Count Example: 123
@@ -6757,6 +8612,19 @@ type PaginatedAuthorizationGroupMemberList struct {
 	// Previous Example: http://api.example.org/accounts/?page=2
 	Previous *string                    `json:"previous,omitempty"`
 	Results  []AuthorizationGroupMember `json:"results"`
+}
+
+// PaginatedAuthorizationGroupNameList defines model for PaginatedAuthorizationGroupNameList.
+type PaginatedAuthorizationGroupNameList struct {
+	// Count Example: 123
+	Count int `json:"count"`
+
+	// Next Example: http://api.example.org/accounts/?page=4
+	Next *string `json:"next,omitempty"`
+
+	// Previous Example: http://api.example.org/accounts/?page=2
+	Previous *string                  `json:"previous,omitempty"`
+	Results  []AuthorizationGroupName `json:"results"`
 }
 
 // PaginatedBranchList defines model for PaginatedBranchList.
@@ -6863,6 +8731,19 @@ type PaginatedConcludedLicenseListList struct {
 	Results  []ConcludedLicenseList `json:"results"`
 }
 
+// PaginatedCryptoAssetListList defines model for PaginatedCryptoAssetListList.
+type PaginatedCryptoAssetListList struct {
+	// Count Example: 123
+	Count int `json:"count"`
+
+	// Next Example: http://api.example.org/accounts/?page=4
+	Next *string `json:"next,omitempty"`
+
+	// Previous Example: http://api.example.org/accounts/?page=2
+	Previous *string           `json:"previous,omitempty"`
+	Results  []CryptoAssetList `json:"results"`
+}
+
 // PaginatedCycloneDXBranchList defines model for PaginatedCycloneDXBranchList.
 type PaginatedCycloneDXBranchList struct {
 	// Count Example: 123
@@ -6926,6 +8807,19 @@ type PaginatedGeneralRuleList struct {
 	// Previous Example: http://api.example.org/accounts/?page=2
 	Previous *string       `json:"previous,omitempty"`
 	Results  []GeneralRule `json:"results"`
+}
+
+// PaginatedInstancePermissionList defines model for PaginatedInstancePermissionList.
+type PaginatedInstancePermissionList struct {
+	// Count Example: 123
+	Count int `json:"count"`
+
+	// Next Example: http://api.example.org/accounts/?page=4
+	Next *string `json:"next,omitempty"`
+
+	// Previous Example: http://api.example.org/accounts/?page=2
+	Previous *string              `json:"previous,omitempty"`
+	Results  []InstancePermission `json:"results"`
 }
 
 // PaginatedLicenseComponentEvidenceList defines model for PaginatedLicenseComponentEvidenceList.
@@ -7017,6 +8911,19 @@ type PaginatedLicenseListList struct {
 	// Previous Example: http://api.example.org/accounts/?page=2
 	Previous *string       `json:"previous,omitempty"`
 	Results  []LicenseList `json:"results"`
+}
+
+// PaginatedLicenseNameList defines model for PaginatedLicenseNameList.
+type PaginatedLicenseNameList struct {
+	// Count Example: 123
+	Count int `json:"count"`
+
+	// Next Example: http://api.example.org/accounts/?page=4
+	Next *string `json:"next,omitempty"`
+
+	// Previous Example: http://api.example.org/accounts/?page=2
+	Previous *string       `json:"previous,omitempty"`
+	Results  []LicenseName `json:"results"`
 }
 
 // PaginatedLicensePolicyAuthorizationGroupMemberList defines model for PaginatedLicensePolicyAuthorizationGroupMemberList.
@@ -7201,6 +9108,19 @@ type PaginatedPotentialDuplicateList struct {
 	Results  []PotentialDuplicate `json:"results"`
 }
 
+// PaginatedProductAuditEventList defines model for PaginatedProductAuditEventList.
+type PaginatedProductAuditEventList struct {
+	// Count Example: 123
+	Count int `json:"count"`
+
+	// Next Example: http://api.example.org/accounts/?page=4
+	Next *string `json:"next,omitempty"`
+
+	// Previous Example: http://api.example.org/accounts/?page=2
+	Previous *string             `json:"previous,omitempty"`
+	Results  []ProductAuditEvent `json:"results"`
+}
+
 // PaginatedProductAuthorizationGroupMemberList defines model for PaginatedProductAuthorizationGroupMemberList.
 type PaginatedProductAuthorizationGroupMemberList struct {
 	// Count Example: 123
@@ -7225,6 +9145,19 @@ type PaginatedProductGroupListList struct {
 	// Previous Example: http://api.example.org/accounts/?page=2
 	Previous *string            `json:"previous,omitempty"`
 	Results  []ProductGroupList `json:"results"`
+}
+
+// PaginatedProductInvitationList defines model for PaginatedProductInvitationList.
+type PaginatedProductInvitationList struct {
+	// Count Example: 123
+	Count int `json:"count"`
+
+	// Next Example: http://api.example.org/accounts/?page=4
+	Next *string `json:"next,omitempty"`
+
+	// Previous Example: http://api.example.org/accounts/?page=2
+	Previous *string             `json:"previous,omitempty"`
+	Results  []ProductInvitation `json:"results"`
 }
 
 // PaginatedProductListList defines model for PaginatedProductListList.
@@ -7292,6 +9225,45 @@ type PaginatedProductRuleList struct {
 	Results  []ProductRule `json:"results"`
 }
 
+// PaginatedReportList defines model for PaginatedReportList.
+type PaginatedReportList struct {
+	// Count Example: 123
+	Count int `json:"count"`
+
+	// Next Example: http://api.example.org/accounts/?page=4
+	Next *string `json:"next,omitempty"`
+
+	// Previous Example: http://api.example.org/accounts/?page=2
+	Previous *string  `json:"previous,omitempty"`
+	Results  []Report `json:"results"`
+}
+
+// PaginatedScanCodeIOProjectList defines model for PaginatedScanCodeIOProjectList.
+type PaginatedScanCodeIOProjectList struct {
+	// Count Example: 123
+	Count int `json:"count"`
+
+	// Next Example: http://api.example.org/accounts/?page=4
+	Next *string `json:"next,omitempty"`
+
+	// Previous Example: http://api.example.org/accounts/?page=2
+	Previous *string             `json:"previous,omitempty"`
+	Results  []ScanCodeIOProject `json:"results"`
+}
+
+// PaginatedSecurityGateCountList defines model for PaginatedSecurityGateCountList.
+type PaginatedSecurityGateCountList struct {
+	// Count Example: 123
+	Count int `json:"count"`
+
+	// Next Example: http://api.example.org/accounts/?page=4
+	Next *string `json:"next,omitempty"`
+
+	// Previous Example: http://api.example.org/accounts/?page=2
+	Previous *string             `json:"previous,omitempty"`
+	Results  []SecurityGateCount `json:"results"`
+}
+
 // PaginatedServiceList defines model for PaginatedServiceList.
 type PaginatedServiceList struct {
 	// Count Example: 123
@@ -7318,8 +9290,21 @@ type PaginatedServiceNameList struct {
 	Results  []ServiceName `json:"results"`
 }
 
-// PaginatedUserListList defines model for PaginatedUserListList.
-type PaginatedUserListList struct {
+// PaginatedUserListSuperuserList defines model for PaginatedUserListSuperuserList.
+type PaginatedUserListSuperuserList struct {
+	// Count Example: 123
+	Count int `json:"count"`
+
+	// Next Example: http://api.example.org/accounts/?page=4
+	Next *string `json:"next,omitempty"`
+
+	// Previous Example: http://api.example.org/accounts/?page=2
+	Previous *string             `json:"previous,omitempty"`
+	Results  []UserListSuperuser `json:"results"`
+}
+
+// PaginatedUserNameList defines model for PaginatedUserNameList.
+type PaginatedUserNameList struct {
 	// Count Example: 123
 	Count int `json:"count"`
 
@@ -7328,7 +9313,7 @@ type PaginatedUserListList struct {
 
 	// Previous Example: http://api.example.org/accounts/?page=2
 	Previous *string    `json:"previous,omitempty"`
-	Results  []UserList `json:"results"`
+	Results  []UserName `json:"results"`
 }
 
 // PaginatedVEXCounterList defines model for PaginatedVEXCounterList.
@@ -7381,6 +9366,32 @@ type PaginatedVulnerabilityCheckList struct {
 	// Previous Example: http://api.example.org/accounts/?page=2
 	Previous *string              `json:"previous,omitempty"`
 	Results  []VulnerabilityCheck `json:"results"`
+}
+
+// PaginatedWebhookDeliveryList defines model for PaginatedWebhookDeliveryList.
+type PaginatedWebhookDeliveryList struct {
+	// Count Example: 123
+	Count int `json:"count"`
+
+	// Next Example: http://api.example.org/accounts/?page=4
+	Next *string `json:"next,omitempty"`
+
+	// Previous Example: http://api.example.org/accounts/?page=2
+	Previous *string           `json:"previous,omitempty"`
+	Results  []WebhookDelivery `json:"results"`
+}
+
+// PaginatedWebhookList defines model for PaginatedWebhookList.
+type PaginatedWebhookList struct {
+	// Count Example: 123
+	Count int `json:"count"`
+
+	// Next Example: http://api.example.org/accounts/?page=4
+	Next *string `json:"next,omitempty"`
+
+	// Previous Example: http://api.example.org/accounts/?page=2
+	Previous *string   `json:"previous,omitempty"`
+	Results  []Webhook `json:"results"`
 }
 
 // Parser defines model for Parser.
@@ -7495,6 +9506,14 @@ type PatchedGeneralRuleRequest_NewStatus struct {
 // PatchedGeneralRuleRequest_NewVexJustification defines model for PatchedGeneralRuleRequest.NewVexJustification.
 type PatchedGeneralRuleRequest_NewVexJustification struct {
 	union json.RawMessage
+}
+
+// PatchedInstancePermissionRequest defines model for PatchedInstancePermissionRequest.
+type PatchedInstancePermissionRequest struct {
+	Area               *int `json:"area,omitempty"`
+	AuthorizationGroup *int `json:"authorization_group,omitempty"`
+	Role               *int `json:"role,omitempty"`
+	User               *int `json:"user,omitempty"`
 }
 
 // PatchedLicenseGroupAuthorizationGroupMemberRequest defines model for PatchedLicenseGroupAuthorizationGroupMemberRequest.
@@ -7672,14 +9691,15 @@ type PatchedProductGroupRequest struct {
 	RiskAcceptanceExpiryActive                   *bool                                                          `json:"risk_acceptance_expiry_active,omitempty"`
 
 	// RiskAcceptanceExpiryDays Days before risk acceptance expires, 0 means no expiry
-	RiskAcceptanceExpiryDays      *int  `json:"risk_acceptance_expiry_days,omitempty"`
-	SecurityGateActive            *bool `json:"security_gate_active,omitempty"`
-	SecurityGateThresholdCritical *int  `json:"security_gate_threshold_critical,omitempty"`
-	SecurityGateThresholdHigh     *int  `json:"security_gate_threshold_high,omitempty"`
-	SecurityGateThresholdLow      *int  `json:"security_gate_threshold_low,omitempty"`
-	SecurityGateThresholdMedium   *int  `json:"security_gate_threshold_medium,omitempty"`
-	SecurityGateThresholdNone     *int  `json:"security_gate_threshold_none,omitempty"`
-	SecurityGateThresholdUnknown  *int  `json:"security_gate_threshold_unknown,omitempty"`
+	RiskAcceptanceExpiryDays       *int        `json:"risk_acceptance_expiry_days,omitempty"`
+	SecurityGateActive             *bool       `json:"security_gate_active,omitempty"`
+	SecurityGatePriorityThresholds interface{} `json:"security_gate_priority_thresholds,omitempty"`
+	SecurityGateThresholdCritical  *int        `json:"security_gate_threshold_critical,omitempty"`
+	SecurityGateThresholdHigh      *int        `json:"security_gate_threshold_high,omitempty"`
+	SecurityGateThresholdLow       *int        `json:"security_gate_threshold_low,omitempty"`
+	SecurityGateThresholdMedium    *int        `json:"security_gate_threshold_medium,omitempty"`
+	SecurityGateThresholdNone      *int        `json:"security_gate_threshold_none,omitempty"`
+	SecurityGateThresholdUnknown   *int        `json:"security_gate_threshold_unknown,omitempty"`
 }
 
 // PatchedProductGroupRequest_ObservationNotificationMinSeverity defines model for PatchedProductGroupRequest.ObservationNotificationMinSeverity.
@@ -7698,6 +9718,7 @@ type PatchedProductMemberRequest struct {
 type PatchedProductNotificationRequest struct {
 	AssessmentApprovalReceipt  *bool `json:"assessment_approval_receipt,omitempty"`
 	AssessmentToBeReviewed     *bool `json:"assessment_to_be_reviewed,omitempty"`
+	MemberAdded                *bool `json:"member_added,omitempty"`
 	ObservationNewChanged      *bool `json:"observation_new_changed,omitempty"`
 	ObservationToBeReviewed    *bool `json:"observation_to_be_reviewed,omitempty"`
 	ProductRuleApprovalReceipt *bool `json:"product_rule_approval_receipt,omitempty"`
@@ -7759,16 +9780,17 @@ type PatchedProductRequest struct {
 	RiskAcceptanceExpiryActive                   *bool                                                     `json:"risk_acceptance_expiry_active,omitempty"`
 
 	// RiskAcceptanceExpiryDays Days before risk acceptance expires, 0 means no expiry
-	RiskAcceptanceExpiryDays      *int  `json:"risk_acceptance_expiry_days,omitempty"`
-	SecurityGateActive            *bool `json:"security_gate_active,omitempty"`
-	SecurityGatePassed            *bool `json:"security_gate_passed,omitempty"`
-	SecurityGateThresholdCritical *int  `json:"security_gate_threshold_critical,omitempty"`
-	SecurityGateThresholdHigh     *int  `json:"security_gate_threshold_high,omitempty"`
-	SecurityGateThresholdLow      *int  `json:"security_gate_threshold_low,omitempty"`
-	SecurityGateThresholdMedium   *int  `json:"security_gate_threshold_medium,omitempty"`
-	SecurityGateThresholdNone     *int  `json:"security_gate_threshold_none,omitempty"`
-	SecurityGateThresholdUnknown  *int  `json:"security_gate_threshold_unknown,omitempty"`
-	VulnerablecodeEnabled         *bool `json:"vulnerablecode_enabled,omitempty"`
+	RiskAcceptanceExpiryDays       *int        `json:"risk_acceptance_expiry_days,omitempty"`
+	SecurityGateActive             *bool       `json:"security_gate_active,omitempty"`
+	SecurityGatePassed             *bool       `json:"security_gate_passed,omitempty"`
+	SecurityGatePriorityThresholds interface{} `json:"security_gate_priority_thresholds,omitempty"`
+	SecurityGateThresholdCritical  *int        `json:"security_gate_threshold_critical,omitempty"`
+	SecurityGateThresholdHigh      *int        `json:"security_gate_threshold_high,omitempty"`
+	SecurityGateThresholdLow       *int        `json:"security_gate_threshold_low,omitempty"`
+	SecurityGateThresholdMedium    *int        `json:"security_gate_threshold_medium,omitempty"`
+	SecurityGateThresholdNone      *int        `json:"security_gate_threshold_none,omitempty"`
+	SecurityGateThresholdUnknown   *int        `json:"security_gate_threshold_unknown,omitempty"`
+	VulnerablecodeEnabled          *bool       `json:"vulnerablecode_enabled,omitempty"`
 }
 
 // PatchedProductRequest_IssueTrackerMinimumSeverity defines model for PatchedProductRequest.IssueTrackerMinimumSeverity.
@@ -7832,6 +9854,17 @@ type PatchedProductRuleRequest_NewVexJustification struct {
 	union json.RawMessage
 }
 
+// PatchedReportRequest defines model for PatchedReportRequest.
+type PatchedReportRequest struct {
+	Columns                       interface{} `json:"columns,omitempty"`
+	Entity                        *EntityEnum `json:"entity,omitempty"`
+	Format                        *FormatEnum `json:"format,omitempty"`
+	Name                          *string     `json:"name,omitempty"`
+	Query                         *string     `json:"query,omitempty"`
+	SharedWith                    *[]int      `json:"shared_with,omitempty"`
+	SharedWithAuthorizationGroups *[]int      `json:"shared_with_authorization_groups,omitempty"`
+}
+
 // PatchedRuleApprovalRequest defines model for PatchedRuleApprovalRequest.
 type PatchedRuleApprovalRequest struct {
 	ApprovalStatus  *ApprovalStatusEnum `json:"approval_status,omitempty"`
@@ -7852,6 +9885,12 @@ type PatchedSettingsRequest struct {
 	// ApiImportCrontabMinute Minute crontab expression for API imports
 	ApiImportCrontabMinute *int `json:"api_import_crontab_minute,omitempty"`
 
+	// ApplyRulesEpssStep Steps of the EPSS score and percentile in percentage points; crossing one applies the rules again
+	ApplyRulesEpssStep *string `json:"apply_rules_epss_step,omitempty"`
+
+	// AuditTrailRetentionMonths Months before audit events are deleted, 0 means keep forever
+	AuditTrailRetentionMonths *int `json:"audit_trail_retention_months,omitempty"`
+
 	// BackgroundEpssImportCrontabHour Hour crontab expression for EPSS import (UTC)
 	BackgroundEpssImportCrontabHour *int `json:"background_epss_import_crontab_hour,omitempty"`
 
@@ -7867,6 +9906,9 @@ type PatchedSettingsRequest struct {
 	// BranchHousekeepingActive Delete inactive branches
 	BranchHousekeepingActive *bool `json:"branch_housekeeping_active,omitempty"`
 
+	// BranchHousekeepingAutomaticScansKeepActive Automatic OSV and VulnerableCode scans keep branches active
+	BranchHousekeepingAutomaticScansKeepActive *bool `json:"branch_housekeeping_automatic_scans_keep_active,omitempty"`
+
 	// BranchHousekeepingCrontabHour Hour crontab expression for branch housekeeping (UTC)
 	BranchHousekeepingCrontabHour *int `json:"branch_housekeeping_crontab_hour,omitempty"`
 
@@ -7878,6 +9920,9 @@ type PatchedSettingsRequest struct {
 
 	// BranchHousekeepingKeepInactiveDays Days before incative branches and their observations are deleted
 	BranchHousekeepingKeepInactiveDays *int `json:"branch_housekeeping_keep_inactive_days,omitempty"`
+
+	// DateFormat Format to display dates and times in the frontend
+	DateFormat *DateFormatEnum `json:"date_format,omitempty"`
 
 	// EmailFrom From address for sending email notifications
 	EmailFrom *string `json:"email_from,omitempty"`
@@ -7897,6 +9942,12 @@ type PatchedSettingsRequest struct {
 	// ExploitInformationMaxAgeYears Maximum age of CVEs for enrichment in years
 	ExploitInformationMaxAgeYears *int `json:"exploit_information_max_age_years,omitempty"`
 
+	// FeatureApplyRulesAfterEpssImport Apply rules again after the EPSS and cvss-bt import
+	FeatureApplyRulesAfterEpssImport *bool `json:"feature_apply_rules_after_epss_import,omitempty"`
+
+	// FeatureAuditTrail Enable audit trail
+	FeatureAuditTrail *bool `json:"feature_audit_trail,omitempty"`
+
 	// FeatureAutomaticApiImport Enable automatic API imports
 	FeatureAutomaticApiImport *bool `json:"feature_automatic_api_import,omitempty"`
 
@@ -7907,8 +9958,14 @@ type PatchedSettingsRequest struct {
 	FeatureAutomaticVulnerablecodeScanning *bool `json:"feature_automatic_vulnerablecode_scanning,omitempty"`
 	FeatureCrossScannerDeduplication       *bool `json:"feature_cross_scanner_deduplication,omitempty"`
 
+	// FeatureCryptoAssets Enable crypto assets
+	FeatureCryptoAssets *bool `json:"feature_crypto_assets,omitempty"`
+
 	// FeatureDisableUserLogin Disable user login
 	FeatureDisableUserLogin *bool `json:"feature_disable_user_login,omitempty"`
+
+	// FeatureEmailInvitations Enable email invitations
+	FeatureEmailInvitations *bool `json:"feature_email_invitations,omitempty"`
 
 	// FeatureExploitInformation Enable CVSS enrichment
 	FeatureExploitInformation *bool `json:"feature_exploit_information,omitempty"`
@@ -7917,11 +9974,17 @@ type PatchedSettingsRequest struct {
 	FeatureGeneralRulesNeedApproval *bool `json:"feature_general_rules_need_approval,omitempty"`
 
 	// FeatureLicenseManagement Enable license management
-	FeatureLicenseManagement      *bool `json:"feature_license_management,omitempty"`
+	FeatureLicenseManagement *bool `json:"feature_license_management,omitempty"`
+
+	// FeatureScancodeioIntegration Enable ScanCode.io integration
+	FeatureScancodeioIntegration  *bool `json:"feature_scancodeio_integration,omitempty"`
 	FeatureShowProductHeaderChips *bool `json:"feature_show_product_header_chips,omitempty"`
 
 	// FeatureVex Export and import VEX documents in various formats
 	FeatureVex *bool `json:"feature_vex,omitempty"`
+
+	// InternalComponents Regular expressions for purls of internal components, one per line, which are not sent to OSV and VulnerableCode
+	InternalComponents *string `json:"internal_components,omitempty"`
 
 	// InternalUsers Comma separated list of email regular expressions to identify internal users
 	InternalUsers *string `json:"internal_users,omitempty"`
@@ -7936,7 +9999,10 @@ type PatchedSettingsRequest struct {
 	LicenseImportCrontabHour *int `json:"license_import_crontab_hour,omitempty"`
 
 	// LicenseImportCrontabMinute Minute crontab expression for importing licenses
-	LicenseImportCrontabMinute                 *int                                                            `json:"license_import_crontab_minute,omitempty"`
+	LicenseImportCrontabMinute *int `json:"license_import_crontab_minute,omitempty"`
+
+	// MemberAddedNotificationAllUsers Email every user who is added as a member, without their opt-in
+	MemberAddedNotificationAllUsers            *bool                                                           `json:"member_added_notification_all_users,omitempty"`
 	ObservationCountFromMetrics                *bool                                                           `json:"observation_count_from_metrics,omitempty"`
 	ObservationTitleNotificationEmailTo        *string                                                         `json:"observation_title_notification_email_to,omitempty"`
 	ObservationTitleNotificationMinPriority    *int                                                            `json:"observation_title_notification_min_priority,omitempty"`
@@ -7979,8 +10045,21 @@ type PatchedSettingsRequest struct {
 	// RiskAcceptanceExpiryDays Days before risk acceptance expires, 0 means no expiry
 	RiskAcceptanceExpiryDays *int `json:"risk_acceptance_expiry_days,omitempty"`
 
+	// RuleRefreshCycleDays Days of the rule refresh cycle after the EPSS import; every observation is refreshed at least once every N days, 0 switches the refresh cycle off
+	RuleRefreshCycleDays *int    `json:"rule_refresh_cycle_days,omitempty"`
+	ScancodeioApiKey     *string `json:"scancodeio_api_key,omitempty"`
+
+	// ScancodeioBaseUrl Base URL of the ScanCode.io instance
+	ScancodeioBaseUrl *string `json:"scancodeio_base_url,omitempty"`
+
+	// ScancodeioWebhookBaseUrl Base URL of SecObserve as reached by ScanCode.io, used for webhooks
+	ScancodeioWebhookBaseUrl *string `json:"scancodeio_webhook_base_url,omitempty"`
+
 	// SecurityGateActive Is the security gate activated?
 	SecurityGateActive *bool `json:"security_gate_active,omitempty"`
+
+	// SecurityGatePriorityThresholds Thresholds per priority as a list of {priority, threshold}, applied in addition to the thresholds per severity
+	SecurityGatePriorityThresholds interface{} `json:"security_gate_priority_thresholds,omitempty"`
 
 	// SecurityGateThresholdCritical Number of critical observations that must not be exceeded
 	SecurityGateThresholdCritical *int `json:"security_gate_threshold_critical,omitempty"`
@@ -8028,39 +10107,30 @@ type PatchedUserPasswordRequest struct {
 
 // PatchedUserSettingsRequest defines model for PatchedUserSettingsRequest.
 type PatchedUserSettingsRequest struct {
-	Email                        *PatchedUserSettingsRequest_Email `json:"email,omitempty"`
-	NotificationEmailActive      *bool                             `json:"notification_email_active,omitempty"`
-	NotificationMsTeamsActive    *bool                             `json:"notification_ms_teams_active,omitempty"`
-	NotificationMsTeamsWebhook   *string                           `json:"notification_ms_teams_webhook,omitempty"`
-	NotificationSlackActive      *bool                             `json:"notification_slack_active,omitempty"`
-	NotificationSlackWebhook     *string                           `json:"notification_slack_webhook,omitempty"`
-	SettingListSize              *SettingListSizeEnum              `json:"setting_list_size,omitempty"`
-	SettingMetricsTimespan       *SettingMetricsTimespanEnum       `json:"setting_metrics_timespan,omitempty"`
-	SettingPackageInfoPreference *SettingPackageInfoPreferenceEnum `json:"setting_package_info_preference,omitempty"`
-	SettingRowsPerPage           *SettingRowsPerPageEnum           `json:"setting_rows_per_page,omitempty"`
-	SettingTheme                 *SettingThemeEnum                 `json:"setting_theme,omitempty"`
-}
-
-// PatchedUserSettingsRequestEmail0 defines model for PatchedUserSettingsRequest.Email.0.
-type PatchedUserSettingsRequestEmail0 = openapi_types.Email
-
-// PatchedUserSettingsRequestEmail1 defines model for PatchedUserSettingsRequest.Email.1.
-type PatchedUserSettingsRequestEmail1 = string
-
-// PatchedUserSettingsRequest_Email defines model for PatchedUserSettingsRequest.Email.
-type PatchedUserSettingsRequest_Email struct {
-	union json.RawMessage
+	NotificationEmailActive         *bool                             `json:"notification_email_active,omitempty"`
+	NotificationMsTeamsActive       *bool                             `json:"notification_ms_teams_active,omitempty"`
+	NotificationMsTeamsWebhook      *string                           `json:"notification_ms_teams_webhook,omitempty"`
+	NotificationSlackActive         *bool                             `json:"notification_slack_active,omitempty"`
+	NotificationSlackWebhook        *string                           `json:"notification_slack_webhook,omitempty"`
+	SettingHiddenObservationColumns *string                           `json:"setting_hidden_observation_columns,omitempty"`
+	SettingListSize                 *SettingListSizeEnum              `json:"setting_list_size,omitempty"`
+	SettingMetricsTimespan          *SettingMetricsTimespanEnum       `json:"setting_metrics_timespan,omitempty"`
+	SettingPackageInfoPreference    *SettingPackageInfoPreferenceEnum `json:"setting_package_info_preference,omitempty"`
+	SettingRowsPerPage              *SettingRowsPerPageEnum           `json:"setting_rows_per_page,omitempty"`
+	SettingTheme                    *SettingThemeEnum                 `json:"setting_theme,omitempty"`
 }
 
 // PatchedUserUpdateRequest defines model for PatchedUserUpdateRequest.
 type PatchedUserUpdateRequest struct {
-	Email     *PatchedUserUpdateRequest_Email `json:"email,omitempty"`
-	FirstName *string                         `json:"first_name,omitempty"`
-	FullName  *string                         `json:"full_name,omitempty"`
+	Email        *PatchedUserUpdateRequest_Email `json:"email,omitempty"`
+	FirstName    *string                         `json:"first_name,omitempty"`
+	FullName     *string                         `json:"full_name,omitempty"`
+	InstanceRole *int                            `json:"instance_role,omitempty"`
 
 	// IsActive Designates whether this user should be treated as active. Unselect this instead of deleting accounts.
-	IsActive   *bool `json:"is_active,omitempty"`
-	IsExternal *bool `json:"is_external,omitempty"`
+	IsActive         *bool `json:"is_active,omitempty"`
+	IsExternal       *bool `json:"is_external,omitempty"`
+	IsServiceAccount *bool `json:"is_service_account,omitempty"`
 
 	// IsSuperuser Designates that this user has all permissions without explicitly assigning them.
 	IsSuperuser *bool   `json:"is_superuser,omitempty"`
@@ -8086,6 +10156,21 @@ type PatchedVEXCounterRequest struct {
 	Counter          *int    `json:"counter,omitempty"`
 	DocumentIdPrefix *string `json:"document_id_prefix,omitempty"`
 	Year             *int    `json:"year,omitempty"`
+}
+
+// PatchedWebhookRequest defines model for PatchedWebhookRequest.
+type PatchedWebhookRequest struct {
+	Active      *bool                              `json:"active,omitempty"`
+	EventTypes  *[]EventTypesEnum                  `json:"event_types,omitempty"`
+	MinSeverity *PatchedWebhookRequest_MinSeverity `json:"min_severity,omitempty"`
+	Name        *string                            `json:"name,omitempty"`
+	Product     *int                               `json:"product,omitempty"`
+	Url         *string                            `json:"url,omitempty"`
+}
+
+// PatchedWebhookRequest_MinSeverity defines model for PatchedWebhookRequest.MinSeverity.
+type PatchedWebhookRequest_MinSeverity struct {
+	union json.RawMessage
 }
 
 // PeriodicTask defines model for PeriodicTask.
@@ -8126,6 +10211,9 @@ type PotentialDuplicate struct {
 // PotentialDuplicateTypeEnum defines model for PotentialDuplicateTypeEnum.
 type PotentialDuplicateTypeEnum string
 
+// PrimitiveEnum defines model for PrimitiveEnum.
+type PrimitiveEnum string
+
 // Product defines model for Product.
 type Product struct {
 	ActiveCriticalObservationCount                    *int                                        `json:"active_critical_observation_count,omitempty"`
@@ -8151,6 +10239,7 @@ type Product struct {
 	HasCloudResource                                  *bool                                       `json:"has_cloud_resource,omitempty"`
 	HasComponent                                      *bool                                       `json:"has_component,omitempty"`
 	HasConcludedComments                              *bool                                       `json:"has_concluded_comments,omitempty"`
+	HasCryptoAssets                                   *bool                                       `json:"has_crypto_assets,omitempty"`
 	HasDockerImage                                    *bool                                       `json:"has_docker_image,omitempty"`
 	HasEndpoint                                       *bool                                       `json:"has_endpoint,omitempty"`
 	HasKubernetesResource                             *bool                                       `json:"has_kubernetes_resource,omitempty"`
@@ -8215,17 +10304,18 @@ type Product struct {
 	RiskAcceptanceExpiryDateCalculated                *openapi_types.Date                         `json:"risk_acceptance_expiry_date_calculated,omitempty"`
 
 	// RiskAcceptanceExpiryDays Days before risk acceptance expires, 0 means no expiry
-	RiskAcceptanceExpiryDays      *int  `json:"risk_acceptance_expiry_days,omitempty"`
-	SecurityGateActive            *bool `json:"security_gate_active,omitempty"`
-	SecurityGatePassed            *bool `json:"security_gate_passed,omitempty"`
-	SecurityGateThresholdCritical *int  `json:"security_gate_threshold_critical,omitempty"`
-	SecurityGateThresholdHigh     *int  `json:"security_gate_threshold_high,omitempty"`
-	SecurityGateThresholdLow      *int  `json:"security_gate_threshold_low,omitempty"`
-	SecurityGateThresholdMedium   *int  `json:"security_gate_threshold_medium,omitempty"`
-	SecurityGateThresholdNone     *int  `json:"security_gate_threshold_none,omitempty"`
-	SecurityGateThresholdUnknown  *int  `json:"security_gate_threshold_unknown,omitempty"`
-	UnknownLicensesCount          *int  `json:"unknown_licenses_count,omitempty"`
-	VulnerablecodeEnabled         *bool `json:"vulnerablecode_enabled,omitempty"`
+	RiskAcceptanceExpiryDays       *int        `json:"risk_acceptance_expiry_days,omitempty"`
+	SecurityGateActive             *bool       `json:"security_gate_active,omitempty"`
+	SecurityGatePassed             *bool       `json:"security_gate_passed,omitempty"`
+	SecurityGatePriorityThresholds interface{} `json:"security_gate_priority_thresholds,omitempty"`
+	SecurityGateThresholdCritical  *int        `json:"security_gate_threshold_critical,omitempty"`
+	SecurityGateThresholdHigh      *int        `json:"security_gate_threshold_high,omitempty"`
+	SecurityGateThresholdLow       *int        `json:"security_gate_threshold_low,omitempty"`
+	SecurityGateThresholdMedium    *int        `json:"security_gate_threshold_medium,omitempty"`
+	SecurityGateThresholdNone      *int        `json:"security_gate_threshold_none,omitempty"`
+	SecurityGateThresholdUnknown   *int        `json:"security_gate_threshold_unknown,omitempty"`
+	UnknownLicensesCount           *int        `json:"unknown_licenses_count,omitempty"`
+	VulnerablecodeEnabled          *bool       `json:"vulnerablecode_enabled,omitempty"`
 }
 
 // Product_IssueTrackerMinimumSeverity defines model for Product.IssueTrackerMinimumSeverity.
@@ -8263,6 +10353,22 @@ type ProductApiTokenRequest struct {
 	Name           string              `json:"name"`
 	Product        int                 `json:"product"`
 	Role           int                 `json:"role"`
+}
+
+// ProductAuditEvent defines model for ProductAuditEvent.
+type ProductAuditEvent struct {
+	Action         string         `json:"action"`
+	Changes        interface{}    `json:"changes,omitempty"`
+	Created        *time.Time     `json:"created,omitempty"`
+	Id             *int           `json:"id,omitempty"`
+	IsProductGroup *bool          `json:"is_product_group,omitempty"`
+	ObjectId       int            `json:"object_id"`
+	ObjectName     string         `json:"object_name"`
+	ObjectType     ObjectTypeEnum `json:"object_type"`
+	Product        int            `json:"product"`
+	ProductName    string         `json:"product_name"`
+	User           *int           `json:"user,omitempty"`
+	UserFullName   *string        `json:"user_full_name,omitempty"`
 }
 
 // ProductAuthorizationGroupMember defines model for ProductAuthorizationGroupMember.
@@ -8323,15 +10429,16 @@ type ProductGroup struct {
 	RiskAcceptanceExpiryActive                   *bool                                            `json:"risk_acceptance_expiry_active,omitempty"`
 
 	// RiskAcceptanceExpiryDays Days before risk acceptance expires, 0 means no expiry
-	RiskAcceptanceExpiryDays      *int  `json:"risk_acceptance_expiry_days,omitempty"`
-	SecurityGateActive            *bool `json:"security_gate_active,omitempty"`
-	SecurityGateThresholdCritical *int  `json:"security_gate_threshold_critical,omitempty"`
-	SecurityGateThresholdHigh     *int  `json:"security_gate_threshold_high,omitempty"`
-	SecurityGateThresholdLow      *int  `json:"security_gate_threshold_low,omitempty"`
-	SecurityGateThresholdMedium   *int  `json:"security_gate_threshold_medium,omitempty"`
-	SecurityGateThresholdNone     *int  `json:"security_gate_threshold_none,omitempty"`
-	SecurityGateThresholdUnknown  *int  `json:"security_gate_threshold_unknown,omitempty"`
-	UnknownLicensesCount          *int  `json:"unknown_licenses_count,omitempty"`
+	RiskAcceptanceExpiryDays       *int        `json:"risk_acceptance_expiry_days,omitempty"`
+	SecurityGateActive             *bool       `json:"security_gate_active,omitempty"`
+	SecurityGatePriorityThresholds interface{} `json:"security_gate_priority_thresholds,omitempty"`
+	SecurityGateThresholdCritical  *int        `json:"security_gate_threshold_critical,omitempty"`
+	SecurityGateThresholdHigh      *int        `json:"security_gate_threshold_high,omitempty"`
+	SecurityGateThresholdLow       *int        `json:"security_gate_threshold_low,omitempty"`
+	SecurityGateThresholdMedium    *int        `json:"security_gate_threshold_medium,omitempty"`
+	SecurityGateThresholdNone      *int        `json:"security_gate_threshold_none,omitempty"`
+	SecurityGateThresholdUnknown   *int        `json:"security_gate_threshold_unknown,omitempty"`
+	UnknownLicensesCount           *int        `json:"unknown_licenses_count,omitempty"`
 }
 
 // ProductGroup_ObservationNotificationMinSeverity defines model for ProductGroup.ObservationNotificationMinSeverity.
@@ -8376,15 +10483,16 @@ type ProductGroupList struct {
 	RiskAcceptanceExpiryActive                   *bool                                                `json:"risk_acceptance_expiry_active,omitempty"`
 
 	// RiskAcceptanceExpiryDays Days before risk acceptance expires, 0 means no expiry
-	RiskAcceptanceExpiryDays      *int  `json:"risk_acceptance_expiry_days,omitempty"`
-	SecurityGateActive            *bool `json:"security_gate_active,omitempty"`
-	SecurityGateThresholdCritical *int  `json:"security_gate_threshold_critical,omitempty"`
-	SecurityGateThresholdHigh     *int  `json:"security_gate_threshold_high,omitempty"`
-	SecurityGateThresholdLow      *int  `json:"security_gate_threshold_low,omitempty"`
-	SecurityGateThresholdMedium   *int  `json:"security_gate_threshold_medium,omitempty"`
-	SecurityGateThresholdNone     *int  `json:"security_gate_threshold_none,omitempty"`
-	SecurityGateThresholdUnknown  *int  `json:"security_gate_threshold_unknown,omitempty"`
-	UnknownLicensesCount          *int  `json:"unknown_licenses_count,omitempty"`
+	RiskAcceptanceExpiryDays       *int        `json:"risk_acceptance_expiry_days,omitempty"`
+	SecurityGateActive             *bool       `json:"security_gate_active,omitempty"`
+	SecurityGatePriorityThresholds interface{} `json:"security_gate_priority_thresholds,omitempty"`
+	SecurityGateThresholdCritical  *int        `json:"security_gate_threshold_critical,omitempty"`
+	SecurityGateThresholdHigh      *int        `json:"security_gate_threshold_high,omitempty"`
+	SecurityGateThresholdLow       *int        `json:"security_gate_threshold_low,omitempty"`
+	SecurityGateThresholdMedium    *int        `json:"security_gate_threshold_medium,omitempty"`
+	SecurityGateThresholdNone      *int        `json:"security_gate_threshold_none,omitempty"`
+	SecurityGateThresholdUnknown   *int        `json:"security_gate_threshold_unknown,omitempty"`
+	UnknownLicensesCount           *int        `json:"unknown_licenses_count,omitempty"`
 }
 
 // ProductGroupList_ObservationNotificationMinSeverity defines model for ProductGroupList.ObservationNotificationMinSeverity.
@@ -8417,20 +10525,44 @@ type ProductGroupRequest struct {
 	RiskAcceptanceExpiryActive                   *bool                                                   `json:"risk_acceptance_expiry_active,omitempty"`
 
 	// RiskAcceptanceExpiryDays Days before risk acceptance expires, 0 means no expiry
-	RiskAcceptanceExpiryDays      *int  `json:"risk_acceptance_expiry_days,omitempty"`
-	SecurityGateActive            *bool `json:"security_gate_active,omitempty"`
-	SecurityGateThresholdCritical *int  `json:"security_gate_threshold_critical,omitempty"`
-	SecurityGateThresholdHigh     *int  `json:"security_gate_threshold_high,omitempty"`
-	SecurityGateThresholdLow      *int  `json:"security_gate_threshold_low,omitempty"`
-	SecurityGateThresholdMedium   *int  `json:"security_gate_threshold_medium,omitempty"`
-	SecurityGateThresholdNone     *int  `json:"security_gate_threshold_none,omitempty"`
-	SecurityGateThresholdUnknown  *int  `json:"security_gate_threshold_unknown,omitempty"`
+	RiskAcceptanceExpiryDays       *int        `json:"risk_acceptance_expiry_days,omitempty"`
+	SecurityGateActive             *bool       `json:"security_gate_active,omitempty"`
+	SecurityGatePriorityThresholds interface{} `json:"security_gate_priority_thresholds,omitempty"`
+	SecurityGateThresholdCritical  *int        `json:"security_gate_threshold_critical,omitempty"`
+	SecurityGateThresholdHigh      *int        `json:"security_gate_threshold_high,omitempty"`
+	SecurityGateThresholdLow       *int        `json:"security_gate_threshold_low,omitempty"`
+	SecurityGateThresholdMedium    *int        `json:"security_gate_threshold_medium,omitempty"`
+	SecurityGateThresholdNone      *int        `json:"security_gate_threshold_none,omitempty"`
+	SecurityGateThresholdUnknown   *int        `json:"security_gate_threshold_unknown,omitempty"`
 }
 
 // ProductGroupRequest_ObservationNotificationMinSeverity defines model for ProductGroupRequest.ObservationNotificationMinSeverity.
 type ProductGroupRequest_ObservationNotificationMinSeverity struct {
 	union json.RawMessage
 }
+
+// ProductInvitation defines model for ProductInvitation.
+type ProductInvitation struct {
+	Created     *time.Time                    `json:"created,omitempty"`
+	Email       openapi_types.Email           `json:"email"`
+	ExpiresAt   *time.Time                    `json:"expires_at,omitempty"`
+	Id          *int                          `json:"id,omitempty"`
+	InvitedBy   *int                          `json:"invited_by,omitempty"`
+	Product     int                           `json:"product"`
+	ProductData *NestedProductSerializerSmall `json:"product_data,omitempty"`
+	Role        int                           `json:"role"`
+	Status      *ProductInvitationStatusEnum  `json:"status,omitempty"`
+}
+
+// ProductInvitationRequest defines model for ProductInvitationRequest.
+type ProductInvitationRequest struct {
+	Email   openapi_types.Email `json:"email"`
+	Product int                 `json:"product"`
+	Role    int                 `json:"role"`
+}
+
+// ProductInvitationStatusEnum defines model for ProductInvitationStatusEnum.
+type ProductInvitationStatusEnum string
 
 // ProductList defines model for ProductList.
 type ProductList struct {
@@ -8499,17 +10631,18 @@ type ProductList struct {
 	RiskAcceptanceExpiryActive                   *bool                                           `json:"risk_acceptance_expiry_active,omitempty"`
 
 	// RiskAcceptanceExpiryDays Days before risk acceptance expires, 0 means no expiry
-	RiskAcceptanceExpiryDays      *int  `json:"risk_acceptance_expiry_days,omitempty"`
-	SecurityGateActive            *bool `json:"security_gate_active,omitempty"`
-	SecurityGatePassed            *bool `json:"security_gate_passed,omitempty"`
-	SecurityGateThresholdCritical *int  `json:"security_gate_threshold_critical,omitempty"`
-	SecurityGateThresholdHigh     *int  `json:"security_gate_threshold_high,omitempty"`
-	SecurityGateThresholdLow      *int  `json:"security_gate_threshold_low,omitempty"`
-	SecurityGateThresholdMedium   *int  `json:"security_gate_threshold_medium,omitempty"`
-	SecurityGateThresholdNone     *int  `json:"security_gate_threshold_none,omitempty"`
-	SecurityGateThresholdUnknown  *int  `json:"security_gate_threshold_unknown,omitempty"`
-	UnknownLicensesCount          *int  `json:"unknown_licenses_count,omitempty"`
-	VulnerablecodeEnabled         *bool `json:"vulnerablecode_enabled,omitempty"`
+	RiskAcceptanceExpiryDays       *int        `json:"risk_acceptance_expiry_days,omitempty"`
+	SecurityGateActive             *bool       `json:"security_gate_active,omitempty"`
+	SecurityGatePassed             *bool       `json:"security_gate_passed,omitempty"`
+	SecurityGatePriorityThresholds interface{} `json:"security_gate_priority_thresholds,omitempty"`
+	SecurityGateThresholdCritical  *int        `json:"security_gate_threshold_critical,omitempty"`
+	SecurityGateThresholdHigh      *int        `json:"security_gate_threshold_high,omitempty"`
+	SecurityGateThresholdLow       *int        `json:"security_gate_threshold_low,omitempty"`
+	SecurityGateThresholdMedium    *int        `json:"security_gate_threshold_medium,omitempty"`
+	SecurityGateThresholdNone      *int        `json:"security_gate_threshold_none,omitempty"`
+	SecurityGateThresholdUnknown   *int        `json:"security_gate_threshold_unknown,omitempty"`
+	UnknownLicensesCount           *int        `json:"unknown_licenses_count,omitempty"`
+	VulnerablecodeEnabled          *bool       `json:"vulnerablecode_enabled,omitempty"`
 }
 
 // ProductList_IssueTrackerMinimumSeverity defines model for ProductList.IssueTrackerMinimumSeverity.
@@ -8585,6 +10718,7 @@ type ProductNotification struct {
 	AssessmentApprovalReceipt  *bool                         `json:"assessment_approval_receipt,omitempty"`
 	AssessmentToBeReviewed     *bool                         `json:"assessment_to_be_reviewed,omitempty"`
 	Id                         *int                          `json:"id,omitempty"`
+	MemberAdded                *bool                         `json:"member_added,omitempty"`
 	ObservationNewChanged      *bool                         `json:"observation_new_changed,omitempty"`
 	ObservationToBeReviewed    *bool                         `json:"observation_to_be_reviewed,omitempty"`
 	Product                    *int                          `json:"product,omitempty"`
@@ -8605,6 +10739,7 @@ type ProductNotificationPair struct {
 type ProductNotificationRequest struct {
 	AssessmentApprovalReceipt  *bool `json:"assessment_approval_receipt,omitempty"`
 	AssessmentToBeReviewed     *bool `json:"assessment_to_be_reviewed,omitempty"`
+	MemberAdded                *bool `json:"member_added,omitempty"`
 	ObservationNewChanged      *bool `json:"observation_new_changed,omitempty"`
 	ObservationToBeReviewed    *bool `json:"observation_to_be_reviewed,omitempty"`
 	ProductRuleApprovalReceipt *bool `json:"product_rule_approval_receipt,omitempty"`
@@ -8666,16 +10801,17 @@ type ProductRequest struct {
 	RiskAcceptanceExpiryActive                   *bool                                              `json:"risk_acceptance_expiry_active,omitempty"`
 
 	// RiskAcceptanceExpiryDays Days before risk acceptance expires, 0 means no expiry
-	RiskAcceptanceExpiryDays      *int  `json:"risk_acceptance_expiry_days,omitempty"`
-	SecurityGateActive            *bool `json:"security_gate_active,omitempty"`
-	SecurityGatePassed            *bool `json:"security_gate_passed,omitempty"`
-	SecurityGateThresholdCritical *int  `json:"security_gate_threshold_critical,omitempty"`
-	SecurityGateThresholdHigh     *int  `json:"security_gate_threshold_high,omitempty"`
-	SecurityGateThresholdLow      *int  `json:"security_gate_threshold_low,omitempty"`
-	SecurityGateThresholdMedium   *int  `json:"security_gate_threshold_medium,omitempty"`
-	SecurityGateThresholdNone     *int  `json:"security_gate_threshold_none,omitempty"`
-	SecurityGateThresholdUnknown  *int  `json:"security_gate_threshold_unknown,omitempty"`
-	VulnerablecodeEnabled         *bool `json:"vulnerablecode_enabled,omitempty"`
+	RiskAcceptanceExpiryDays       *int        `json:"risk_acceptance_expiry_days,omitempty"`
+	SecurityGateActive             *bool       `json:"security_gate_active,omitempty"`
+	SecurityGatePassed             *bool       `json:"security_gate_passed,omitempty"`
+	SecurityGatePriorityThresholds interface{} `json:"security_gate_priority_thresholds,omitempty"`
+	SecurityGateThresholdCritical  *int        `json:"security_gate_threshold_critical,omitempty"`
+	SecurityGateThresholdHigh      *int        `json:"security_gate_threshold_high,omitempty"`
+	SecurityGateThresholdLow       *int        `json:"security_gate_threshold_low,omitempty"`
+	SecurityGateThresholdMedium    *int        `json:"security_gate_threshold_medium,omitempty"`
+	SecurityGateThresholdNone      *int        `json:"security_gate_threshold_none,omitempty"`
+	SecurityGateThresholdUnknown   *int        `json:"security_gate_threshold_unknown,omitempty"`
+	VulnerablecodeEnabled          *bool       `json:"vulnerablecode_enabled,omitempty"`
 }
 
 // ProductRequest_IssueTrackerMinimumSeverity defines model for ProductRequest.IssueTrackerMinimumSeverity.
@@ -8792,8 +10928,108 @@ type ProductRuleRequest_NewVexJustification struct {
 // PublisherCategoryEnum defines model for PublisherCategoryEnum.
 type PublisherCategoryEnum string
 
+// Report defines model for Report.
+type Report struct {
+	Columns                           interface{}               `json:"columns,omitempty"`
+	Created                           *time.Time                `json:"created,omitempty"`
+	Entity                            EntityEnum                `json:"entity"`
+	Format                            *FormatEnum               `json:"format,omitempty"`
+	Id                                *int                      `json:"id,omitempty"`
+	Modified                          *time.Time                `json:"modified,omitempty"`
+	Name                              string                    `json:"name"`
+	Query                             *string                   `json:"query,omitempty"`
+	SharedBy                          *string                   `json:"shared_by,omitempty"`
+	SharedWith                        *[]int                    `json:"shared_with,omitempty"`
+	SharedWithAuthorizationGroups     *[]int                    `json:"shared_with_authorization_groups,omitempty"`
+	SharedWithAuthorizationGroupsData *[]AuthorizationGroupName `json:"shared_with_authorization_groups_data,omitempty"`
+	SharedWithData                    *[]UserName               `json:"shared_with_data,omitempty"`
+}
+
+// ReportColumn defines model for ReportColumn.
+type ReportColumn struct {
+	Field  string `json:"field"`
+	Header string `json:"header"`
+}
+
+// ReportRequest defines model for ReportRequest.
+type ReportRequest struct {
+	Columns                       interface{} `json:"columns,omitempty"`
+	Entity                        EntityEnum  `json:"entity"`
+	Format                        *FormatEnum `json:"format,omitempty"`
+	Name                          string      `json:"name"`
+	Query                         *string     `json:"query,omitempty"`
+	SharedWith                    *[]int      `json:"shared_with,omitempty"`
+	SharedWithAuthorizationGroups *[]int      `json:"shared_with_authorization_groups,omitempty"`
+}
+
 // RuleTypeEnum defines model for RuleTypeEnum.
 type RuleTypeEnum string
+
+// ScanCodeIOImportResultsResponse defines model for ScanCodeIOImportResultsResponse.
+type ScanCodeIOImportResultsResponse struct {
+	LicenseComponentsDeleted int `json:"license_components_deleted"`
+	LicenseComponentsNew     int `json:"license_components_new"`
+	LicenseComponentsUpdated int `json:"license_components_updated"`
+}
+
+// ScanCodeIOInputSource defines model for ScanCodeIOInputSource.
+type ScanCodeIOInputSource struct {
+	DownloadUrl string `json:"download_url"`
+	Filename    string `json:"filename"`
+	IsUploaded  bool   `json:"is_uploaded"`
+}
+
+// ScanCodeIOPipeline defines model for ScanCodeIOPipeline.
+type ScanCodeIOPipeline struct {
+	Name    string `json:"name"`
+	Summary string `json:"summary"`
+}
+
+// ScanCodeIOProject defines model for ScanCodeIOProject.
+type ScanCodeIOProject struct {
+	Branch      *int               `json:"branch,omitempty"`
+	BranchName  *string            `json:"branch_name,omitempty"`
+	Created     *time.Time         `json:"created,omitempty"`
+	Id          *int               `json:"id,omitempty"`
+	Product     int                `json:"product"`
+	ProjectName string             `json:"project_name"`
+	ProjectUuid openapi_types.UUID `json:"project_uuid"`
+	Service     *int               `json:"service,omitempty"`
+	ServiceName *string            `json:"service_name,omitempty"`
+}
+
+// ScanCodeIOProjectDetails defines model for ScanCodeIOProjectDetails.
+type ScanCodeIOProjectDetails struct {
+	CreatedDate     time.Time               `json:"created_date"`
+	DependencyCount int                     `json:"dependency_count"`
+	InputSources    []ScanCodeIOInputSource `json:"input_sources"`
+	MessageCount    int                     `json:"message_count"`
+	Name            string                  `json:"name"`
+	PackageCount    int                     `json:"package_count"`
+	RelationCount   int                     `json:"relation_count"`
+	ResourceCount   int                     `json:"resource_count"`
+	Runs            []ScanCodeIORun         `json:"runs"`
+	UiUrl           string                  `json:"ui_url"`
+	Uuid            openapi_types.UUID      `json:"uuid"`
+}
+
+// ScanCodeIORun defines model for ScanCodeIORun.
+type ScanCodeIORun struct {
+	ExecutionTime *int       `json:"execution_time"`
+	PipelineName  string     `json:"pipeline_name"`
+	Status        string     `json:"status"`
+	TaskEndDate   *time.Time `json:"task_end_date"`
+	TaskStartDate *time.Time `json:"task_start_date"`
+}
+
+// SecurityGateCount defines model for SecurityGateCount.
+type SecurityGateCount struct {
+	Count     int     `json:"count"`
+	Passed    bool    `json:"passed"`
+	Priority  *int    `json:"priority"`
+	Severity  *string `json:"severity"`
+	Threshold int     `json:"threshold"`
+}
 
 // Service defines model for Service.
 type Service struct {
@@ -8850,6 +11086,12 @@ type Settings struct {
 	// ApiImportCrontabMinute Minute crontab expression for API imports
 	ApiImportCrontabMinute *int `json:"api_import_crontab_minute,omitempty"`
 
+	// ApplyRulesEpssStep Steps of the EPSS score and percentile in percentage points; crossing one applies the rules again
+	ApplyRulesEpssStep *string `json:"apply_rules_epss_step,omitempty"`
+
+	// AuditTrailRetentionMonths Months before audit events are deleted, 0 means keep forever
+	AuditTrailRetentionMonths *int `json:"audit_trail_retention_months,omitempty"`
+
 	// BackgroundEpssImportCrontabHour Hour crontab expression for EPSS import (UTC)
 	BackgroundEpssImportCrontabHour *int `json:"background_epss_import_crontab_hour,omitempty"`
 
@@ -8865,6 +11107,9 @@ type Settings struct {
 	// BranchHousekeepingActive Delete inactive branches
 	BranchHousekeepingActive *bool `json:"branch_housekeeping_active,omitempty"`
 
+	// BranchHousekeepingAutomaticScansKeepActive Automatic OSV and VulnerableCode scans keep branches active
+	BranchHousekeepingAutomaticScansKeepActive *bool `json:"branch_housekeeping_automatic_scans_keep_active,omitempty"`
+
 	// BranchHousekeepingCrontabHour Hour crontab expression for branch housekeeping (UTC)
 	BranchHousekeepingCrontabHour *int `json:"branch_housekeeping_crontab_hour,omitempty"`
 
@@ -8876,6 +11121,9 @@ type Settings struct {
 
 	// BranchHousekeepingKeepInactiveDays Days before incative branches and their observations are deleted
 	BranchHousekeepingKeepInactiveDays *int `json:"branch_housekeeping_keep_inactive_days,omitempty"`
+
+	// DateFormat Format to display dates and times in the frontend
+	DateFormat *DateFormatEnum `json:"date_format,omitempty"`
 
 	// EmailFrom From address for sending email notifications
 	EmailFrom *string `json:"email_from,omitempty"`
@@ -8895,6 +11143,12 @@ type Settings struct {
 	// ExploitInformationMaxAgeYears Maximum age of CVEs for enrichment in years
 	ExploitInformationMaxAgeYears *int `json:"exploit_information_max_age_years,omitempty"`
 
+	// FeatureApplyRulesAfterEpssImport Apply rules again after the EPSS and cvss-bt import
+	FeatureApplyRulesAfterEpssImport *bool `json:"feature_apply_rules_after_epss_import,omitempty"`
+
+	// FeatureAuditTrail Enable audit trail
+	FeatureAuditTrail *bool `json:"feature_audit_trail,omitempty"`
+
 	// FeatureAutomaticApiImport Enable automatic API imports
 	FeatureAutomaticApiImport *bool `json:"feature_automatic_api_import,omitempty"`
 
@@ -8905,22 +11159,35 @@ type Settings struct {
 	FeatureAutomaticVulnerablecodeScanning *bool `json:"feature_automatic_vulnerablecode_scanning,omitempty"`
 	FeatureCrossScannerDeduplication       *bool `json:"feature_cross_scanner_deduplication,omitempty"`
 
+	// FeatureCryptoAssets Enable crypto assets
+	FeatureCryptoAssets *bool `json:"feature_crypto_assets,omitempty"`
+
 	// FeatureDisableUserLogin Disable user login
 	FeatureDisableUserLogin *bool `json:"feature_disable_user_login,omitempty"`
 
+	// FeatureEmailInvitations Enable email invitations
+	FeatureEmailInvitations *bool `json:"feature_email_invitations,omitempty"`
+
 	// FeatureExploitInformation Enable CVSS enrichment
 	FeatureExploitInformation *bool `json:"feature_exploit_information,omitempty"`
+	FeatureFullTextSearch     *bool `json:"feature_full_text_search,omitempty"`
 
 	// FeatureGeneralRulesNeedApproval General rules need approval
 	FeatureGeneralRulesNeedApproval *bool `json:"feature_general_rules_need_approval,omitempty"`
 
 	// FeatureLicenseManagement Enable license management
-	FeatureLicenseManagement      *bool `json:"feature_license_management,omitempty"`
+	FeatureLicenseManagement *bool `json:"feature_license_management,omitempty"`
+
+	// FeatureScancodeioIntegration Enable ScanCode.io integration
+	FeatureScancodeioIntegration  *bool `json:"feature_scancodeio_integration,omitempty"`
 	FeatureShowProductHeaderChips *bool `json:"feature_show_product_header_chips,omitempty"`
 
 	// FeatureVex Export and import VEX documents in various formats
 	FeatureVex *bool `json:"feature_vex,omitempty"`
 	Id         *int  `json:"id,omitempty"`
+
+	// InternalComponents Regular expressions for purls of internal components, one per line, which are not sent to OSV and VulnerableCode
+	InternalComponents *string `json:"internal_components,omitempty"`
 
 	// InternalUsers Comma separated list of email regular expressions to identify internal users
 	InternalUsers *string `json:"internal_users,omitempty"`
@@ -8935,7 +11202,10 @@ type Settings struct {
 	LicenseImportCrontabHour *int `json:"license_import_crontab_hour,omitempty"`
 
 	// LicenseImportCrontabMinute Minute crontab expression for importing licenses
-	LicenseImportCrontabMinute                 *int                                              `json:"license_import_crontab_minute,omitempty"`
+	LicenseImportCrontabMinute *int `json:"license_import_crontab_minute,omitempty"`
+
+	// MemberAddedNotificationAllUsers Email every user who is added as a member, without their opt-in
+	MemberAddedNotificationAllUsers            *bool                                             `json:"member_added_notification_all_users,omitempty"`
 	ObservationCountFromMetrics                *bool                                             `json:"observation_count_from_metrics,omitempty"`
 	ObservationTitleNotificationEmailTo        *string                                           `json:"observation_title_notification_email_to,omitempty"`
 	ObservationTitleNotificationMinPriority    *int                                              `json:"observation_title_notification_min_priority,omitempty"`
@@ -8949,7 +11219,8 @@ type Settings struct {
 	OidcApiTokenMaxAuthenticationAge *int `json:"oidc_api_token_max_authentication_age,omitempty"`
 
 	// OidcClockSkew Time margin in seconds for checks of issued at, not before and expiration of OIDC tokens
-	OidcClockSkew *int `json:"oidc_clock_skew,omitempty"`
+	OidcClockSkew          *int    `json:"oidc_clock_skew,omitempty"`
+	OidcLoginAllowedGroups *string `json:"oidc_login_allowed_groups,omitempty"`
 
 	// OidcStrictAudience Require the audience claim of OIDC tokens to be a single string matching the client id
 	OidcStrictAudience *bool `json:"oidc_strict_audience,omitempty"`
@@ -8978,8 +11249,21 @@ type Settings struct {
 	// RiskAcceptanceExpiryDays Days before risk acceptance expires, 0 means no expiry
 	RiskAcceptanceExpiryDays *int `json:"risk_acceptance_expiry_days,omitempty"`
 
+	// RuleRefreshCycleDays Days of the rule refresh cycle after the EPSS import; every observation is refreshed at least once every N days, 0 switches the refresh cycle off
+	RuleRefreshCycleDays *int    `json:"rule_refresh_cycle_days,omitempty"`
+	ScancodeioApiKey     *string `json:"scancodeio_api_key,omitempty"`
+
+	// ScancodeioBaseUrl Base URL of the ScanCode.io instance
+	ScancodeioBaseUrl *string `json:"scancodeio_base_url,omitempty"`
+
+	// ScancodeioWebhookBaseUrl Base URL of SecObserve as reached by ScanCode.io, used for webhooks
+	ScancodeioWebhookBaseUrl *string `json:"scancodeio_webhook_base_url,omitempty"`
+
 	// SecurityGateActive Is the security gate activated?
 	SecurityGateActive *bool `json:"security_gate_active,omitempty"`
+
+	// SecurityGatePriorityThresholds Thresholds per priority as a list of {priority, threshold}, applied in addition to the thresholds per severity
+	SecurityGatePriorityThresholds interface{} `json:"security_gate_priority_thresholds,omitempty"`
 
 	// SecurityGateThresholdCritical Number of critical observations that must not be exceeded
 	SecurityGateThresholdCritical *int `json:"security_gate_threshold_critical,omitempty"`
@@ -9034,6 +11318,8 @@ type Status82cEnum string
 
 // StatusSettings defines model for StatusSettings.
 type StatusSettings struct {
+	BackgroundTasksTimeZone  string   `json:"background_tasks_time_zone"`
+	DateFormat               string   `json:"date_format"`
 	Features                 []string `json:"features"`
 	RiskAcceptanceExpiryDays int      `json:"risk_acceptance_expiry_days"`
 	VexJustificationStyle    string   `json:"vex_justification_style"`
@@ -9053,32 +11339,36 @@ type User struct {
 	FullName                *string     `json:"full_name,omitempty"`
 	HasApiTokens            *bool       `json:"has_api_tokens,omitempty"`
 	HasAuthorizationGroups  *bool       `json:"has_authorization_groups,omitempty"`
+	HasInstancePermissions  *bool       `json:"has_instance_permissions,omitempty"`
 	HasPassword             *bool       `json:"has_password,omitempty"`
 	HasProductGroupMembers  *bool       `json:"has_product_group_members,omitempty"`
 	HasProductMembers       *bool       `json:"has_product_members,omitempty"`
 	HasProductNotifications *bool       `json:"has_product_notifications,omitempty"`
 	Id                      *int        `json:"id,omitempty"`
+	InstanceRole            *int        `json:"instance_role,omitempty"`
 
 	// IsActive Designates whether this user should be treated as active. Unselect this instead of deleting accounts.
-	IsActive   *bool `json:"is_active,omitempty"`
-	IsExternal *bool `json:"is_external,omitempty"`
-	IsOidcUser *bool `json:"is_oidc_user,omitempty"`
+	IsActive         *bool `json:"is_active,omitempty"`
+	IsExternal       *bool `json:"is_external,omitempty"`
+	IsOidcUser       *bool `json:"is_oidc_user,omitempty"`
+	IsServiceAccount *bool `json:"is_service_account,omitempty"`
 
 	// IsSuperuser Designates that this user has all permissions without explicitly assigning them.
-	IsSuperuser                  *bool                             `json:"is_superuser,omitempty"`
-	LastName                     *string                           `json:"last_name,omitempty"`
-	NotificationEmailActive      *bool                             `json:"notification_email_active,omitempty"`
-	NotificationMsTeamsActive    *bool                             `json:"notification_ms_teams_active,omitempty"`
-	NotificationMsTeamsWebhook   *string                           `json:"notification_ms_teams_webhook,omitempty"`
-	NotificationSlackActive      *bool                             `json:"notification_slack_active,omitempty"`
-	NotificationSlackWebhook     *string                           `json:"notification_slack_webhook,omitempty"`
-	OidcGroupsHash               *string                           `json:"oidc_groups_hash,omitempty"`
-	Permissions                  *[]PermissionsEnum                `json:"permissions,omitempty"`
-	SettingListSize              *SettingListSizeEnum              `json:"setting_list_size,omitempty"`
-	SettingMetricsTimespan       *SettingMetricsTimespanEnum       `json:"setting_metrics_timespan,omitempty"`
-	SettingPackageInfoPreference *SettingPackageInfoPreferenceEnum `json:"setting_package_info_preference,omitempty"`
-	SettingRowsPerPage           *SettingRowsPerPageEnum           `json:"setting_rows_per_page,omitempty"`
-	SettingTheme                 *SettingThemeEnum                 `json:"setting_theme,omitempty"`
+	IsSuperuser                     *bool                             `json:"is_superuser,omitempty"`
+	LastName                        *string                           `json:"last_name,omitempty"`
+	NotificationEmailActive         *bool                             `json:"notification_email_active,omitempty"`
+	NotificationMsTeamsActive       *bool                             `json:"notification_ms_teams_active,omitempty"`
+	NotificationMsTeamsWebhook      *string                           `json:"notification_ms_teams_webhook,omitempty"`
+	NotificationSlackActive         *bool                             `json:"notification_slack_active,omitempty"`
+	NotificationSlackWebhook        *string                           `json:"notification_slack_webhook,omitempty"`
+	OidcGroupsHash                  *string                           `json:"oidc_groups_hash,omitempty"`
+	Permissions                     *[]PermissionsEnum                `json:"permissions,omitempty"`
+	SettingHiddenObservationColumns *string                           `json:"setting_hidden_observation_columns,omitempty"`
+	SettingListSize                 *SettingListSizeEnum              `json:"setting_list_size,omitempty"`
+	SettingMetricsTimespan          *SettingMetricsTimespanEnum       `json:"setting_metrics_timespan,omitempty"`
+	SettingPackageInfoPreference    *SettingPackageInfoPreferenceEnum `json:"setting_package_info_preference,omitempty"`
+	SettingRowsPerPage              *SettingRowsPerPageEnum           `json:"setting_rows_per_page,omitempty"`
+	SettingTheme                    *SettingThemeEnum                 `json:"setting_theme,omitempty"`
 
 	// Username Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only.
 	Username string `json:"username"`
@@ -9097,28 +11387,31 @@ type User_Email struct {
 
 // UserList defines model for UserList.
 type UserList struct {
-	DateJoined  *time.Time      `json:"date_joined,omitempty"`
-	Email       *UserList_Email `json:"email,omitempty"`
-	FirstName   *string         `json:"first_name,omitempty"`
-	FullName    *string         `json:"full_name,omitempty"`
-	HasPassword *bool           `json:"has_password,omitempty"`
-	Id          *int            `json:"id,omitempty"`
+	DateJoined   *time.Time      `json:"date_joined,omitempty"`
+	Email        *UserList_Email `json:"email,omitempty"`
+	FirstName    *string         `json:"first_name,omitempty"`
+	FullName     *string         `json:"full_name,omitempty"`
+	HasPassword  *bool           `json:"has_password,omitempty"`
+	Id           *int            `json:"id,omitempty"`
+	InstanceRole *int            `json:"instance_role,omitempty"`
 
 	// IsActive Designates whether this user should be treated as active. Unselect this instead of deleting accounts.
-	IsActive   *bool `json:"is_active,omitempty"`
-	IsExternal *bool `json:"is_external,omitempty"`
-	IsOidcUser *bool `json:"is_oidc_user,omitempty"`
+	IsActive         *bool `json:"is_active,omitempty"`
+	IsExternal       *bool `json:"is_external,omitempty"`
+	IsOidcUser       *bool `json:"is_oidc_user,omitempty"`
+	IsServiceAccount *bool `json:"is_service_account,omitempty"`
 
 	// IsSuperuser Designates that this user has all permissions without explicitly assigning them.
-	IsSuperuser                  *bool                             `json:"is_superuser,omitempty"`
-	LastName                     *string                           `json:"last_name,omitempty"`
-	OidcGroupsHash               *string                           `json:"oidc_groups_hash,omitempty"`
-	Permissions                  *[]PermissionsEnum                `json:"permissions,omitempty"`
-	SettingListSize              *SettingListSizeEnum              `json:"setting_list_size,omitempty"`
-	SettingMetricsTimespan       *SettingMetricsTimespanEnum       `json:"setting_metrics_timespan,omitempty"`
-	SettingPackageInfoPreference *SettingPackageInfoPreferenceEnum `json:"setting_package_info_preference,omitempty"`
-	SettingRowsPerPage           *SettingRowsPerPageEnum           `json:"setting_rows_per_page,omitempty"`
-	SettingTheme                 *SettingThemeEnum                 `json:"setting_theme,omitempty"`
+	IsSuperuser                     *bool                             `json:"is_superuser,omitempty"`
+	LastName                        *string                           `json:"last_name,omitempty"`
+	OidcGroupsHash                  *string                           `json:"oidc_groups_hash,omitempty"`
+	Permissions                     *[]PermissionsEnum                `json:"permissions,omitempty"`
+	SettingHiddenObservationColumns *string                           `json:"setting_hidden_observation_columns,omitempty"`
+	SettingListSize                 *SettingListSizeEnum              `json:"setting_list_size,omitempty"`
+	SettingMetricsTimespan          *SettingMetricsTimespanEnum       `json:"setting_metrics_timespan,omitempty"`
+	SettingPackageInfoPreference    *SettingPackageInfoPreferenceEnum `json:"setting_package_info_preference,omitempty"`
+	SettingRowsPerPage              *SettingRowsPerPageEnum           `json:"setting_rows_per_page,omitempty"`
+	SettingTheme                    *SettingThemeEnum                 `json:"setting_theme,omitempty"`
 
 	// Username Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only.
 	Username string `json:"username"`
@@ -9137,24 +11430,27 @@ type UserList_Email struct {
 
 // UserListRequest defines model for UserListRequest.
 type UserListRequest struct {
-	DateJoined *time.Time             `json:"date_joined,omitempty"`
-	Email      *UserListRequest_Email `json:"email,omitempty"`
-	FirstName  *string                `json:"first_name,omitempty"`
+	DateJoined   *time.Time             `json:"date_joined,omitempty"`
+	Email        *UserListRequest_Email `json:"email,omitempty"`
+	FirstName    *string                `json:"first_name,omitempty"`
+	InstanceRole *int                   `json:"instance_role,omitempty"`
 
 	// IsActive Designates whether this user should be treated as active. Unselect this instead of deleting accounts.
-	IsActive   *bool `json:"is_active,omitempty"`
-	IsExternal *bool `json:"is_external,omitempty"`
-	IsOidcUser *bool `json:"is_oidc_user,omitempty"`
+	IsActive         *bool `json:"is_active,omitempty"`
+	IsExternal       *bool `json:"is_external,omitempty"`
+	IsOidcUser       *bool `json:"is_oidc_user,omitempty"`
+	IsServiceAccount *bool `json:"is_service_account,omitempty"`
 
 	// IsSuperuser Designates that this user has all permissions without explicitly assigning them.
-	IsSuperuser                  *bool                             `json:"is_superuser,omitempty"`
-	LastName                     *string                           `json:"last_name,omitempty"`
-	OidcGroupsHash               *string                           `json:"oidc_groups_hash,omitempty"`
-	SettingListSize              *SettingListSizeEnum              `json:"setting_list_size,omitempty"`
-	SettingMetricsTimespan       *SettingMetricsTimespanEnum       `json:"setting_metrics_timespan,omitempty"`
-	SettingPackageInfoPreference *SettingPackageInfoPreferenceEnum `json:"setting_package_info_preference,omitempty"`
-	SettingRowsPerPage           *SettingRowsPerPageEnum           `json:"setting_rows_per_page,omitempty"`
-	SettingTheme                 *SettingThemeEnum                 `json:"setting_theme,omitempty"`
+	IsSuperuser                     *bool                             `json:"is_superuser,omitempty"`
+	LastName                        *string                           `json:"last_name,omitempty"`
+	OidcGroupsHash                  *string                           `json:"oidc_groups_hash,omitempty"`
+	SettingHiddenObservationColumns *string                           `json:"setting_hidden_observation_columns,omitempty"`
+	SettingListSize                 *SettingListSizeEnum              `json:"setting_list_size,omitempty"`
+	SettingMetricsTimespan          *SettingMetricsTimespanEnum       `json:"setting_metrics_timespan,omitempty"`
+	SettingPackageInfoPreference    *SettingPackageInfoPreferenceEnum `json:"setting_package_info_preference,omitempty"`
+	SettingRowsPerPage              *SettingRowsPerPageEnum           `json:"setting_rows_per_page,omitempty"`
+	SettingTheme                    *SettingThemeEnum                 `json:"setting_theme,omitempty"`
 
 	// Username Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only.
 	Username string `json:"username"`
@@ -9171,6 +11467,65 @@ type UserListRequest_Email struct {
 	union json.RawMessage
 }
 
+// UserListSuperuser defines model for UserListSuperuser.
+type UserListSuperuser struct {
+	DateJoined             *time.Time               `json:"date_joined,omitempty"`
+	Email                  *UserListSuperuser_Email `json:"email,omitempty"`
+	FirstName              *string                  `json:"first_name,omitempty"`
+	FullName               *string                  `json:"full_name,omitempty"`
+	HasInstancePermissions *bool                    `json:"has_instance_permissions,omitempty"`
+	HasPassword            *bool                    `json:"has_password,omitempty"`
+	Id                     *int                     `json:"id,omitempty"`
+	InstanceRole           *int                     `json:"instance_role,omitempty"`
+
+	// IsActive Designates whether this user should be treated as active. Unselect this instead of deleting accounts.
+	IsActive         *bool `json:"is_active,omitempty"`
+	IsExternal       *bool `json:"is_external,omitempty"`
+	IsOidcUser       *bool `json:"is_oidc_user,omitempty"`
+	IsServiceAccount *bool `json:"is_service_account,omitempty"`
+
+	// IsSuperuser Designates that this user has all permissions without explicitly assigning them.
+	IsSuperuser                     *bool                             `json:"is_superuser,omitempty"`
+	LastName                        *string                           `json:"last_name,omitempty"`
+	OidcGroupsHash                  *string                           `json:"oidc_groups_hash,omitempty"`
+	Permissions                     *[]PermissionsEnum                `json:"permissions,omitempty"`
+	SettingHiddenObservationColumns *string                           `json:"setting_hidden_observation_columns,omitempty"`
+	SettingListSize                 *SettingListSizeEnum              `json:"setting_list_size,omitempty"`
+	SettingMetricsTimespan          *SettingMetricsTimespanEnum       `json:"setting_metrics_timespan,omitempty"`
+	SettingPackageInfoPreference    *SettingPackageInfoPreferenceEnum `json:"setting_package_info_preference,omitempty"`
+	SettingRowsPerPage              *SettingRowsPerPageEnum           `json:"setting_rows_per_page,omitempty"`
+	SettingTheme                    *SettingThemeEnum                 `json:"setting_theme,omitempty"`
+
+	// Username Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only.
+	Username string `json:"username"`
+}
+
+// UserListSuperuserEmail0 defines model for UserListSuperuser.Email.0.
+type UserListSuperuserEmail0 = openapi_types.Email
+
+// UserListSuperuserEmail1 defines model for UserListSuperuser.Email.1.
+type UserListSuperuserEmail1 = string
+
+// UserListSuperuser_Email defines model for UserListSuperuser.Email.
+type UserListSuperuser_Email struct {
+	union json.RawMessage
+}
+
+// UserName defines model for UserName.
+type UserName struct {
+	FullName *string `json:"full_name,omitempty"`
+	Id       *int    `json:"id,omitempty"`
+
+	// Username Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only.
+	Username string `json:"username"`
+}
+
+// UserNameRequest defines model for UserNameRequest.
+type UserNameRequest struct {
+	// Username Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only.
+	Username string `json:"username"`
+}
+
 // UserPasswortRules defines model for UserPasswortRules.
 type UserPasswortRules struct {
 	PasswordRules string `json:"password_rules"`
@@ -9178,14 +11533,16 @@ type UserPasswortRules struct {
 
 // UserUpdate defines model for UserUpdate.
 type UserUpdate struct {
-	Email     *UserUpdate_Email `json:"email,omitempty"`
-	FirstName *string           `json:"first_name,omitempty"`
-	FullName  *string           `json:"full_name,omitempty"`
-	Id        *int              `json:"id,omitempty"`
+	Email        *UserUpdate_Email `json:"email,omitempty"`
+	FirstName    *string           `json:"first_name,omitempty"`
+	FullName     *string           `json:"full_name,omitempty"`
+	Id           *int              `json:"id,omitempty"`
+	InstanceRole *int              `json:"instance_role,omitempty"`
 
 	// IsActive Designates whether this user should be treated as active. Unselect this instead of deleting accounts.
-	IsActive   *bool `json:"is_active,omitempty"`
-	IsExternal *bool `json:"is_external,omitempty"`
+	IsActive         *bool `json:"is_active,omitempty"`
+	IsExternal       *bool `json:"is_external,omitempty"`
+	IsServiceAccount *bool `json:"is_service_account,omitempty"`
 
 	// IsSuperuser Designates that this user has all permissions without explicitly assigning them.
 	IsSuperuser *bool   `json:"is_superuser,omitempty"`
@@ -9208,13 +11565,15 @@ type UserUpdate_Email struct {
 
 // UserUpdateRequest defines model for UserUpdateRequest.
 type UserUpdateRequest struct {
-	Email     *UserUpdateRequest_Email `json:"email,omitempty"`
-	FirstName *string                  `json:"first_name,omitempty"`
-	FullName  *string                  `json:"full_name,omitempty"`
+	Email        *UserUpdateRequest_Email `json:"email,omitempty"`
+	FirstName    *string                  `json:"first_name,omitempty"`
+	FullName     *string                  `json:"full_name,omitempty"`
+	InstanceRole *int                     `json:"instance_role,omitempty"`
 
 	// IsActive Designates whether this user should be treated as active. Unselect this instead of deleting accounts.
-	IsActive   *bool `json:"is_active,omitempty"`
-	IsExternal *bool `json:"is_external,omitempty"`
+	IsActive         *bool `json:"is_active,omitempty"`
+	IsExternal       *bool `json:"is_external,omitempty"`
+	IsServiceAccount *bool `json:"is_service_account,omitempty"`
 
 	// IsSuperuser Designates that this user has all permissions without explicitly assigning them.
 	IsSuperuser *bool   `json:"is_superuser,omitempty"`
@@ -9306,13 +11665,16 @@ type VexJustificationStyleEnum string
 
 // VulnerabilityCheck defines model for VulnerabilityCheck.
 type VulnerabilityCheck struct {
-	ApiConfigurationName           string     `json:"api_configuration_name"`
+	ApiConfigurationName           *string    `json:"api_configuration_name,omitempty"`
 	Branch                         *int       `json:"branch,omitempty"`
 	BranchName                     *string    `json:"branch_name,omitempty"`
-	Filename                       string     `json:"filename"`
+	Filename                       *string    `json:"filename,omitempty"`
 	FirstImport                    *time.Time `json:"first_import,omitempty"`
 	Id                             *int       `json:"id,omitempty"`
 	LastImport                     *time.Time `json:"last_import,omitempty"`
+	LastImportCryptoAssetsDeleted  *int       `json:"last_import_crypto_assets_deleted,omitempty"`
+	LastImportCryptoAssetsNew      *int       `json:"last_import_crypto_assets_new,omitempty"`
+	LastImportCryptoAssetsUpdated  *int       `json:"last_import_crypto_assets_updated,omitempty"`
 	LastImportLicensesDeleted      *int       `json:"last_import_licenses_deleted,omitempty"`
 	LastImportLicensesNew          *int       `json:"last_import_licenses_new,omitempty"`
 	LastImportLicensesUpdated      *int       `json:"last_import_licenses_updated,omitempty"`
@@ -9324,6 +11686,111 @@ type VulnerabilityCheck struct {
 	ScannerName                    *string    `json:"scanner_name,omitempty"`
 	Service                        *int       `json:"service,omitempty"`
 	ServiceName                    *string    `json:"service_name,omitempty"`
+}
+
+// Webhook defines model for Webhook.
+type Webhook struct {
+	Active              *bool                `json:"active,omitempty"`
+	ConsecutiveFailures *int                 `json:"consecutive_failures,omitempty"`
+	Created             *time.Time           `json:"created,omitempty"`
+	EventTypes          []EventTypesEnum     `json:"event_types"`
+	Id                  *int                 `json:"id,omitempty"`
+	MinSeverity         *Webhook_MinSeverity `json:"min_severity,omitempty"`
+	Name                string               `json:"name"`
+	NextAttemptAt       *time.Time           `json:"next_attempt_at,omitempty"`
+	Product             *int                 `json:"product,omitempty"`
+	ProductData         *NestedProduct       `json:"product_data,omitempty"`
+	Url                 string               `json:"url"`
+	User                *int                 `json:"user,omitempty"`
+	UserFullName        *string              `json:"user_full_name,omitempty"`
+}
+
+// Webhook_MinSeverity defines model for Webhook.MinSeverity.
+type Webhook_MinSeverity struct {
+	union json.RawMessage
+}
+
+// WebhookCreate defines model for WebhookCreate.
+type WebhookCreate struct {
+	Active              *bool                      `json:"active,omitempty"`
+	ConsecutiveFailures *int                       `json:"consecutive_failures,omitempty"`
+	Created             *time.Time                 `json:"created,omitempty"`
+	EventTypes          []EventTypesEnum           `json:"event_types"`
+	Id                  *int                       `json:"id,omitempty"`
+	MinSeverity         *WebhookCreate_MinSeverity `json:"min_severity,omitempty"`
+	Name                string                     `json:"name"`
+	NextAttemptAt       *time.Time                 `json:"next_attempt_at,omitempty"`
+	Product             *int                       `json:"product,omitempty"`
+	ProductData         *NestedProduct             `json:"product_data,omitempty"`
+	Secret              *string                    `json:"secret,omitempty"`
+	Url                 string                     `json:"url"`
+	User                *int                       `json:"user,omitempty"`
+	UserFullName        *string                    `json:"user_full_name,omitempty"`
+}
+
+// WebhookCreate_MinSeverity defines model for WebhookCreate.MinSeverity.
+type WebhookCreate_MinSeverity struct {
+	union json.RawMessage
+}
+
+// WebhookCreateRequest defines model for WebhookCreateRequest.
+type WebhookCreateRequest struct {
+	Active      *bool                             `json:"active,omitempty"`
+	EventTypes  []EventTypesEnum                  `json:"event_types"`
+	MinSeverity *WebhookCreateRequest_MinSeverity `json:"min_severity,omitempty"`
+	Name        string                            `json:"name"`
+	Product     *int                              `json:"product,omitempty"`
+	Url         string                            `json:"url"`
+}
+
+// WebhookCreateRequest_MinSeverity defines model for WebhookCreateRequest.MinSeverity.
+type WebhookCreateRequest_MinSeverity struct {
+	union json.RawMessage
+}
+
+// WebhookDelivery defines model for WebhookDelivery.
+type WebhookDelivery struct {
+	Attempts           *int                       `json:"attempts,omitempty"`
+	Created            *time.Time                 `json:"created,omitempty"`
+	Error              *string                    `json:"error,omitempty"`
+	EventId            openapi_types.UUID         `json:"event_id"`
+	EventType          string                     `json:"event_type"`
+	Id                 *int                       `json:"id,omitempty"`
+	LastAttemptAt      *time.Time                 `json:"last_attempt_at,omitempty"`
+	Payload            string                     `json:"payload"`
+	ResponseStatusCode *int                       `json:"response_status_code,omitempty"`
+	Status             *WebhookDeliveryStatusEnum `json:"status,omitempty"`
+	Webhook            int                        `json:"webhook"`
+}
+
+// WebhookDeliveryStatusEnum defines model for WebhookDeliveryStatusEnum.
+type WebhookDeliveryStatusEnum string
+
+// WebhookRequest defines model for WebhookRequest.
+type WebhookRequest struct {
+	Active      *bool                       `json:"active,omitempty"`
+	EventTypes  []EventTypesEnum            `json:"event_types"`
+	MinSeverity *WebhookRequest_MinSeverity `json:"min_severity,omitempty"`
+	Name        string                      `json:"name"`
+	Product     *int                        `json:"product,omitempty"`
+	Url         string                      `json:"url"`
+}
+
+// WebhookRequest_MinSeverity defines model for WebhookRequest.MinSeverity.
+type WebhookRequest_MinSeverity struct {
+	union json.RawMessage
+}
+
+// WebhookSecret defines model for WebhookSecret.
+type WebhookSecret struct {
+	Secret string `json:"secret"`
+}
+
+// WebhookSendTestResult defines model for WebhookSendTestResult.
+type WebhookSendTestResult struct {
+	Error      string `json:"error"`
+	StatusCode *int   `json:"status_code"`
+	Succeeded  bool   `json:"succeeded"`
 }
 
 // WebhookTestRequest defines model for WebhookTestRequest.
@@ -9376,6 +11843,24 @@ type ApiTokensListParams struct {
 // ApiTokensListParamsOrdering defines parameters for ApiTokensList.
 type ApiTokensListParamsOrdering string
 
+// AuditEventsListParams defines parameters for AuditEventsList.
+type AuditEventsListParams struct {
+	// Ordering Which field to use when ordering the results.
+	Ordering *string `form:"ordering,omitempty" json:"ordering,omitempty"`
+
+	// Page A page number within the paginated result set.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// PageSize Number of results to return per page.
+	PageSize *int `form:"page_size,omitempty" json:"page_size,omitempty"`
+
+	// Scope All events (default), only events of the instance or only events of products
+	Scope *AuditEventsListParamsScope `form:"scope,omitempty" json:"scope,omitempty"`
+}
+
+// AuditEventsListParamsScope defines parameters for AuditEventsList.
+type AuditEventsListParamsScope string
+
 // AuthorizationGroupMembersListParams defines parameters for AuthorizationGroupMembersList.
 type AuthorizationGroupMembersListParams struct {
 	AuthorizationGroup *int    `form:"authorization_group,omitempty" json:"authorization_group,omitempty"`
@@ -9397,6 +11882,34 @@ type AuthorizationGroupMembersListParams struct {
 
 // AuthorizationGroupMembersListParamsOrdering defines parameters for AuthorizationGroupMembersList.
 type AuthorizationGroupMembersListParamsOrdering string
+
+// AuthorizationGroupNamesListParams defines parameters for AuthorizationGroupNamesList.
+type AuthorizationGroupNamesListParams struct {
+	AssessmentApproverForProduct interface{} `form:"assessment_approver_for_product,omitempty" json:"assessment_approver_for_product,omitempty"`
+	ExcludeLicenseGroup          interface{} `form:"exclude_license_group,omitempty" json:"exclude_license_group,omitempty"`
+	ExcludeLicensePolicy         interface{} `form:"exclude_license_policy,omitempty" json:"exclude_license_policy,omitempty"`
+	ExcludeProduct               interface{} `form:"exclude_product,omitempty" json:"exclude_product,omitempty"`
+	MemberOfProduct              interface{} `form:"member_of_product,omitempty" json:"member_of_product,omitempty"`
+	Name                         *string     `form:"name,omitempty" json:"name,omitempty"`
+	OidcGroup                    *string     `form:"oidc_group,omitempty" json:"oidc_group,omitempty"`
+
+	// Ordering Ordering
+	//
+	Ordering *[]AuthorizationGroupNamesListParamsOrdering `form:"ordering,omitempty" json:"ordering,omitempty"`
+
+	// Page A page number within the paginated result set.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// PageSize Number of results to return per page.
+	PageSize *int `form:"page_size,omitempty" json:"page_size,omitempty"`
+
+	// Search A search term.
+	Search *string `form:"search,omitempty" json:"search,omitempty"`
+	User   *int    `form:"user,omitempty" json:"user,omitempty"`
+}
+
+// AuthorizationGroupNamesListParamsOrdering defines parameters for AuthorizationGroupNamesList.
+type AuthorizationGroupNamesListParamsOrdering string
 
 // AuthorizationGroupsListParams defines parameters for AuthorizationGroupsList.
 type AuthorizationGroupsListParams struct {
@@ -9479,6 +11992,7 @@ type ComponentNamesListParams struct {
 	HasActiveObservations   *bool   `form:"has_active_observations,omitempty" json:"has_active_observations,omitempty"`
 	HasInactiveObservations *bool   `form:"has_inactive_observations,omitempty" json:"has_inactive_observations,omitempty"`
 	HasLicenses             *bool   `form:"has_licenses,omitempty" json:"has_licenses,omitempty"`
+	Name                    *string `form:"name,omitempty" json:"name,omitempty"`
 	NameVersion             *string `form:"name_version,omitempty" json:"name_version,omitempty"`
 
 	// Ordering Ordering
@@ -9494,8 +12008,9 @@ type ComponentNamesListParams struct {
 	PurlType      *string `form:"purl_type,omitempty" json:"purl_type,omitempty"`
 
 	// Search A search term.
-	Search *string `form:"search,omitempty" json:"search,omitempty"`
-	Type   *string `form:"type,omitempty" json:"type,omitempty"`
+	Search  *string `form:"search,omitempty" json:"search,omitempty"`
+	Type    *string `form:"type,omitempty" json:"type,omitempty"`
+	Version *string `form:"version,omitempty" json:"version,omitempty"`
 }
 
 // ComponentNamesListParamsOrdering defines parameters for ComponentNamesList.
@@ -9506,6 +12021,7 @@ type ComponentsListParams struct {
 	HasActiveObservations   *bool   `form:"has_active_observations,omitempty" json:"has_active_observations,omitempty"`
 	HasInactiveObservations *bool   `form:"has_inactive_observations,omitempty" json:"has_inactive_observations,omitempty"`
 	HasLicenses             *bool   `form:"has_licenses,omitempty" json:"has_licenses,omitempty"`
+	Name                    *string `form:"name,omitempty" json:"name,omitempty"`
 	NameVersion             *string `form:"name_version,omitempty" json:"name_version,omitempty"`
 
 	// Ordering Ordering
@@ -9521,8 +12037,9 @@ type ComponentsListParams struct {
 	PurlType      *string `form:"purl_type,omitempty" json:"purl_type,omitempty"`
 
 	// Search A search term.
-	Search *string `form:"search,omitempty" json:"search,omitempty"`
-	Type   *string `form:"type,omitempty" json:"type,omitempty"`
+	Search  *string `form:"search,omitempty" json:"search,omitempty"`
+	Type    *string `form:"type,omitempty" json:"type,omitempty"`
+	Version *string `form:"version,omitempty" json:"version,omitempty"`
 }
 
 // ComponentsListParamsOrdering defines parameters for ComponentsList.
@@ -9549,14 +12066,51 @@ type ConcludedLicensesListParams struct {
 	// PageSize Number of results to return per page.
 	PageSize *int `form:"page_size,omitempty" json:"page_size,omitempty"`
 	Product  *int `form:"product,omitempty" json:"product,omitempty"`
-
-	// Search A search term.
-	Search *string `form:"search,omitempty" json:"search,omitempty"`
-	User   *int    `form:"user,omitempty" json:"user,omitempty"`
+	User     *int `form:"user,omitempty" json:"user,omitempty"`
 }
 
 // ConcludedLicensesListParamsOrdering defines parameters for ConcludedLicensesList.
 type ConcludedLicensesListParamsOrdering string
+
+// CryptoAssetsListParams defines parameters for CryptoAssetsList.
+type CryptoAssetsListParams struct {
+	Algorithm                *string                             `form:"algorithm,omitempty" json:"algorithm,omitempty"`
+	AlgorithmFamily          *string                             `form:"algorithm_family,omitempty" json:"algorithm_family,omitempty"`
+	AssetType                *CryptoAssetsListParamsAssetType    `form:"asset_type,omitempty" json:"asset_type,omitempty"`
+	Branch                   *int                                `form:"branch,omitempty" json:"branch,omitempty"`
+	BranchName               *string                             `form:"branch_name,omitempty" json:"branch_name,omitempty"`
+	MaterialType             *CryptoAssetsListParamsMaterialType `form:"material_type,omitempty" json:"material_type,omitempty"`
+	Name                     *string                             `form:"name,omitempty" json:"name,omitempty"`
+	NistQuantumSecurityLevel *int                                `form:"nist_quantum_security_level,omitempty" json:"nist_quantum_security_level,omitempty"`
+
+	// Ordering Ordering
+	//
+	Ordering      *[]CryptoAssetsListParamsOrdering `form:"ordering,omitempty" json:"ordering,omitempty"`
+	OriginService *int                              `form:"origin_service,omitempty" json:"origin_service,omitempty"`
+
+	// Page A page number within the paginated result set.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// PageSize Number of results to return per page.
+	PageSize     *int                             `form:"page_size,omitempty" json:"page_size,omitempty"`
+	Primitive    *CryptoAssetsListParamsPrimitive `form:"primitive,omitempty" json:"primitive,omitempty"`
+	Product      *int                             `form:"product,omitempty" json:"product,omitempty"`
+	ProductGroup *int                             `form:"product_group,omitempty" json:"product_group,omitempty"`
+	UsedBy       *int                             `form:"used_by,omitempty" json:"used_by,omitempty"`
+	Uses         *int                             `form:"uses,omitempty" json:"uses,omitempty"`
+}
+
+// CryptoAssetsListParamsAssetType defines parameters for CryptoAssetsList.
+type CryptoAssetsListParamsAssetType string
+
+// CryptoAssetsListParamsMaterialType defines parameters for CryptoAssetsList.
+type CryptoAssetsListParamsMaterialType string
+
+// CryptoAssetsListParamsOrdering defines parameters for CryptoAssetsList.
+type CryptoAssetsListParamsOrdering string
+
+// CryptoAssetsListParamsPrimitive defines parameters for CryptoAssetsList.
+type CryptoAssetsListParamsPrimitive string
 
 // EvidencesListParams defines parameters for EvidencesList.
 type EvidencesListParams struct {
@@ -9606,6 +12160,27 @@ type GeneralRulesListParamsApprovalStatus string
 // GeneralRulesListParamsOrdering defines parameters for GeneralRulesList.
 type GeneralRulesListParamsOrdering string
 
+// InstancePermissionsListParams defines parameters for InstancePermissionsList.
+type InstancePermissionsListParams struct {
+	Area               *int `form:"area,omitempty" json:"area,omitempty"`
+	AuthorizationGroup *int `form:"authorization_group,omitempty" json:"authorization_group,omitempty"`
+
+	// Ordering Ordering
+	//
+	Ordering *[]InstancePermissionsListParamsOrdering `form:"ordering,omitempty" json:"ordering,omitempty"`
+
+	// Page A page number within the paginated result set.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// PageSize Number of results to return per page.
+	PageSize *int `form:"page_size,omitempty" json:"page_size,omitempty"`
+	Role     *int `form:"role,omitempty" json:"role,omitempty"`
+	User     *int `form:"user,omitempty" json:"user,omitempty"`
+}
+
+// InstancePermissionsListParamsOrdering defines parameters for InstancePermissionsList.
+type InstancePermissionsListParamsOrdering string
+
 // LicenseComponentEvidencesListParams defines parameters for LicenseComponentEvidencesList.
 type LicenseComponentEvidencesListParams struct {
 	LicenseComponent *int    `form:"license_component,omitempty" json:"license_component,omitempty"`
@@ -9632,9 +12207,11 @@ type LicenseComponentIdsListParams struct {
 	BranchName                 *string                                        `form:"branch_name,omitempty" json:"branch_name,omitempty"`
 	BranchNameExact            *string                                        `form:"branch_name_exact,omitempty" json:"branch_name_exact,omitempty"`
 	Component                  *int                                           `form:"component,omitempty" json:"component,omitempty"`
+	ComponentName              *string                                        `form:"component_name,omitempty" json:"component_name,omitempty"`
 	ComponentNameVersion       *string                                        `form:"component_name_version,omitempty" json:"component_name_version,omitempty"`
 	ComponentPurlType          *string                                        `form:"component_purl_type,omitempty" json:"component_purl_type,omitempty"`
 	ComponentType              *LicenseComponentIdsListParamsComponentType    `form:"component_type,omitempty" json:"component_type,omitempty"`
+	ComponentVersion           *string                                        `form:"component_version,omitempty" json:"component_version,omitempty"`
 	EffectiveLicenseExpression *string                                        `form:"effective_license_expression,omitempty" json:"effective_license_expression,omitempty"`
 	EffectiveLicenseName       *string                                        `form:"effective_license_name,omitempty" json:"effective_license_name,omitempty"`
 	EffectiveLicenseNameExact  *string                                        `form:"effective_license_name_exact,omitempty" json:"effective_license_name_exact,omitempty"`
@@ -9674,9 +12251,11 @@ type LicenseComponentsListParams struct {
 	BranchName                 *string                                      `form:"branch_name,omitempty" json:"branch_name,omitempty"`
 	BranchNameExact            *string                                      `form:"branch_name_exact,omitempty" json:"branch_name_exact,omitempty"`
 	Component                  *int                                         `form:"component,omitempty" json:"component,omitempty"`
+	ComponentName              *string                                      `form:"component_name,omitempty" json:"component_name,omitempty"`
 	ComponentNameVersion       *string                                      `form:"component_name_version,omitempty" json:"component_name_version,omitempty"`
 	ComponentPurlType          *string                                      `form:"component_purl_type,omitempty" json:"component_purl_type,omitempty"`
 	ComponentType              *LicenseComponentsListParamsComponentType    `form:"component_type,omitempty" json:"component_type,omitempty"`
+	ComponentVersion           *string                                      `form:"component_version,omitempty" json:"component_version,omitempty"`
 	EffectiveLicenseExpression *string                                      `form:"effective_license_expression,omitempty" json:"effective_license_expression,omitempty"`
 	EffectiveLicenseName       *string                                      `form:"effective_license_name,omitempty" json:"effective_license_name,omitempty"`
 	EffectiveLicenseNameExact  *string                                      `form:"effective_license_name_exact,omitempty" json:"effective_license_name_exact,omitempty"`
@@ -9731,9 +12310,6 @@ type LicenseGroupAuthorizationGroupMembersListParams struct {
 
 	// PageSize Number of results to return per page.
 	PageSize *int `form:"page_size,omitempty" json:"page_size,omitempty"`
-
-	// Search A search term.
-	Search *string `form:"search,omitempty" json:"search,omitempty"`
 }
 
 // LicenseGroupAuthorizationGroupMembersListParamsOrdering defines parameters for LicenseGroupAuthorizationGroupMembersList.
@@ -9753,10 +12329,7 @@ type LicenseGroupMembersListParams struct {
 	Page *int `form:"page,omitempty" json:"page,omitempty"`
 
 	// PageSize Number of results to return per page.
-	PageSize *int `form:"page_size,omitempty" json:"page_size,omitempty"`
-
-	// Search A search term.
-	Search   *string `form:"search,omitempty" json:"search,omitempty"`
+	PageSize *int    `form:"page_size,omitempty" json:"page_size,omitempty"`
 	User     *int    `form:"user,omitempty" json:"user,omitempty"`
 	Username *string `form:"username,omitempty" json:"username,omitempty"`
 }
@@ -9787,6 +12360,34 @@ type LicenseGroupsListParams struct {
 
 // LicenseGroupsListParamsOrdering defines parameters for LicenseGroupsList.
 type LicenseGroupsListParamsOrdering string
+
+// LicenseNamesListParams defines parameters for LicenseNamesList.
+type LicenseNamesListParams struct {
+	ExcludeLicenseGroup  interface{} `form:"exclude_license_group,omitempty" json:"exclude_license_group,omitempty"`
+	ExcludeLicensePolicy interface{} `form:"exclude_license_policy,omitempty" json:"exclude_license_policy,omitempty"`
+	IsDeprecated         *bool       `form:"is_deprecated,omitempty" json:"is_deprecated,omitempty"`
+	IsOsiApproved        *bool       `form:"is_osi_approved,omitempty" json:"is_osi_approved,omitempty"`
+	LicenseGroups        *[]int      `form:"license_groups,omitempty" json:"license_groups,omitempty"`
+	Name                 *string     `form:"name,omitempty" json:"name,omitempty"`
+
+	// Ordering Ordering
+	//
+	Ordering *[]LicenseNamesListParamsOrdering `form:"ordering,omitempty" json:"ordering,omitempty"`
+
+	// Page A page number within the paginated result set.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// PageSize Number of results to return per page.
+	PageSize         *int    `form:"page_size,omitempty" json:"page_size,omitempty"`
+	ScancodeCategory *string `form:"scancode_category,omitempty" json:"scancode_category,omitempty"`
+
+	// Search A search term.
+	Search *string `form:"search,omitempty" json:"search,omitempty"`
+	SpdxId *string `form:"spdx_id,omitempty" json:"spdx_id,omitempty"`
+}
+
+// LicenseNamesListParamsOrdering defines parameters for LicenseNamesList.
+type LicenseNamesListParamsOrdering string
 
 // LicensePoliciesListParams defines parameters for LicensePoliciesList.
 type LicensePoliciesListParams struct {
@@ -9836,9 +12437,6 @@ type LicensePolicyAuthorizationGroupMembersListParams struct {
 
 	// PageSize Number of results to return per page.
 	PageSize *int `form:"page_size,omitempty" json:"page_size,omitempty"`
-
-	// Search A search term.
-	Search *string `form:"search,omitempty" json:"search,omitempty"`
 }
 
 // LicensePolicyAuthorizationGroupMembersListParamsOrdering defines parameters for LicensePolicyAuthorizationGroupMembersList.
@@ -9862,9 +12460,6 @@ type LicensePolicyItemsListParams struct {
 
 	// PageSize Number of results to return per page.
 	PageSize *int `form:"page_size,omitempty" json:"page_size,omitempty"`
-
-	// Search A search term.
-	Search *string `form:"search,omitempty" json:"search,omitempty"`
 }
 
 // LicensePolicyItemsListParamsEvaluationResult defines parameters for LicensePolicyItemsList.
@@ -9887,10 +12482,7 @@ type LicensePolicyMembersListParams struct {
 	Page *int `form:"page,omitempty" json:"page,omitempty"`
 
 	// PageSize Number of results to return per page.
-	PageSize *int `form:"page_size,omitempty" json:"page_size,omitempty"`
-
-	// Search A search term.
-	Search   *string `form:"search,omitempty" json:"search,omitempty"`
+	PageSize *int    `form:"page_size,omitempty" json:"page_size,omitempty"`
 	User     *int    `form:"user,omitempty" json:"user,omitempty"`
 	Username *string `form:"username,omitempty" json:"username,omitempty"`
 }
@@ -9915,7 +12507,8 @@ type LicensesListParams struct {
 	Page *int `form:"page,omitempty" json:"page,omitempty"`
 
 	// PageSize Number of results to return per page.
-	PageSize *int `form:"page_size,omitempty" json:"page_size,omitempty"`
+	PageSize         *int    `form:"page_size,omitempty" json:"page_size,omitempty"`
+	ScancodeCategory *string `form:"scancode_category,omitempty" json:"scancode_category,omitempty"`
 
 	// Search A search term.
 	Search *string `form:"search,omitempty" json:"search,omitempty"`
@@ -9924,6 +12517,11 @@ type LicensesListParams struct {
 
 // LicensesListParamsOrdering defines parameters for LicensesList.
 type LicensesListParamsOrdering string
+
+// LicensesScancodeCategoriesRetrieveParams defines parameters for LicensesScancodeCategoriesRetrieve.
+type LicensesScancodeCategoriesRetrieveParams struct {
+	LicenseGroups *int `form:"license_groups,omitempty" json:"license_groups,omitempty"`
+}
 
 // NotificationsListParams defines parameters for NotificationsList.
 type NotificationsListParams struct {
@@ -9975,6 +12573,8 @@ type ObservationLogsListParams struct {
 	AssessmentStatus *ObservationLogsListParamsAssessmentStatus `form:"assessment_status,omitempty" json:"assessment_status,omitempty"`
 	Branch           *int                                       `form:"branch,omitempty" json:"branch,omitempty"`
 	BranchName       *string                                    `form:"branch_name,omitempty" json:"branch_name,omitempty"`
+	CreatedAfter     *time.Time                                 `form:"created_after,omitempty" json:"created_after,omitempty"`
+	CreatedBefore    *time.Time                                 `form:"created_before,omitempty" json:"created_before,omitempty"`
 	Observation      *int                                       `form:"observation,omitempty" json:"observation,omitempty"`
 	ObservationTitle *string                                    `form:"observation_title,omitempty" json:"observation_title,omitempty"`
 
@@ -9983,6 +12583,7 @@ type ObservationLogsListParams struct {
 	Ordering                          *[]ObservationLogsListParamsOrdering `form:"ordering,omitempty" json:"ordering,omitempty"`
 	OriginCloudQualifiedResource      *string                              `form:"origin_cloud_qualified_resource,omitempty" json:"origin_cloud_qualified_resource,omitempty"`
 	OriginComponentNameVersion        *string                              `form:"origin_component_name_version,omitempty" json:"origin_component_name_version,omitempty"`
+	OriginComponentPurlType           *string                              `form:"origin_component_purl_type,omitempty" json:"origin_component_purl_type,omitempty"`
 	OriginDockerImageNameTagShort     *string                              `form:"origin_docker_image_name_tag_short,omitempty" json:"origin_docker_image_name_tag_short,omitempty"`
 	OriginEndpointHostname            *string                              `form:"origin_endpoint_hostname,omitempty" json:"origin_endpoint_hostname,omitempty"`
 	OriginKubernetesQualifiedResource *string                              `form:"origin_kubernetes_qualified_resource,omitempty" json:"origin_kubernetes_qualified_resource,omitempty"`
@@ -9994,15 +12595,13 @@ type ObservationLogsListParams struct {
 	Page *int `form:"page,omitempty" json:"page,omitempty"`
 
 	// PageSize Number of results to return per page.
-	PageSize     *int `form:"page_size,omitempty" json:"page_size,omitempty"`
-	Product      *int `form:"product,omitempty" json:"product,omitempty"`
-	ProductGroup *int `form:"product_group,omitempty" json:"product_group,omitempty"`
-
-	// Search A search term.
-	Search   *string                            `form:"search,omitempty" json:"search,omitempty"`
-	Severity *ObservationLogsListParamsSeverity `form:"severity,omitempty" json:"severity,omitempty"`
-	Status   *ObservationLogsListParamsStatus   `form:"status,omitempty" json:"status,omitempty"`
-	User     *int                               `form:"user,omitempty" json:"user,omitempty"`
+	PageSize     *int                               `form:"page_size,omitempty" json:"page_size,omitempty"`
+	Product      *int                               `form:"product,omitempty" json:"product,omitempty"`
+	ProductGroup *int                               `form:"product_group,omitempty" json:"product_group,omitempty"`
+	Scanner      *string                            `form:"scanner,omitempty" json:"scanner,omitempty"`
+	Severity     *ObservationLogsListParamsSeverity `form:"severity,omitempty" json:"severity,omitempty"`
+	Status       *ObservationLogsListParamsStatus   `form:"status,omitempty" json:"status,omitempty"`
+	User         *int                               `form:"user,omitempty" json:"user,omitempty"`
 }
 
 // ObservationLogsListParamsAssessmentStatus defines parameters for ObservationLogsList.
@@ -10019,16 +12618,29 @@ type ObservationLogsListParamsStatus string
 
 // ObservationTitlesListParams defines parameters for ObservationTitlesList.
 type ObservationTitlesListParams struct {
-	Age                    interface{}                                   `form:"age,omitempty" json:"age,omitempty"`
-	ApiConfigurationName   *string                                       `form:"api_configuration_name,omitempty" json:"api_configuration_name,omitempty"`
-	Branch                 *int                                          `form:"branch,omitempty" json:"branch,omitempty"`
-	BranchName             *string                                       `form:"branch_name,omitempty" json:"branch_name,omitempty"`
-	CurrentPriority        *int                                          `form:"current_priority,omitempty" json:"current_priority,omitempty"`
-	CurrentSeverity        *[]ObservationTitlesListParamsCurrentSeverity `form:"current_severity,omitempty" json:"current_severity,omitempty"`
-	CurrentStatus          *[]ObservationTitlesListParamsCurrentStatus   `form:"current_status,omitempty" json:"current_status,omitempty"`
-	CveKnownExploited      *string                                       `form:"cve_known_exploited,omitempty" json:"cve_known_exploited,omitempty"`
-	FixAvailable           *bool                                         `form:"fix_available,omitempty" json:"fix_available,omitempty"`
-	HasPotentialDuplicates *bool                                         `form:"has_potential_duplicates,omitempty" json:"has_potential_duplicates,omitempty"`
+	Age                      interface{}                                      `form:"age,omitempty" json:"age,omitempty"`
+	ApiConfigurationName     *string                                          `form:"api_configuration_name,omitempty" json:"api_configuration_name,omitempty"`
+	Assessed                 *bool                                            `form:"assessed,omitempty" json:"assessed,omitempty"`
+	Branch                   *int                                             `form:"branch,omitempty" json:"branch,omitempty"`
+	BranchName               *string                                          `form:"branch_name,omitempty" json:"branch_name,omitempty"`
+	CreatedAfter             *time.Time                                       `form:"created_after,omitempty" json:"created_after,omitempty"`
+	CreatedAge               interface{}                                      `form:"created_age,omitempty" json:"created_age,omitempty"`
+	CreatedBefore            *time.Time                                       `form:"created_before,omitempty" json:"created_before,omitempty"`
+	CurrentPriority          *int                                             `form:"current_priority,omitempty" json:"current_priority,omitempty"`
+	CurrentSeverity          *[]ObservationTitlesListParamsCurrentSeverity    `form:"current_severity,omitempty" json:"current_severity,omitempty"`
+	CurrentStatus            *[]ObservationTitlesListParamsCurrentStatus      `form:"current_status,omitempty" json:"current_status,omitempty"`
+	CveKnownExploited        *string                                          `form:"cve_known_exploited,omitempty" json:"cve_known_exploited,omitempty"`
+	DefaultBranch            *string                                          `form:"default_branch,omitempty" json:"default_branch,omitempty"`
+	FailsSecurityGate        *string                                          `form:"fails_security_gate,omitempty" json:"fails_security_gate,omitempty"`
+	FixAvailable             *bool                                            `form:"fix_available,omitempty" json:"fix_available,omitempty"`
+	FullTextSearch           *string                                          `form:"full_text_search,omitempty" json:"full_text_search,omitempty"`
+	HasPotentialDuplicates   *bool                                            `form:"has_potential_duplicates,omitempty" json:"has_potential_duplicates,omitempty"`
+	ImportLastSeenAfter      *time.Time                                       `form:"import_last_seen_after,omitempty" json:"import_last_seen_after,omitempty"`
+	ImportLastSeenAge        interface{}                                      `form:"import_last_seen_age,omitempty" json:"import_last_seen_age,omitempty"`
+	ImportLastSeenBefore     *time.Time                                       `form:"import_last_seen_before,omitempty" json:"import_last_seen_before,omitempty"`
+	LastAssessmentStatus     *ObservationTitlesListParamsLastAssessmentStatus `form:"last_assessment_status,omitempty" json:"last_assessment_status,omitempty"`
+	LastObservationLogAfter  *time.Time                                       `form:"last_observation_log_after,omitempty" json:"last_observation_log_after,omitempty"`
+	LastObservationLogBefore *time.Time                                       `form:"last_observation_log_before,omitempty" json:"last_observation_log_before,omitempty"`
 
 	// Ordering Ordering
 	//
@@ -10070,21 +12682,37 @@ type ObservationTitlesListParamsCurrentSeverity string
 // ObservationTitlesListParamsCurrentStatus defines parameters for ObservationTitlesList.
 type ObservationTitlesListParamsCurrentStatus string
 
+// ObservationTitlesListParamsLastAssessmentStatus defines parameters for ObservationTitlesList.
+type ObservationTitlesListParamsLastAssessmentStatus string
+
 // ObservationTitlesListParamsOrdering defines parameters for ObservationTitlesList.
 type ObservationTitlesListParamsOrdering string
 
 // ObservationsListParams defines parameters for ObservationsList.
 type ObservationsListParams struct {
-	Age                    interface{}                              `form:"age,omitempty" json:"age,omitempty"`
-	ApiConfigurationName   *string                                  `form:"api_configuration_name,omitempty" json:"api_configuration_name,omitempty"`
-	Branch                 *int                                     `form:"branch,omitempty" json:"branch,omitempty"`
-	BranchName             *string                                  `form:"branch_name,omitempty" json:"branch_name,omitempty"`
-	CurrentPriority        *int                                     `form:"current_priority,omitempty" json:"current_priority,omitempty"`
-	CurrentSeverity        *[]ObservationsListParamsCurrentSeverity `form:"current_severity,omitempty" json:"current_severity,omitempty"`
-	CurrentStatus          *[]ObservationsListParamsCurrentStatus   `form:"current_status,omitempty" json:"current_status,omitempty"`
-	CveKnownExploited      *string                                  `form:"cve_known_exploited,omitempty" json:"cve_known_exploited,omitempty"`
-	FixAvailable           *bool                                    `form:"fix_available,omitempty" json:"fix_available,omitempty"`
-	HasPotentialDuplicates *bool                                    `form:"has_potential_duplicates,omitempty" json:"has_potential_duplicates,omitempty"`
+	Age                      interface{}                                 `form:"age,omitempty" json:"age,omitempty"`
+	ApiConfigurationName     *string                                     `form:"api_configuration_name,omitempty" json:"api_configuration_name,omitempty"`
+	Assessed                 *bool                                       `form:"assessed,omitempty" json:"assessed,omitempty"`
+	Branch                   *int                                        `form:"branch,omitempty" json:"branch,omitempty"`
+	BranchName               *string                                     `form:"branch_name,omitempty" json:"branch_name,omitempty"`
+	CreatedAfter             *time.Time                                  `form:"created_after,omitempty" json:"created_after,omitempty"`
+	CreatedAge               interface{}                                 `form:"created_age,omitempty" json:"created_age,omitempty"`
+	CreatedBefore            *time.Time                                  `form:"created_before,omitempty" json:"created_before,omitempty"`
+	CurrentPriority          *int                                        `form:"current_priority,omitempty" json:"current_priority,omitempty"`
+	CurrentSeverity          *[]ObservationsListParamsCurrentSeverity    `form:"current_severity,omitempty" json:"current_severity,omitempty"`
+	CurrentStatus            *[]ObservationsListParamsCurrentStatus      `form:"current_status,omitempty" json:"current_status,omitempty"`
+	CveKnownExploited        *string                                     `form:"cve_known_exploited,omitempty" json:"cve_known_exploited,omitempty"`
+	DefaultBranch            *string                                     `form:"default_branch,omitempty" json:"default_branch,omitempty"`
+	FailsSecurityGate        *string                                     `form:"fails_security_gate,omitempty" json:"fails_security_gate,omitempty"`
+	FixAvailable             *bool                                       `form:"fix_available,omitempty" json:"fix_available,omitempty"`
+	FullTextSearch           *string                                     `form:"full_text_search,omitempty" json:"full_text_search,omitempty"`
+	HasPotentialDuplicates   *bool                                       `form:"has_potential_duplicates,omitempty" json:"has_potential_duplicates,omitempty"`
+	ImportLastSeenAfter      *time.Time                                  `form:"import_last_seen_after,omitempty" json:"import_last_seen_after,omitempty"`
+	ImportLastSeenAge        interface{}                                 `form:"import_last_seen_age,omitempty" json:"import_last_seen_age,omitempty"`
+	ImportLastSeenBefore     *time.Time                                  `form:"import_last_seen_before,omitempty" json:"import_last_seen_before,omitempty"`
+	LastAssessmentStatus     *ObservationsListParamsLastAssessmentStatus `form:"last_assessment_status,omitempty" json:"last_assessment_status,omitempty"`
+	LastObservationLogAfter  *time.Time                                  `form:"last_observation_log_after,omitempty" json:"last_observation_log_after,omitempty"`
+	LastObservationLogBefore *time.Time                                  `form:"last_observation_log_before,omitempty" json:"last_observation_log_before,omitempty"`
 
 	// Ordering Ordering
 	//
@@ -10126,8 +12754,21 @@ type ObservationsListParamsCurrentSeverity string
 // ObservationsListParamsCurrentStatus defines parameters for ObservationsList.
 type ObservationsListParamsCurrentStatus string
 
+// ObservationsListParamsLastAssessmentStatus defines parameters for ObservationsList.
+type ObservationsListParamsLastAssessmentStatus string
+
 // ObservationsListParamsOrdering defines parameters for ObservationsList.
 type ObservationsListParamsOrdering string
+
+// ObservationsExportCsvRetrieveParams defines parameters for ObservationsExportCsvRetrieve.
+type ObservationsExportCsvRetrieveParams struct {
+	Columns *[]string `form:"columns,omitempty" json:"columns,omitempty"`
+}
+
+// ObservationsExportExcelRetrieveParams defines parameters for ObservationsExportExcelRetrieve.
+type ObservationsExportExcelRetrieveParams struct {
+	Columns *[]string `form:"columns,omitempty" json:"columns,omitempty"`
+}
 
 // ParsersListParams defines parameters for ParsersList.
 type ParsersListParams struct {
@@ -10212,6 +12853,40 @@ type ProductApiTokensListParams struct {
 	Product int `form:"product" json:"product"`
 }
 
+// ProductAuditEventsListParams defines parameters for ProductAuditEventsList.
+type ProductAuditEventsListParams struct {
+	Action         *string                                 `form:"action,omitempty" json:"action,omitempty"`
+	CreatedAfter   *time.Time                              `form:"created_after,omitempty" json:"created_after,omitempty"`
+	CreatedBefore  *time.Time                              `form:"created_before,omitempty" json:"created_before,omitempty"`
+	IsProductGroup *bool                                   `form:"is_product_group,omitempty" json:"is_product_group,omitempty"`
+	ObjectId       *int                                    `form:"object_id,omitempty" json:"object_id,omitempty"`
+	ObjectType     *ProductAuditEventsListParamsObjectType `form:"object_type,omitempty" json:"object_type,omitempty"`
+
+	// Ordering Ordering
+	//
+	Ordering *[]ProductAuditEventsListParamsOrdering `form:"ordering,omitempty" json:"ordering,omitempty"`
+
+	// Page A page number within the paginated result set.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// PageSize Number of results to return per page.
+	PageSize *int `form:"page_size,omitempty" json:"page_size,omitempty"`
+
+	// Product Required for all users except superusers
+	Product     *int    `form:"product,omitempty" json:"product,omitempty"`
+	ProductName *string `form:"product_name,omitempty" json:"product_name,omitempty"`
+
+	// Search A search term.
+	Search *string `form:"search,omitempty" json:"search,omitempty"`
+	User   *int    `form:"user,omitempty" json:"user,omitempty"`
+}
+
+// ProductAuditEventsListParamsObjectType defines parameters for ProductAuditEventsList.
+type ProductAuditEventsListParamsObjectType string
+
+// ProductAuditEventsListParamsOrdering defines parameters for ProductAuditEventsList.
+type ProductAuditEventsListParamsOrdering string
+
 // ProductAuthorizationGroupMembersListParams defines parameters for ProductAuthorizationGroupMembersList.
 type ProductAuthorizationGroupMembersListParams struct {
 	AuthorizationGroup *int  `form:"authorization_group,omitempty" json:"authorization_group,omitempty"`
@@ -10283,6 +12958,31 @@ type ProductGroupsDestroyParams struct {
 	Name string `form:"name" json:"name"`
 }
 
+// ProductInvitationsListParams defines parameters for ProductInvitationsList.
+type ProductInvitationsListParams struct {
+	Email          *string `form:"email,omitempty" json:"email,omitempty"`
+	IsProductGroup *bool   `form:"is_product_group,omitempty" json:"is_product_group,omitempty"`
+
+	// Ordering Ordering
+	//
+	Ordering *[]ProductInvitationsListParamsOrdering `form:"ordering,omitempty" json:"ordering,omitempty"`
+
+	// Page A page number within the paginated result set.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// PageSize Number of results to return per page.
+	PageSize *int                                `form:"page_size,omitempty" json:"page_size,omitempty"`
+	Product  *int                                `form:"product,omitempty" json:"product,omitempty"`
+	Role     *int                                `form:"role,omitempty" json:"role,omitempty"`
+	Status   *ProductInvitationsListParamsStatus `form:"status,omitempty" json:"status,omitempty"`
+}
+
+// ProductInvitationsListParamsOrdering defines parameters for ProductInvitationsList.
+type ProductInvitationsListParamsOrdering string
+
+// ProductInvitationsListParamsStatus defines parameters for ProductInvitationsList.
+type ProductInvitationsListParamsStatus string
+
 // ProductMembersListParams defines parameters for ProductMembersList.
 type ProductMembersListParams struct {
 	IsProductGroup *bool `form:"is_product_group,omitempty" json:"is_product_group,omitempty"`
@@ -10306,9 +13006,11 @@ type ProductMembersListParamsOrdering string
 
 // ProductNamesListParams defines parameters for ProductNamesList.
 type ProductNamesListParams struct {
-	Age           interface{} `form:"age,omitempty" json:"age,omitempty"`
-	LicensePolicy *int        `form:"license_policy,omitempty" json:"license_policy,omitempty"`
-	Name          *string     `form:"name,omitempty" json:"name,omitempty"`
+	Age                        interface{} `form:"age,omitempty" json:"age,omitempty"`
+	Component                  interface{} `form:"component,omitempty" json:"component,omitempty"`
+	ComponentDefaultBranchOnly *bool       `form:"component_default_branch_only,omitempty" json:"component_default_branch_only,omitempty"`
+	LicensePolicy              *int        `form:"license_policy,omitempty" json:"license_policy,omitempty"`
+	Name                       *string     `form:"name,omitempty" json:"name,omitempty"`
 
 	// Ordering Ordering
 	//
@@ -10394,9 +13096,11 @@ type ProductRulesListParamsOrdering string
 
 // ProductsListParams defines parameters for ProductsList.
 type ProductsListParams struct {
-	Age           interface{} `form:"age,omitempty" json:"age,omitempty"`
-	LicensePolicy *int        `form:"license_policy,omitempty" json:"license_policy,omitempty"`
-	Name          *string     `form:"name,omitempty" json:"name,omitempty"`
+	Age                        interface{} `form:"age,omitempty" json:"age,omitempty"`
+	Component                  interface{} `form:"component,omitempty" json:"component,omitempty"`
+	ComponentDefaultBranchOnly *bool       `form:"component_default_branch_only,omitempty" json:"component_default_branch_only,omitempty"`
+	LicensePolicy              *int        `form:"license_policy,omitempty" json:"license_policy,omitempty"`
+	Name                       *string     `form:"name,omitempty" json:"name,omitempty"`
 
 	// Ordering Ordering
 	//
@@ -10433,6 +13137,145 @@ type ProductsExportObservationsCsvRetrieveParams struct {
 type ProductsExportObservationsExcelRetrieveParams struct {
 	// Status status
 	Status *string `form:"status,omitempty" json:"status,omitempty"`
+}
+
+// ProductsSecurityGateCountsListParams defines parameters for ProductsSecurityGateCountsList.
+type ProductsSecurityGateCountsListParams struct {
+	Age                        interface{} `form:"age,omitempty" json:"age,omitempty"`
+	Component                  interface{} `form:"component,omitempty" json:"component,omitempty"`
+	ComponentDefaultBranchOnly *bool       `form:"component_default_branch_only,omitempty" json:"component_default_branch_only,omitempty"`
+	LicensePolicy              *int        `form:"license_policy,omitempty" json:"license_policy,omitempty"`
+	Name                       *string     `form:"name,omitempty" json:"name,omitempty"`
+
+	// Ordering Ordering
+	//
+	Ordering *[]ProductsSecurityGateCountsListParamsOrdering `form:"ordering,omitempty" json:"ordering,omitempty"`
+
+	// Page A page number within the paginated result set.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// PageSize Number of results to return per page.
+	PageSize     *int `form:"page_size,omitempty" json:"page_size,omitempty"`
+	ProductGroup *int `form:"product_group,omitempty" json:"product_group,omitempty"`
+
+	// Search A search term.
+	Search             *string `form:"search,omitempty" json:"search,omitempty"`
+	SecurityGatePassed *bool   `form:"security_gate_passed,omitempty" json:"security_gate_passed,omitempty"`
+}
+
+// ProductsSecurityGateCountsListParamsOrdering defines parameters for ProductsSecurityGateCountsList.
+type ProductsSecurityGateCountsListParamsOrdering string
+
+// ReportsListParams defines parameters for ReportsList.
+type ReportsListParams struct {
+	Entity *ReportsListParamsEntity `form:"entity,omitempty" json:"entity,omitempty"`
+	Name   *string                  `form:"name,omitempty" json:"name,omitempty"`
+
+	// Ordering Ordering
+	//
+	Ordering *[]ReportsListParamsOrdering `form:"ordering,omitempty" json:"ordering,omitempty"`
+
+	// Page A page number within the paginated result set.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// PageSize Number of results to return per page.
+	PageSize     *int                           `form:"page_size,omitempty" json:"page_size,omitempty"`
+	ReportFormat *ReportsListParamsReportFormat `form:"report_format,omitempty" json:"report_format,omitempty"`
+	Shared       interface{}                    `form:"shared,omitempty" json:"shared,omitempty"`
+	SharedBy     *int                           `form:"shared_by,omitempty" json:"shared_by,omitempty"`
+}
+
+// ReportsListParamsEntity defines parameters for ReportsList.
+type ReportsListParamsEntity string
+
+// ReportsListParamsOrdering defines parameters for ReportsList.
+type ReportsListParamsOrdering string
+
+// ReportsListParamsReportFormat defines parameters for ReportsList.
+type ReportsListParamsReportFormat string
+
+// ReportsColumnsListParams defines parameters for ReportsColumnsList.
+type ReportsColumnsListParams struct {
+	Entity string  `form:"entity" json:"entity"`
+	Name   *string `form:"name,omitempty" json:"name,omitempty"`
+
+	// Ordering Ordering
+	//
+	Ordering     *[]ReportsColumnsListParamsOrdering   `form:"ordering,omitempty" json:"ordering,omitempty"`
+	ReportFormat *ReportsColumnsListParamsReportFormat `form:"report_format,omitempty" json:"report_format,omitempty"`
+	Shared       interface{}                           `form:"shared,omitempty" json:"shared,omitempty"`
+	SharedBy     *int                                  `form:"shared_by,omitempty" json:"shared_by,omitempty"`
+}
+
+// ReportsColumnsListParamsOrdering defines parameters for ReportsColumnsList.
+type ReportsColumnsListParamsOrdering string
+
+// ReportsColumnsListParamsReportFormat defines parameters for ReportsColumnsList.
+type ReportsColumnsListParamsReportFormat string
+
+// ReportsShareAuthorizationGroupsListParams defines parameters for ReportsShareAuthorizationGroupsList.
+type ReportsShareAuthorizationGroupsListParams struct {
+	Entity *ReportsShareAuthorizationGroupsListParamsEntity `form:"entity,omitempty" json:"entity,omitempty"`
+	Name   *string                                          `form:"name,omitempty" json:"name,omitempty"`
+
+	// Ordering Ordering
+	//
+	Ordering     *[]ReportsShareAuthorizationGroupsListParamsOrdering   `form:"ordering,omitempty" json:"ordering,omitempty"`
+	Query        *string                                                `form:"query,omitempty" json:"query,omitempty"`
+	ReportFormat *ReportsShareAuthorizationGroupsListParamsReportFormat `form:"report_format,omitempty" json:"report_format,omitempty"`
+	Shared       interface{}                                            `form:"shared,omitempty" json:"shared,omitempty"`
+	SharedBy     *int                                                   `form:"shared_by,omitempty" json:"shared_by,omitempty"`
+}
+
+// ReportsShareAuthorizationGroupsListParamsEntity defines parameters for ReportsShareAuthorizationGroupsList.
+type ReportsShareAuthorizationGroupsListParamsEntity string
+
+// ReportsShareAuthorizationGroupsListParamsOrdering defines parameters for ReportsShareAuthorizationGroupsList.
+type ReportsShareAuthorizationGroupsListParamsOrdering string
+
+// ReportsShareAuthorizationGroupsListParamsReportFormat defines parameters for ReportsShareAuthorizationGroupsList.
+type ReportsShareAuthorizationGroupsListParamsReportFormat string
+
+// ReportsShareUsersListParams defines parameters for ReportsShareUsersList.
+type ReportsShareUsersListParams struct {
+	Entity *ReportsShareUsersListParamsEntity `form:"entity,omitempty" json:"entity,omitempty"`
+	Name   *string                            `form:"name,omitempty" json:"name,omitempty"`
+
+	// Ordering Ordering
+	//
+	Ordering     *[]ReportsShareUsersListParamsOrdering   `form:"ordering,omitempty" json:"ordering,omitempty"`
+	Query        *string                                  `form:"query,omitempty" json:"query,omitempty"`
+	ReportFormat *ReportsShareUsersListParamsReportFormat `form:"report_format,omitempty" json:"report_format,omitempty"`
+	Shared       interface{}                              `form:"shared,omitempty" json:"shared,omitempty"`
+	SharedBy     *int                                     `form:"shared_by,omitempty" json:"shared_by,omitempty"`
+}
+
+// ReportsShareUsersListParamsEntity defines parameters for ReportsShareUsersList.
+type ReportsShareUsersListParamsEntity string
+
+// ReportsShareUsersListParamsOrdering defines parameters for ReportsShareUsersList.
+type ReportsShareUsersListParamsOrdering string
+
+// ReportsShareUsersListParamsReportFormat defines parameters for ReportsShareUsersList.
+type ReportsShareUsersListParamsReportFormat string
+
+// ScancodeioProjectsListParams defines parameters for ScancodeioProjectsList.
+type ScancodeioProjectsListParams struct {
+	Branch *int `form:"branch,omitempty" json:"branch,omitempty"`
+
+	// Page A page number within the paginated result set.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// PageSize Number of results to return per page.
+	PageSize *int `form:"page_size,omitempty" json:"page_size,omitempty"`
+	Product  *int `form:"product,omitempty" json:"product,omitempty"`
+	Service  *int `form:"service,omitempty" json:"service,omitempty"`
+}
+
+// ScancodeioProjectsDestroyParams defines parameters for ScancodeioProjectsDestroy.
+type ScancodeioProjectsDestroyParams struct {
+	// Name Exact, case- and whitespace-sensitive name of the ScanCode.io project.
+	Name string `form:"name" json:"name"`
 }
 
 // ServiceNamesListParams defines parameters for ServiceNamesList.
@@ -10479,6 +13322,41 @@ type ServicesListParams struct {
 // ServicesListParamsOrdering defines parameters for ServicesList.
 type ServicesListParamsOrdering string
 
+// UserNamesListParams defines parameters for UserNamesList.
+type UserNamesListParams struct {
+	AssessmentApproverForProduct interface{} `form:"assessment_approver_for_product,omitempty" json:"assessment_approver_for_product,omitempty"`
+	AuthorizationGroup           *int        `form:"authorization_group,omitempty" json:"authorization_group,omitempty"`
+	ExcludeAuthorizationGroup    interface{} `form:"exclude_authorization_group,omitempty" json:"exclude_authorization_group,omitempty"`
+	ExcludeLicenseGroup          interface{} `form:"exclude_license_group,omitempty" json:"exclude_license_group,omitempty"`
+	ExcludeLicensePolicy         interface{} `form:"exclude_license_policy,omitempty" json:"exclude_license_policy,omitempty"`
+	ExcludeProduct               interface{} `form:"exclude_product,omitempty" json:"exclude_product,omitempty"`
+	FullName                     *string     `form:"full_name,omitempty" json:"full_name,omitempty"`
+	HasInstancePermissions       *bool       `form:"has_instance_permissions,omitempty" json:"has_instance_permissions,omitempty"`
+	IsActive                     *bool       `form:"is_active,omitempty" json:"is_active,omitempty"`
+	IsExternal                   *bool       `form:"is_external,omitempty" json:"is_external,omitempty"`
+	IsOidcUser                   *bool       `form:"is_oidc_user,omitempty" json:"is_oidc_user,omitempty"`
+	IsServiceAccount             *bool       `form:"is_service_account,omitempty" json:"is_service_account,omitempty"`
+	IsSuperuser                  *bool       `form:"is_superuser,omitempty" json:"is_superuser,omitempty"`
+	MemberOfProduct              interface{} `form:"member_of_product,omitempty" json:"member_of_product,omitempty"`
+
+	// Ordering Ordering
+	//
+	Ordering *[]UserNamesListParamsOrdering `form:"ordering,omitempty" json:"ordering,omitempty"`
+
+	// Page A page number within the paginated result set.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// PageSize Number of results to return per page.
+	PageSize *int `form:"page_size,omitempty" json:"page_size,omitempty"`
+
+	// Search A search term.
+	Search   *string `form:"search,omitempty" json:"search,omitempty"`
+	Username *string `form:"username,omitempty" json:"username,omitempty"`
+}
+
+// UserNamesListParamsOrdering defines parameters for UserNamesList.
+type UserNamesListParamsOrdering string
+
 // UsersListParams defines parameters for UsersList.
 type UsersListParams struct {
 	AssessmentApproverForProduct interface{} `form:"assessment_approver_for_product,omitempty" json:"assessment_approver_for_product,omitempty"`
@@ -10488,9 +13366,11 @@ type UsersListParams struct {
 	ExcludeLicensePolicy         interface{} `form:"exclude_license_policy,omitempty" json:"exclude_license_policy,omitempty"`
 	ExcludeProduct               interface{} `form:"exclude_product,omitempty" json:"exclude_product,omitempty"`
 	FullName                     *string     `form:"full_name,omitempty" json:"full_name,omitempty"`
+	HasInstancePermissions       *bool       `form:"has_instance_permissions,omitempty" json:"has_instance_permissions,omitempty"`
 	IsActive                     *bool       `form:"is_active,omitempty" json:"is_active,omitempty"`
 	IsExternal                   *bool       `form:"is_external,omitempty" json:"is_external,omitempty"`
 	IsOidcUser                   *bool       `form:"is_oidc_user,omitempty" json:"is_oidc_user,omitempty"`
+	IsServiceAccount             *bool       `form:"is_service_account,omitempty" json:"is_service_account,omitempty"`
 	IsSuperuser                  *bool       `form:"is_superuser,omitempty" json:"is_superuser,omitempty"`
 	MemberOfProduct              interface{} `form:"member_of_product,omitempty" json:"member_of_product,omitempty"`
 
@@ -10514,7 +13394,8 @@ type UsersListParamsOrdering string
 
 // VexCsafListParams defines parameters for VexCsafList.
 type VexCsafListParams struct {
-	DocumentIdPrefix *string `form:"document_id_prefix,omitempty" json:"document_id_prefix,omitempty"`
+	BranchesBranchName *string `form:"branches__branch__name,omitempty" json:"branches__branch__name,omitempty"`
+	DocumentIdPrefix   *string `form:"document_id_prefix,omitempty" json:"document_id_prefix,omitempty"`
 
 	// Ordering Ordering
 	//
@@ -10560,8 +13441,9 @@ type VexCsafVulnerabilitiesListParams struct {
 
 // VexCyclonedxListParams defines parameters for VexCyclonedxList.
 type VexCyclonedxListParams struct {
-	Author           *string `form:"author,omitempty" json:"author,omitempty"`
-	DocumentIdPrefix *string `form:"document_id_prefix,omitempty" json:"document_id_prefix,omitempty"`
+	Author             *string `form:"author,omitempty" json:"author,omitempty"`
+	BranchesBranchName *string `form:"branches__branch__name,omitempty" json:"branches__branch__name,omitempty"`
+	DocumentIdPrefix   *string `form:"document_id_prefix,omitempty" json:"document_id_prefix,omitempty"`
 
 	// Ordering Ordering
 	//
@@ -10605,8 +13487,9 @@ type VexCyclonedxVulnerabilitiesListParams struct {
 
 // VexOpenvexListParams defines parameters for VexOpenvexList.
 type VexOpenvexListParams struct {
-	Author           *string `form:"author,omitempty" json:"author,omitempty"`
-	DocumentIdPrefix *string `form:"document_id_prefix,omitempty" json:"document_id_prefix,omitempty"`
+	Author             *string `form:"author,omitempty" json:"author,omitempty"`
+	BranchesBranchName *string `form:"branches__branch__name,omitempty" json:"branches__branch__name,omitempty"`
+	DocumentIdPrefix   *string `form:"document_id_prefix,omitempty" json:"document_id_prefix,omitempty"`
 
 	// Ordering Ordering
 	//
@@ -10750,6 +13633,48 @@ type VulnerabilityChecksListParams struct {
 // VulnerabilityChecksListParamsOrdering defines parameters for VulnerabilityChecksList.
 type VulnerabilityChecksListParamsOrdering string
 
+// WebhookDeliveriesListParams defines parameters for WebhookDeliveriesList.
+type WebhookDeliveriesListParams struct {
+	EventType *string `form:"event_type,omitempty" json:"event_type,omitempty"`
+
+	// Ordering Ordering
+	//
+	Ordering *[]WebhookDeliveriesListParamsOrdering `form:"ordering,omitempty" json:"ordering,omitempty"`
+
+	// Page A page number within the paginated result set.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// PageSize Number of results to return per page.
+	PageSize *int                               `form:"page_size,omitempty" json:"page_size,omitempty"`
+	Status   *WebhookDeliveriesListParamsStatus `form:"status,omitempty" json:"status,omitempty"`
+	Webhook  *int                               `form:"webhook,omitempty" json:"webhook,omitempty"`
+}
+
+// WebhookDeliveriesListParamsOrdering defines parameters for WebhookDeliveriesList.
+type WebhookDeliveriesListParamsOrdering string
+
+// WebhookDeliveriesListParamsStatus defines parameters for WebhookDeliveriesList.
+type WebhookDeliveriesListParamsStatus string
+
+// WebhooksListParams defines parameters for WebhooksList.
+type WebhooksListParams struct {
+	Active *bool `form:"active,omitempty" json:"active,omitempty"`
+
+	// Ordering Ordering
+	//
+	Ordering *[]WebhooksListParamsOrdering `form:"ordering,omitempty" json:"ordering,omitempty"`
+
+	// Page A page number within the paginated result set.
+	Page *int `form:"page,omitempty" json:"page,omitempty"`
+
+	// PageSize Number of results to return per page.
+	PageSize *int `form:"page_size,omitempty" json:"page_size,omitempty"`
+	Product  *int `form:"product,omitempty" json:"product,omitempty"`
+}
+
+// WebhooksListParamsOrdering defines parameters for WebhooksList.
+type WebhooksListParamsOrdering string
+
 // ApiConfigurationsCreateJSONRequestBody defines body for ApiConfigurationsCreate for application/json ContentType.
 type ApiConfigurationsCreateJSONRequestBody = ApiConfigurationRequest
 
@@ -10827,6 +13752,15 @@ type ImportFileUploadSbomByIdCreateMultipartRequestBody = FileUploadSBOMByIdRequ
 
 // ImportFileUploadSbomByNameCreateMultipartRequestBody defines body for ImportFileUploadSbomByNameCreate for multipart/form-data ContentType.
 type ImportFileUploadSbomByNameCreateMultipartRequestBody = FileUploadSBOMByNameRequestRequest
+
+// InstancePermissionsCreateJSONRequestBody defines body for InstancePermissionsCreate for application/json ContentType.
+type InstancePermissionsCreateJSONRequestBody = InstancePermissionRequest
+
+// InstancePermissionsPartialUpdateJSONRequestBody defines body for InstancePermissionsPartialUpdate for application/json ContentType.
+type InstancePermissionsPartialUpdateJSONRequestBody = PatchedInstancePermissionRequest
+
+// InstancePermissionsUpdateJSONRequestBody defines body for InstancePermissionsUpdate for application/json ContentType.
+type InstancePermissionsUpdateJSONRequestBody = InstancePermissionRequest
 
 // LicenseComponentsConcludedLicensePartialUpdateJSONRequestBody defines body for LicenseComponentsConcludedLicensePartialUpdate for application/json ContentType.
 type LicenseComponentsConcludedLicensePartialUpdateJSONRequestBody = PatchedConcludedLicenseCreateUpdateRequest
@@ -10960,6 +13894,9 @@ type ProductGroupsPartialUpdateJSONRequestBody = PatchedProductGroupRequest
 // ProductGroupsUpdateJSONRequestBody defines body for ProductGroupsUpdate for application/json ContentType.
 type ProductGroupsUpdateJSONRequestBody = ProductGroupRequest
 
+// ProductInvitationsCreateJSONRequestBody defines body for ProductInvitationsCreate for application/json ContentType.
+type ProductInvitationsCreateJSONRequestBody = ProductInvitationRequest
+
 // ProductMembersCreateJSONRequestBody defines body for ProductMembersCreate for application/json ContentType.
 type ProductMembersCreateJSONRequestBody = ProductMemberRequest
 
@@ -10999,6 +13936,9 @@ type ProductsPartialUpdateJSONRequestBody = PatchedProductRequest
 // ProductsUpdateJSONRequestBody defines body for ProductsUpdate for application/json ContentType.
 type ProductsUpdateJSONRequestBody = ProductRequest
 
+// ProductsCryptoAssetsBulkDeleteCreateJSONRequestBody defines body for ProductsCryptoAssetsBulkDeleteCreate for application/json ContentType.
+type ProductsCryptoAssetsBulkDeleteCreateJSONRequestBody = CryptoAssetBulkDeleteRequest
+
 // ProductsLicenseComponentsBulkDeleteCreateJSONRequestBody defines body for ProductsLicenseComponentsBulkDeleteCreate for application/json ContentType.
 type ProductsLicenseComponentsBulkDeleteCreateJSONRequestBody = LicenseComponentBulkDeleteRequest
 
@@ -11010,6 +13950,18 @@ type ProductsObservationsBulkDeleteCreateJSONRequestBody = ObservationBulkDelete
 
 // ProductsObservationsBulkMarkDuplicatesCreateJSONRequestBody defines body for ProductsObservationsBulkMarkDuplicatesCreate for application/json ContentType.
 type ProductsObservationsBulkMarkDuplicatesCreateJSONRequestBody = ObservationBulkMarkDuplicatesRequest
+
+// ProductsCreateScancodeioProjectCreateMultipartRequestBody defines body for ProductsCreateScancodeioProjectCreate for multipart/form-data ContentType.
+type ProductsCreateScancodeioProjectCreateMultipartRequestBody = CreateScanCodeIOProjectRequest
+
+// ReportsCreateJSONRequestBody defines body for ReportsCreate for application/json ContentType.
+type ReportsCreateJSONRequestBody = ReportRequest
+
+// ReportsPartialUpdateJSONRequestBody defines body for ReportsPartialUpdate for application/json ContentType.
+type ReportsPartialUpdateJSONRequestBody = PatchedReportRequest
+
+// ReportsUpdateJSONRequestBody defines body for ReportsUpdate for application/json ContentType.
+type ReportsUpdateJSONRequestBody = ReportRequest
 
 // ServicesCreateJSONRequestBody defines body for ServicesCreate for application/json ContentType.
 type ServicesCreateJSONRequestBody = ServiceRequest
@@ -11067,6 +14019,15 @@ type VexVexCountersUpdateJSONRequestBody = VEXCounterRequest
 
 // VexVexImportCreateMultipartRequestBody defines body for VexVexImportCreate for multipart/form-data ContentType.
 type VexVexImportCreateMultipartRequestBody = VEXImportRequest
+
+// WebhooksCreateJSONRequestBody defines body for WebhooksCreate for application/json ContentType.
+type WebhooksCreateJSONRequestBody = WebhookCreateRequest
+
+// WebhooksPartialUpdateJSONRequestBody defines body for WebhooksPartialUpdate for application/json ContentType.
+type WebhooksPartialUpdateJSONRequestBody = PatchedWebhookRequest
+
+// WebhooksUpdateJSONRequestBody defines body for WebhooksUpdate for application/json ContentType.
+type WebhooksUpdateJSONRequestBody = WebhookRequest
 
 // AsOsvLinuxDistributionEnum returns the union data inside the Branch_OsvLinuxDistribution as a OsvLinuxDistributionEnum
 func (t Branch_OsvLinuxDistribution) AsOsvLinuxDistributionEnum() (OsvLinuxDistributionEnum, error) {
@@ -11188,6 +14149,378 @@ func (t BranchRequest_OsvLinuxDistribution) MarshalJSON() ([]byte, error) {
 }
 
 func (t *BranchRequest_OsvLinuxDistribution) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsAssetTypeEnum returns the union data inside the CryptoAsset_AssetType as a AssetTypeEnum
+func (t CryptoAsset_AssetType) AsAssetTypeEnum() (AssetTypeEnum, error) {
+	var body AssetTypeEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAssetTypeEnum overwrites any union data inside the CryptoAsset_AssetType as the provided AssetTypeEnum
+func (t *CryptoAsset_AssetType) FromAssetTypeEnum(v AssetTypeEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAssetTypeEnum performs a merge with any union data inside the CryptoAsset_AssetType, using the provided AssetTypeEnum
+func (t *CryptoAsset_AssetType) MergeAssetTypeEnum(v AssetTypeEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the CryptoAsset_AssetType as a BlankEnum
+func (t CryptoAsset_AssetType) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the CryptoAsset_AssetType as the provided BlankEnum
+func (t *CryptoAsset_AssetType) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the CryptoAsset_AssetType, using the provided BlankEnum
+func (t *CryptoAsset_AssetType) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CryptoAsset_AssetType) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CryptoAsset_AssetType) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMaterialTypeEnum returns the union data inside the CryptoAsset_MaterialType as a MaterialTypeEnum
+func (t CryptoAsset_MaterialType) AsMaterialTypeEnum() (MaterialTypeEnum, error) {
+	var body MaterialTypeEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMaterialTypeEnum overwrites any union data inside the CryptoAsset_MaterialType as the provided MaterialTypeEnum
+func (t *CryptoAsset_MaterialType) FromMaterialTypeEnum(v MaterialTypeEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMaterialTypeEnum performs a merge with any union data inside the CryptoAsset_MaterialType, using the provided MaterialTypeEnum
+func (t *CryptoAsset_MaterialType) MergeMaterialTypeEnum(v MaterialTypeEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the CryptoAsset_MaterialType as a BlankEnum
+func (t CryptoAsset_MaterialType) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the CryptoAsset_MaterialType as the provided BlankEnum
+func (t *CryptoAsset_MaterialType) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the CryptoAsset_MaterialType, using the provided BlankEnum
+func (t *CryptoAsset_MaterialType) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CryptoAsset_MaterialType) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CryptoAsset_MaterialType) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPrimitiveEnum returns the union data inside the CryptoAsset_Primitive as a PrimitiveEnum
+func (t CryptoAsset_Primitive) AsPrimitiveEnum() (PrimitiveEnum, error) {
+	var body PrimitiveEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPrimitiveEnum overwrites any union data inside the CryptoAsset_Primitive as the provided PrimitiveEnum
+func (t *CryptoAsset_Primitive) FromPrimitiveEnum(v PrimitiveEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePrimitiveEnum performs a merge with any union data inside the CryptoAsset_Primitive, using the provided PrimitiveEnum
+func (t *CryptoAsset_Primitive) MergePrimitiveEnum(v PrimitiveEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the CryptoAsset_Primitive as a BlankEnum
+func (t CryptoAsset_Primitive) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the CryptoAsset_Primitive as the provided BlankEnum
+func (t *CryptoAsset_Primitive) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the CryptoAsset_Primitive, using the provided BlankEnum
+func (t *CryptoAsset_Primitive) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CryptoAsset_Primitive) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CryptoAsset_Primitive) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsAssetTypeEnum returns the union data inside the CryptoAssetList_AssetType as a AssetTypeEnum
+func (t CryptoAssetList_AssetType) AsAssetTypeEnum() (AssetTypeEnum, error) {
+	var body AssetTypeEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromAssetTypeEnum overwrites any union data inside the CryptoAssetList_AssetType as the provided AssetTypeEnum
+func (t *CryptoAssetList_AssetType) FromAssetTypeEnum(v AssetTypeEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeAssetTypeEnum performs a merge with any union data inside the CryptoAssetList_AssetType, using the provided AssetTypeEnum
+func (t *CryptoAssetList_AssetType) MergeAssetTypeEnum(v AssetTypeEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the CryptoAssetList_AssetType as a BlankEnum
+func (t CryptoAssetList_AssetType) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the CryptoAssetList_AssetType as the provided BlankEnum
+func (t *CryptoAssetList_AssetType) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the CryptoAssetList_AssetType, using the provided BlankEnum
+func (t *CryptoAssetList_AssetType) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CryptoAssetList_AssetType) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CryptoAssetList_AssetType) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsMaterialTypeEnum returns the union data inside the CryptoAssetList_MaterialType as a MaterialTypeEnum
+func (t CryptoAssetList_MaterialType) AsMaterialTypeEnum() (MaterialTypeEnum, error) {
+	var body MaterialTypeEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromMaterialTypeEnum overwrites any union data inside the CryptoAssetList_MaterialType as the provided MaterialTypeEnum
+func (t *CryptoAssetList_MaterialType) FromMaterialTypeEnum(v MaterialTypeEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeMaterialTypeEnum performs a merge with any union data inside the CryptoAssetList_MaterialType, using the provided MaterialTypeEnum
+func (t *CryptoAssetList_MaterialType) MergeMaterialTypeEnum(v MaterialTypeEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the CryptoAssetList_MaterialType as a BlankEnum
+func (t CryptoAssetList_MaterialType) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the CryptoAssetList_MaterialType as the provided BlankEnum
+func (t *CryptoAssetList_MaterialType) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the CryptoAssetList_MaterialType, using the provided BlankEnum
+func (t *CryptoAssetList_MaterialType) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CryptoAssetList_MaterialType) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CryptoAssetList_MaterialType) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPrimitiveEnum returns the union data inside the CryptoAssetList_Primitive as a PrimitiveEnum
+func (t CryptoAssetList_Primitive) AsPrimitiveEnum() (PrimitiveEnum, error) {
+	var body PrimitiveEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPrimitiveEnum overwrites any union data inside the CryptoAssetList_Primitive as the provided PrimitiveEnum
+func (t *CryptoAssetList_Primitive) FromPrimitiveEnum(v PrimitiveEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePrimitiveEnum performs a merge with any union data inside the CryptoAssetList_Primitive, using the provided PrimitiveEnum
+func (t *CryptoAssetList_Primitive) MergePrimitiveEnum(v PrimitiveEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the CryptoAssetList_Primitive as a BlankEnum
+func (t CryptoAssetList_Primitive) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the CryptoAssetList_Primitive as the provided BlankEnum
+func (t *CryptoAssetList_Primitive) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the CryptoAssetList_Primitive, using the provided BlankEnum
+func (t *CryptoAssetList_Primitive) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CryptoAssetList_Primitive) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CryptoAssetList_Primitive) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -16152,6 +19485,68 @@ func (t *ObservationLog_VexJustification) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsVexJustificationEnum returns the union data inside the ObservationLogBulkApprovalRequest_ObservationLogVexJustification as a VexJustificationEnum
+func (t ObservationLogBulkApprovalRequest_ObservationLogVexJustification) AsVexJustificationEnum() (VexJustificationEnum, error) {
+	var body VexJustificationEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromVexJustificationEnum overwrites any union data inside the ObservationLogBulkApprovalRequest_ObservationLogVexJustification as the provided VexJustificationEnum
+func (t *ObservationLogBulkApprovalRequest_ObservationLogVexJustification) FromVexJustificationEnum(v VexJustificationEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeVexJustificationEnum performs a merge with any union data inside the ObservationLogBulkApprovalRequest_ObservationLogVexJustification, using the provided VexJustificationEnum
+func (t *ObservationLogBulkApprovalRequest_ObservationLogVexJustification) MergeVexJustificationEnum(v VexJustificationEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the ObservationLogBulkApprovalRequest_ObservationLogVexJustification as a BlankEnum
+func (t ObservationLogBulkApprovalRequest_ObservationLogVexJustification) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the ObservationLogBulkApprovalRequest_ObservationLogVexJustification as the provided BlankEnum
+func (t *ObservationLogBulkApprovalRequest_ObservationLogVexJustification) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the ObservationLogBulkApprovalRequest_ObservationLogVexJustification, using the provided BlankEnum
+func (t *ObservationLogBulkApprovalRequest_ObservationLogVexJustification) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t ObservationLogBulkApprovalRequest_ObservationLogVexJustification) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *ObservationLogBulkApprovalRequest_ObservationLogVexJustification) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsSeverityEnum returns the union data inside the ObservationLogList_Severity as a SeverityEnum
 func (t ObservationLogList_Severity) AsSeverityEnum() (SeverityEnum, error) {
 	var body SeverityEnum
@@ -17888,68 +21283,6 @@ func (t *PatchedSettingsRequest_ObservationTitleNotificationParserType) Unmarsha
 	return err
 }
 
-// AsPatchedUserSettingsRequestEmail0 returns the union data inside the PatchedUserSettingsRequest_Email as a PatchedUserSettingsRequestEmail0
-func (t PatchedUserSettingsRequest_Email) AsPatchedUserSettingsRequestEmail0() (PatchedUserSettingsRequestEmail0, error) {
-	var body PatchedUserSettingsRequestEmail0
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromPatchedUserSettingsRequestEmail0 overwrites any union data inside the PatchedUserSettingsRequest_Email as the provided PatchedUserSettingsRequestEmail0
-func (t *PatchedUserSettingsRequest_Email) FromPatchedUserSettingsRequestEmail0(v PatchedUserSettingsRequestEmail0) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergePatchedUserSettingsRequestEmail0 performs a merge with any union data inside the PatchedUserSettingsRequest_Email, using the provided PatchedUserSettingsRequestEmail0
-func (t *PatchedUserSettingsRequest_Email) MergePatchedUserSettingsRequestEmail0(v PatchedUserSettingsRequestEmail0) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-// AsPatchedUserSettingsRequestEmail1 returns the union data inside the PatchedUserSettingsRequest_Email as a PatchedUserSettingsRequestEmail1
-func (t PatchedUserSettingsRequest_Email) AsPatchedUserSettingsRequestEmail1() (PatchedUserSettingsRequestEmail1, error) {
-	var body PatchedUserSettingsRequestEmail1
-	err := json.Unmarshal(t.union, &body)
-	return body, err
-}
-
-// FromPatchedUserSettingsRequestEmail1 overwrites any union data inside the PatchedUserSettingsRequest_Email as the provided PatchedUserSettingsRequestEmail1
-func (t *PatchedUserSettingsRequest_Email) FromPatchedUserSettingsRequestEmail1(v PatchedUserSettingsRequestEmail1) error {
-	b, err := json.Marshal(v)
-	t.union = b
-	return err
-}
-
-// MergePatchedUserSettingsRequestEmail1 performs a merge with any union data inside the PatchedUserSettingsRequest_Email, using the provided PatchedUserSettingsRequestEmail1
-func (t *PatchedUserSettingsRequest_Email) MergePatchedUserSettingsRequestEmail1(v PatchedUserSettingsRequestEmail1) error {
-	b, err := json.Marshal(v)
-	if err != nil {
-		return err
-	}
-
-	merged, err := runtime.JSONMerge(t.union, b)
-	t.union = merged
-	return err
-}
-
-func (t PatchedUserSettingsRequest_Email) MarshalJSON() ([]byte, error) {
-	b, err := t.union.MarshalJSON()
-	return b, err
-}
-
-func (t *PatchedUserSettingsRequest_Email) UnmarshalJSON(b []byte) error {
-	err := t.union.UnmarshalJSON(b)
-	return err
-}
-
 // AsPatchedUserUpdateRequestEmail0 returns the union data inside the PatchedUserUpdateRequest_Email as a PatchedUserUpdateRequestEmail0
 func (t PatchedUserUpdateRequest_Email) AsPatchedUserUpdateRequestEmail0() (PatchedUserUpdateRequestEmail0, error) {
 	var body PatchedUserUpdateRequestEmail0
@@ -18008,6 +21341,68 @@ func (t PatchedUserUpdateRequest_Email) MarshalJSON() ([]byte, error) {
 }
 
 func (t *PatchedUserUpdateRequest_Email) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSeverityEnum returns the union data inside the PatchedWebhookRequest_MinSeverity as a SeverityEnum
+func (t PatchedWebhookRequest_MinSeverity) AsSeverityEnum() (SeverityEnum, error) {
+	var body SeverityEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSeverityEnum overwrites any union data inside the PatchedWebhookRequest_MinSeverity as the provided SeverityEnum
+func (t *PatchedWebhookRequest_MinSeverity) FromSeverityEnum(v SeverityEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSeverityEnum performs a merge with any union data inside the PatchedWebhookRequest_MinSeverity, using the provided SeverityEnum
+func (t *PatchedWebhookRequest_MinSeverity) MergeSeverityEnum(v SeverityEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the PatchedWebhookRequest_MinSeverity as a BlankEnum
+func (t PatchedWebhookRequest_MinSeverity) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the PatchedWebhookRequest_MinSeverity as the provided BlankEnum
+func (t *PatchedWebhookRequest_MinSeverity) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the PatchedWebhookRequest_MinSeverity, using the provided BlankEnum
+func (t *PatchedWebhookRequest_MinSeverity) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PatchedWebhookRequest_MinSeverity) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PatchedWebhookRequest_MinSeverity) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -19624,6 +23019,68 @@ func (t *UserListRequest_Email) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsUserListSuperuserEmail0 returns the union data inside the UserListSuperuser_Email as a UserListSuperuserEmail0
+func (t UserListSuperuser_Email) AsUserListSuperuserEmail0() (UserListSuperuserEmail0, error) {
+	var body UserListSuperuserEmail0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUserListSuperuserEmail0 overwrites any union data inside the UserListSuperuser_Email as the provided UserListSuperuserEmail0
+func (t *UserListSuperuser_Email) FromUserListSuperuserEmail0(v UserListSuperuserEmail0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUserListSuperuserEmail0 performs a merge with any union data inside the UserListSuperuser_Email, using the provided UserListSuperuserEmail0
+func (t *UserListSuperuser_Email) MergeUserListSuperuserEmail0(v UserListSuperuserEmail0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsUserListSuperuserEmail1 returns the union data inside the UserListSuperuser_Email as a UserListSuperuserEmail1
+func (t UserListSuperuser_Email) AsUserListSuperuserEmail1() (UserListSuperuserEmail1, error) {
+	var body UserListSuperuserEmail1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromUserListSuperuserEmail1 overwrites any union data inside the UserListSuperuser_Email as the provided UserListSuperuserEmail1
+func (t *UserListSuperuser_Email) FromUserListSuperuserEmail1(v UserListSuperuserEmail1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeUserListSuperuserEmail1 performs a merge with any union data inside the UserListSuperuser_Email, using the provided UserListSuperuserEmail1
+func (t *UserListSuperuser_Email) MergeUserListSuperuserEmail1(v UserListSuperuserEmail1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t UserListSuperuser_Email) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *UserListSuperuser_Email) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsUserUpdateEmail0 returns the union data inside the UserUpdate_Email as a UserUpdateEmail0
 func (t UserUpdate_Email) AsUserUpdateEmail0() (UserUpdateEmail0, error) {
 	var body UserUpdateEmail0
@@ -19806,6 +23263,254 @@ func (t VEXStatement_Justification) MarshalJSON() ([]byte, error) {
 }
 
 func (t *VEXStatement_Justification) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSeverityEnum returns the union data inside the Webhook_MinSeverity as a SeverityEnum
+func (t Webhook_MinSeverity) AsSeverityEnum() (SeverityEnum, error) {
+	var body SeverityEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSeverityEnum overwrites any union data inside the Webhook_MinSeverity as the provided SeverityEnum
+func (t *Webhook_MinSeverity) FromSeverityEnum(v SeverityEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSeverityEnum performs a merge with any union data inside the Webhook_MinSeverity, using the provided SeverityEnum
+func (t *Webhook_MinSeverity) MergeSeverityEnum(v SeverityEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the Webhook_MinSeverity as a BlankEnum
+func (t Webhook_MinSeverity) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the Webhook_MinSeverity as the provided BlankEnum
+func (t *Webhook_MinSeverity) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the Webhook_MinSeverity, using the provided BlankEnum
+func (t *Webhook_MinSeverity) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t Webhook_MinSeverity) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *Webhook_MinSeverity) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSeverityEnum returns the union data inside the WebhookCreate_MinSeverity as a SeverityEnum
+func (t WebhookCreate_MinSeverity) AsSeverityEnum() (SeverityEnum, error) {
+	var body SeverityEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSeverityEnum overwrites any union data inside the WebhookCreate_MinSeverity as the provided SeverityEnum
+func (t *WebhookCreate_MinSeverity) FromSeverityEnum(v SeverityEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSeverityEnum performs a merge with any union data inside the WebhookCreate_MinSeverity, using the provided SeverityEnum
+func (t *WebhookCreate_MinSeverity) MergeSeverityEnum(v SeverityEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the WebhookCreate_MinSeverity as a BlankEnum
+func (t WebhookCreate_MinSeverity) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the WebhookCreate_MinSeverity as the provided BlankEnum
+func (t *WebhookCreate_MinSeverity) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the WebhookCreate_MinSeverity, using the provided BlankEnum
+func (t *WebhookCreate_MinSeverity) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t WebhookCreate_MinSeverity) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *WebhookCreate_MinSeverity) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSeverityEnum returns the union data inside the WebhookCreateRequest_MinSeverity as a SeverityEnum
+func (t WebhookCreateRequest_MinSeverity) AsSeverityEnum() (SeverityEnum, error) {
+	var body SeverityEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSeverityEnum overwrites any union data inside the WebhookCreateRequest_MinSeverity as the provided SeverityEnum
+func (t *WebhookCreateRequest_MinSeverity) FromSeverityEnum(v SeverityEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSeverityEnum performs a merge with any union data inside the WebhookCreateRequest_MinSeverity, using the provided SeverityEnum
+func (t *WebhookCreateRequest_MinSeverity) MergeSeverityEnum(v SeverityEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the WebhookCreateRequest_MinSeverity as a BlankEnum
+func (t WebhookCreateRequest_MinSeverity) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the WebhookCreateRequest_MinSeverity as the provided BlankEnum
+func (t *WebhookCreateRequest_MinSeverity) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the WebhookCreateRequest_MinSeverity, using the provided BlankEnum
+func (t *WebhookCreateRequest_MinSeverity) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t WebhookCreateRequest_MinSeverity) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *WebhookCreateRequest_MinSeverity) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSeverityEnum returns the union data inside the WebhookRequest_MinSeverity as a SeverityEnum
+func (t WebhookRequest_MinSeverity) AsSeverityEnum() (SeverityEnum, error) {
+	var body SeverityEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSeverityEnum overwrites any union data inside the WebhookRequest_MinSeverity as the provided SeverityEnum
+func (t *WebhookRequest_MinSeverity) FromSeverityEnum(v SeverityEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSeverityEnum performs a merge with any union data inside the WebhookRequest_MinSeverity, using the provided SeverityEnum
+func (t *WebhookRequest_MinSeverity) MergeSeverityEnum(v SeverityEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the WebhookRequest_MinSeverity as a BlankEnum
+func (t WebhookRequest_MinSeverity) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the WebhookRequest_MinSeverity as the provided BlankEnum
+func (t *WebhookRequest_MinSeverity) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the WebhookRequest_MinSeverity, using the provided BlankEnum
+func (t *WebhookRequest_MinSeverity) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t WebhookRequest_MinSeverity) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *WebhookRequest_MinSeverity) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
